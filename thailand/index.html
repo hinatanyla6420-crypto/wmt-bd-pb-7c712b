@@ -1,0 +1,1821 @@
+<!DOCTYPE html>
+<html lang="vi">
+<head>
+<meta name="robots" content="noindex, nofollow">
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Thailand BD Playbook – WeMasterTrade</title>
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link href="https://fonts.googleapis.com/css2?family=Be+Vietnam+Pro:wght@400;500;600;700;800&family=Noto+Sans+Thai:wght@400;600;700&display=swap" rel="stylesheet">
+<style>
+:root{
+  --navy:#5a3e2b;--navy2:#7a5537;--ink:#3b2a1e;--muted:#8a7360;--line:#efe4cc;--bg:#fbf6ea;--card:#fff;
+  --teal:#c9971c;--teal-soft:#fdf3d3;--blue:#a0672f;--blue-soft:#f8eddd;--amber:#b45309;--amber-soft:#fef3e2;
+  --red:#c0392b;--red-soft:#fdecea;--violet:#c2853d;--violet-soft:#faf0e3;--r:14px;
+}
+*{box-sizing:border-box}
+html,body{margin:0}
+body{font-family:"Be Vietnam Pro","Noto Sans Thai",system-ui,sans-serif;background:var(--bg);color:var(--ink);font-size:15px;line-height:1.62}
+a{color:var(--blue)}
+.layout{display:grid;grid-template-columns:286px 1fr;min-height:100vh}
+
+/* sidebar */
+aside{background:#fcf3d4;color:#5a3e2b;border-right:1px solid #f0dfa8;padding:22px 14px 30px;position:sticky;top:0;height:100vh;overflow:auto}
+.brand{display:flex;gap:11px;align-items:center;padding:0 6px 4px;color:#5a3e2b}
+.brand svg{flex:none}
+.brand svg rect:first-child{fill:#fff;stroke:#ecd9a3}
+.brand b{display:block;font-size:16px;line-height:1.25}
+.brand small{color:#8a7360;font-size:12px}
+.search{width:100%;margin:18px 0 10px;padding:9px 12px;border:1px solid #ecd9a3;border-radius:9px;background:#ffffff;color:#3b2a1e;font:inherit;font-size:14px}
+.search::placeholder{color:#a88a62}
+.grp{font-size:11px;letter-spacing:.12em;text-transform:uppercase;color:#a88a62;margin:16px 10px 6px;font-weight:700}
+nav a{display:flex;gap:10px;align-items:center;padding:7px 10px;border-radius:9px;color:#5a3e2b;text-decoration:none;font-size:14px;margin-bottom:1px}
+nav a:hover{background:#f6e6b4;color:#5a3e2b}
+nav a.active{background:var(--navy);color:#fff;font-weight:600}
+nav .num{width:24px;height:24px;flex:none;border-radius:7px;background:#f3e2ad;display:grid;place-items:center;font-size:11.5px;font-weight:700;color:#7a5537}
+nav a.active .num{background:var(--teal);color:#fff}
+nav a.sub{padding-left:20px;font-size:13.5px}
+nav a.sub .num{width:20px;height:20px;font-size:10.5px}
+nav .badge{margin-left:auto;font-size:10.5px;background:#f6c453;color:#5a3d00;border-radius:10px;padding:0 7px;font-weight:700}
+.side-foot{margin:20px 6px 0;padding-top:14px;border-top:1px solid #ecd9a3;font-size:12.5px;color:#8a7360}
+.side-foot button{margin-top:8px;width:100%;padding:8px;border-radius:9px;border:1px solid #ecd9a3;background:#ffffff;color:#5a3e2b;font:inherit;font-size:13px;cursor:pointer}
+.side-foot button.on{background:#f6c453;color:#5a3d00;border-color:transparent}
+
+/* main */
+main{padding:0 0 80px;min-width:0}
+.topbar{background:#fffdf6;border-bottom:1px solid var(--line);padding:12px 44px;font-size:13px;color:var(--muted);position:sticky;top:0;z-index:5;display:flex;justify-content:space-between;gap:12px}
+.topbar b{color:var(--navy)}
+.content{padding:30px 44px;max-width:1080px}
+section{display:none}
+section.show{display:block;animation:fade .25s ease}
+@keyframes fade{from{opacity:0;transform:translateY(4px)}to{opacity:1}}
+body.searching section{display:block;margin-bottom:46px}
+body.searching section.nomatch{display:none}
+
+.sec-head{display:flex;gap:16px;align-items:center;margin-bottom:6px}
+.sec-num{width:50px;height:50px;flex:none;border-radius:13px;background:linear-gradient(135deg,var(--navy),var(--navy2));color:#fff;display:grid;place-items:center;font-weight:800;font-size:18px}
+h1{font-size:25px;margin:0;line-height:1.3;color:var(--navy)}
+.lead{color:var(--muted);margin:4px 0 22px 66px}
+h2{font-size:17px;margin:32px 0 12px;color:var(--navy);padding-left:12px;border-left:4px solid var(--teal)}
+h3{font-size:15px;margin:18px 0 8px;color:var(--navy)}
+.card{background:var(--card);border:1px solid var(--line);border-radius:var(--r);padding:18px 22px;margin:14px 0;box-shadow:0 1px 3px rgba(90,62,43,.05)}
+.diagram{background:var(--card);border:1px solid var(--line);border-radius:var(--r);padding:18px;margin:16px 0;box-shadow:0 1px 3px rgba(90,62,43,.05);overflow-x:auto}
+.diagram svg{display:block;width:100%;height:auto;min-width:640px}
+.diagram .cap{font-size:12.5px;color:var(--muted);margin-top:8px;text-align:center}
+ul,ol{padding-left:22px;margin:8px 0}
+li{margin:6px 0}
+.tw{overflow-x:auto;border:1px solid var(--line);border-radius:var(--r);background:#fff;margin:12px 0;box-shadow:0 1px 3px rgba(90,62,43,.05)}
+table{width:100%;border-collapse:collapse;font-size:14px}
+th,td{text-align:left;padding:11px 14px;vertical-align:top}
+thead th{background:var(--navy);color:#fff;font-size:12px;letter-spacing:.04em;text-transform:uppercase;font-weight:600;white-space:nowrap}
+tbody td{border-top:1px solid var(--line)}
+tbody tr:nth-child(even){background:#fffcf4}
+td.k{font-weight:700;color:var(--navy);min-width:140px}
+.money{font-weight:700;color:var(--teal);white-space:nowrap}
+.pill{display:inline-block;padding:2px 10px;border-radius:999px;font-size:11.5px;font-weight:700;white-space:nowrap}
+.p-red{background:var(--red-soft);color:var(--red)}.p-amb{background:var(--amber-soft);color:var(--amber)}
+.p-blue{background:var(--blue-soft);color:var(--blue)}.p-teal{background:var(--teal-soft);color:#8a6512}
+.todo{background:#fff1c2;color:#7a5200;padding:1px 7px;border-radius:6px;font-weight:600;font-size:.93em;border:1px dashed #d9a400}
+body.only-todo .todo{box-shadow:0 0 0 3px #f6c453}
+.co{display:flex;gap:12px;border-radius:12px;padding:14px 16px;margin:14px 0;font-size:14.5px;align-items:flex-start}
+.co .i{font-size:18px;line-height:1.4}
+.co.info{background:var(--blue-soft);color:#7a4a1f;border:1px solid #ead3b6}
+.co.tip{background:var(--teal-soft);color:#7a5a10;border:1px solid #f1dcae}
+.co.warn{background:var(--amber-soft);color:#8a4106;border:1px solid #f3ddb8}
+.co.bad{background:var(--red-soft);color:#962d22;border:1px solid #f2c4bd}
+.ex{color:var(--muted);font-size:14px}
+code{background:#f7efdf;padding:2px 7px;border-radius:5px;font-size:.9em;color:var(--navy)}
+code.nm{background:var(--navy);color:#ffe08a}
+mark{background:#ffe066;color:#000;border-radius:3px}
+.grid{display:grid;gap:14px;grid-template-columns:repeat(auto-fit,minmax(230px,1fr));margin:14px 0}
+.tile{background:#fff;border:1px solid var(--line);border-radius:var(--r);padding:16px 18px;text-decoration:none;color:var(--ink);display:block;box-shadow:0 1px 3px rgba(90,62,43,.05);transition:.15s}
+a.tile:hover{border-color:var(--teal);transform:translateY(-2px);box-shadow:0 6px 16px rgba(90,62,43,.08)}
+.tile .ic{width:38px;height:38px;border-radius:10px;display:grid;place-items:center;font-size:19px;margin-bottom:10px}
+.tile>b{display:block;color:var(--navy);margin-bottom:3px}
+.tile span{font-size:13px;color:var(--muted)}
+.steps{display:grid;gap:12px;grid-template-columns:repeat(auto-fit,minmax(200px,1fr));margin:14px 0;counter-reset:s}
+.step{background:#fff;border:1px solid var(--line);border-top:4px solid var(--teal);border-radius:var(--r);padding:16px 18px;position:relative}
+.step .n{width:28px;height:28px;border-radius:50%;background:var(--teal);color:#fff;display:grid;place-items:center;font-weight:700;font-size:13px;margin-bottom:8px}
+.step>b{display:block;color:var(--navy);font-size:14.5px;margin-bottom:4px}
+.step p{margin:0;font-size:13.5px}
+.step .who{display:inline-block;margin-top:8px;font-size:11.5px;font-weight:700;color:var(--blue);background:var(--blue-soft);padding:1px 8px;border-radius:999px}
+.flags{display:grid;gap:12px;grid-template-columns:repeat(auto-fit,minmax(280px,1fr))}
+.flag{background:#fff;border:1px solid #f0d4d0;border-left:5px solid var(--red);border-radius:12px;padding:14px 16px}
+.flag>b{color:var(--red);display:block;margin-bottom:4px}
+.flag p{margin:0 0 8px;font-size:13.5px}
+.flag .fx{font-size:13px;background:var(--teal-soft);color:#7a5a10;padding:6px 10px;border-radius:8px;font-weight:600}
+.mock{background:#fff;border:1px solid var(--line);border-radius:12px;max-width:560px;margin:16px 0;box-shadow:0 8px 24px rgba(90,62,43,.08);overflow:hidden}
+.mock .bar{background:#ff7a59;color:#fff;padding:10px 16px;font-weight:700;font-size:14px}
+.mock .f{padding:10px 16px;border-bottom:1px solid var(--line);font-size:13.5px}
+.mock .f label{display:block;font-size:11.5px;font-weight:700;color:var(--muted);text-transform:uppercase;letter-spacing:.04em}
+.mock .f div{background:#f5f8fa;border:1px solid #cbd6e2;border-radius:6px;padding:6px 10px;margin-top:4px}
+.mock .btn{margin:12px 16px;display:inline-block;background:#ff7a59;color:#fff;border-radius:6px;padding:7px 18px;font-weight:700;font-size:13px}
+.hero{background:linear-gradient(135deg,var(--navy) 0%,var(--navy2) 60%,#a8743c 100%);border-radius:18px;color:#fff;padding:30px 32px;position:relative;overflow:hidden}
+.hero h1{color:#fff;font-size:28px}
+.hero p{color:#f5e7c8;max-width:640px;margin:8px 0 0}
+.hero .tag{display:inline-block;background:rgba(255,255,255,.12);border:1px solid rgba(255,255,255,.25);padding:3px 12px;border-radius:999px;font-size:11.5px;letter-spacing:.12em;text-transform:uppercase;margin-bottom:12px}
+.hero svg.deco{position:absolute;right:-20px;top:-10px;opacity:.16}
+.meta{display:flex;flex-wrap:wrap;gap:22px;margin-top:18px;font-size:13px;color:#ecd9b4}
+.meta b{color:#fff}
+.formula{display:flex;flex-wrap:wrap;gap:8px;align-items:center;margin-top:18px}
+.formula span{background:rgba(255,255,255,.12);border:1px solid rgba(255,255,255,.22);padding:5px 12px;border-radius:999px;font-size:13px;font-weight:600}
+.formula i{color:#ffe08a;font-style:normal}
+.imgbox img{width:100%;border-radius:10px;border:1px solid var(--line);display:block}
+details{background:#fff;border:1px solid var(--line);border-radius:12px;padding:12px 16px;margin:12px 0}
+details summary{cursor:pointer;font-weight:600;color:var(--navy)}
+figure.shot{margin:16px 0;background:#fff;border:1px solid var(--line);border-radius:var(--r);padding:10px;box-shadow:0 1px 3px rgba(90,62,43,.05)}
+figure.shot img{width:100%;display:block;border-radius:8px;border:1px solid var(--line);cursor:zoom-in}
+figure.shot figcaption{font-size:13px;color:var(--muted);padding:8px 4px 2px;display:flex;gap:6px}
+figure.shot figcaption::before{content:"📷"}
+img.zoom{cursor:zoom-in}
+#lb{position:fixed;inset:0;background:rgba(6,16,30,.88);display:none;align-items:center;justify-content:center;z-index:99;padding:24px;cursor:zoom-out}
+#lb.on{display:flex}
+#lb img{max-width:100%;max-height:100%;border-radius:10px;box-shadow:0 20px 60px rgba(0,0,0,.5)}
+#lb span{position:absolute;top:14px;right:20px;color:#fff;font-size:13px;opacity:.8}
+.crit{display:grid;grid-template-columns:repeat(auto-fit,minmax(220px,1fr));gap:10px;margin:12px 0}
+.crit div{background:#fff;border:1px solid var(--line);border-radius:12px;padding:12px 14px 12px 52px;position:relative;font-size:13.5px;min-height:62px}
+.crit b{position:absolute;left:12px;top:12px;width:30px;height:30px;border-radius:9px;background:var(--red-soft);color:var(--red);display:grid;place-items:center;font-size:14px}
+.flowpills{display:flex;flex-wrap:wrap;gap:8px;align-items:center;margin:12px 0}
+.flowpills span{padding:5px 12px;border-radius:999px;font-size:13px;font-weight:600}
+.flowpills i{color:var(--muted);font-style:normal}
+.pa{background:var(--amber-soft);color:var(--amber)}.pt{background:var(--teal);color:#fff}.pr{background:var(--red-soft);color:var(--red)}
+
+/* portal form mockups */
+.viewer{margin:16px 0;background:#fff;border:1px solid var(--line);border-radius:var(--r);box-shadow:0 1px 3px rgba(90,62,43,.05);overflow:clip}
+.viewer .vt{display:flex;gap:6px;padding:10px 12px;border-bottom:1px solid var(--line);background:#fdf9ef;flex-wrap:wrap;align-items:center}
+.viewer .vt button{font:inherit;font-size:13px;font-weight:600;border:1px solid var(--line);background:#fff;color:var(--muted);padding:6px 12px;border-radius:999px;cursor:pointer}
+.viewer .vt button.on{background:var(--navy);color:#fff;border-color:var(--navy)}
+.viewer .vt .note{margin-left:auto;font-size:12px;color:var(--muted)}
+.viewer .vs figure.shot{margin:0;border:0;box-shadow:none;border-radius:0}
+.pm{font-family:"Segoe UI","Noto Sans Thai",Arial,sans-serif;font-size:13px;background:#f3f4f6;padding:20px 18px 24px;color:#111}
+.pm-wrap{max-width:700px;margin:0 auto}
+.pm-head{background:#141414;color:#fff;border-radius:8px;padding:12px 16px;display:flex;gap:10px;align-items:center}
+.pm-head b{display:block;font-size:14px}.pm-head small{font-size:10.5px;color:#cfcfcf}
+.pm-logo{background:#f5c400;color:#111;font-weight:900;font-size:9.5px;width:32px;height:32px;border-radius:6px;display:grid;place-items:center;flex:none}
+.pm-tabs{display:flex;gap:8px;margin:14px 0 4px;align-items:center;flex-wrap:wrap}
+.pm-tab{padding:6px 14px;border-radius:999px;background:#e5e7eb;font-weight:600;font-size:12.5px;color:#374151}
+.pm-tab.on{background:#141414;color:#f5c400}
+.pm-my{margin-left:auto;border:1px solid #d1d5db;background:#fff;padding:6px 14px;border-radius:999px;font-weight:700;font-size:12.5px}
+.pm-sec{border:1px solid #e5e7eb;background:#fafaf9;border-radius:8px;padding:24px 16px 8px;margin:26px 0 0;position:relative}
+.pm-sec>.t{position:absolute;top:-14px;left:12px;background:#141414;color:#f5c400;font-weight:700;padding:4px 14px;border-radius:999px;font-size:13px}
+.pm-sec>.sub{font-size:11px;color:#6b7280;font-style:italic;margin:-8px 0 10px}
+.pm-row{display:grid;grid-template-columns:1fr 1fr;gap:0 12px}
+.pm-f{margin-bottom:12px}.pm-f.full{grid-column:1/-1}
+.pm-l{font-size:10.5px;font-weight:700;text-transform:uppercase;color:#374151;letter-spacing:.02em;margin-bottom:4px}
+.pm-l .r{color:#dc2626}
+.pm-i{background:#fff;border:1px solid #d1d5db;border-radius:5px;padding:7px 10px;color:#9ca3af;min-height:33px;line-height:1.35}
+.pm-i.v{color:#111}
+.pm-i.sel{position:relative;padding-right:26px}.pm-i.sel::after{content:"▾";position:absolute;right:10px;top:7px;color:#111}
+.pm-i.lock{background:#eceef1;color:#4b5563}.pm-i.lock::before{content:"🔒 "}
+.pm-i.ta{min-height:56px}
+.pm-i.hl{border:2px solid #f5c400;box-shadow:0 0 0 3px rgba(245,196,0,.2)}
+.pm-h{font-size:11px;color:#6b7280;font-style:italic;margin-top:3px}
+.pm-chips{display:flex;flex-wrap:wrap;gap:6px}
+.pm-chip{border:1px solid #d1d5db;border-radius:999px;padding:3px 10px;font-size:10.5px;font-weight:700;background:#fff;text-transform:uppercase;color:#374151}
+.pm-chip::before{content:"☐ "}.pm-chip.on{background:#141414;color:#f5c400;border-color:#141414}.pm-chip.on::before{content:"☑ "}
+.pm-box{border:1px dashed #cbd5e1;border-radius:8px;padding:12px 12px 2px;margin:4px 0 12px;background:#fff}
+.pm-box .bt{display:inline-block;background:#e5e7eb;font-size:11px;font-weight:700;padding:2px 9px;border-radius:999px;margin-bottom:8px}
+.pm-kv{display:grid;grid-template-columns:150px 1fr;gap:4px 10px;font-size:12.5px;margin-bottom:10px}.pm-kv span{color:#6b7280}.pm-kv b{font-weight:600}
+.pm-add{border:1px dashed #9ca3af;border-radius:6px;padding:7px;text-align:center;color:#4b5563;font-weight:600;font-size:12px;margin-bottom:12px;background:#fff}
+.pm-chk{display:flex;gap:8px;align-items:center;margin:0 0 10px;font-weight:600}.pm-chk i{font-style:normal;width:18px;height:18px;border-radius:4px;background:#141414;color:#f5c400;display:grid;place-items:center;font-size:12px}
+.pm-submit{display:block;background:#f5c400;color:#111;font-weight:800;border-radius:8px;padding:11px;text-align:center;margin-top:20px;font-size:14px}
+@media (max-width:640px){.pm-row{grid-template-columns:1fr}.pm-kv{grid-template-columns:1fr}}
+.two{display:grid;grid-template-columns:repeat(auto-fit,minmax(300px,1fr));gap:14px;margin:14px 0}
+.two .c{background:#fff;border:1px solid var(--line);border-radius:var(--r);padding:18px 20px;box-shadow:0 1px 3px rgba(90,62,43,.05)}
+.two .c h3{margin:0 0 8px;font-size:15.5px}
+.two .c.cash{border-top:4px solid var(--amber)}.two .c.acc{border-top:4px solid var(--teal)}
+.two .c .cond{display:inline-block;font-size:12px;font-weight:700;padding:2px 10px;border-radius:999px;margin-bottom:8px}
+.two .c ul{margin:6px 0 0}
+.sheet{background:#fff;border:1px solid var(--line);border-radius:var(--r);margin:14px 0;overflow:hidden;box-shadow:0 1px 3px rgba(90,62,43,.05)}
+.sh-bar{display:flex;gap:10px;align-items:center;padding:10px 14px;border-bottom:1px solid var(--line);background:#fdf9ef;flex-wrap:wrap}
+.sh-ic{width:22px;height:22px;border-radius:5px;background:#0f9d58;color:#fff;display:grid;place-items:center;font-size:13px}
+.sh-tab{background:#e6f4ea;color:#137333;font-size:12px;font-weight:700;padding:2px 10px;border-radius:6px}
+.sh-bar .ex{margin-left:auto}
+.sh-scroll{overflow-x:auto}
+.sheet table{font-size:12.5px;min-width:900px}
+.sheet thead th{background:#fff2cc;color:#3c3c3c;text-transform:none;letter-spacing:0;font-size:12px;border:1px solid #e3e3e3}
+.sheet td{border:1px solid #eee}
+#sugg{position:fixed;z-index:60;background:#fff;border:1px solid var(--line);border-radius:14px;box-shadow:0 18px 50px rgba(90,62,43,.25);overflow:auto;display:none;padding:6px}
+#sugg.on{display:block}
+.sg-h{font-size:11px;font-weight:700;letter-spacing:.08em;text-transform:uppercase;color:var(--muted);padding:8px 10px 4px}
+.sg-it{display:flex;gap:10px;padding:9px 10px;border-radius:10px;cursor:pointer;color:var(--ink);text-decoration:none;align-items:flex-start}
+.sg-it.sel,.sg-it:hover{background:var(--blue-soft)}
+.sg-ic{width:30px;height:30px;flex:none;border-radius:8px;background:#f8f1e2;display:grid;place-items:center;font-size:15px}
+.sg-tx{min-width:0}
+.sg-tx b{display:block;font-size:14px;color:var(--navy);line-height:1.35}
+.sg-tx small{display:block;font-size:12.5px;color:#5c4636;line-height:1.4;margin-top:2px}
+.sg-tx em{display:block;font-style:normal;font-size:11.5px;color:var(--muted);margin-top:3px}
+.sg-tx mark{background:#ffe066;color:inherit;padding:0 1px;border-radius:3px}
+.sg-chips{display:flex;flex-wrap:wrap;gap:6px;padding:6px 10px 10px}
+.sg-chips button{font:inherit;font-size:13px;border:1px solid var(--line);background:#fdf9ef;color:var(--navy);border-radius:999px;padding:5px 12px;cursor:pointer}
+.sg-chips button:hover{background:var(--blue-soft);border-color:#ead3b6}
+.sg-foot{font-size:11.5px;color:var(--muted);padding:6px 10px 8px;border-top:1px solid var(--line)}
+.sg-empty{padding:18px;text-align:center;color:var(--ink);font-size:14px}.sg-empty span{color:var(--muted);font-size:12.5px}
+@keyframes flash{0%,40%{box-shadow:0 0 0 4px #ffe066;background:#fff8d6}100%{box-shadow:0 0 0 0 transparent}}
+.flash{animation:flash 2.2s ease;border-radius:8px}
+.pm-n{display:inline-grid;place-items:center;width:20px;height:20px;border-radius:50%;background:#e11d48;color:#fff;font-style:normal;font-size:11px;font-weight:800;margin-right:6px;vertical-align:1px;box-shadow:0 0 0 3px rgba(225,29,72,.18);font-family:"Be Vietnam Pro",sans-serif;letter-spacing:0;text-transform:none}
+.pm-sec>.t .pm-n{background:#e11d48;box-shadow:0 0 0 2px #141414}
+.pm-grid{display:grid;grid-template-columns:minmax(0,1.3fr) minmax(280px,1fr);background:#f3f4f6}
+.pm-grid>div>.pm{padding-right:6px}
+.gd{background:#fff;border-left:1px solid var(--line);padding:16px 16px 20px;position:sticky;top:60px;align-self:start;max-height:calc(100vh - 80px);overflow:auto}
+.gd-h{font-weight:800;color:var(--navy);font-size:14px;margin-bottom:8px}
+.gd ol{list-style:none;padding:0;margin:0}
+.gd li{display:flex;gap:10px;padding:8px;border-radius:10px;margin:0 0 2px;cursor:default;transition:background .15s}
+.gd li>i{flex:none;width:22px;height:22px;border-radius:50%;background:#e11d48;color:#fff;font-style:normal;font-size:11.5px;font-weight:800;display:grid;place-items:center;margin-top:1px}
+.gd li b{display:block;font-size:13.5px;color:var(--navy)}
+.gd li p{margin:2px 0 0;font-size:12.8px;line-height:1.45;color:#5c4636}
+.gd li code{display:inline-block;margin-top:4px;font-size:11.5px;background:#fff7d6;color:#6b4b00;white-space:normal}
+.gd-err{margin-top:10px;background:var(--red-soft);border-radius:10px;padding:10px 12px;font-size:12.8px;color:#962d22}
+.gd-err ul{margin:4px 0 0;padding-left:18px}.gd-err li{display:list-item;padding:0;margin:2px 0}
+.pm-glow{background:#fff7d6 !important;outline:2px solid #f5c400;outline-offset:2px;border-radius:8px}
+.pm-n.pm-glow{outline:none;transform:scale(1.25)}
+@media (max-width:1100px){.pm-grid{grid-template-columns:1fr}.gd{position:static;max-height:none;border-left:0;border-top:1px solid var(--line)}}
+.viewer .vlab{font-weight:700;color:var(--navy);font-size:13.5px}
+.vs{border-top:1px solid var(--line);background:#fdf9ef;padding:12px}
+.vs-h{font-weight:700;color:var(--navy);font-size:13.5px;margin:0 0 8px 2px}
+.vs figure.shot{margin:0;border:1px solid var(--line)!important;border-radius:10px!important;background:#fff}
+.topbar{align-items:center}
+.tb-r{display:flex;gap:14px;align-items:center}
+.lang{display:inline-flex;background:#fff8dc;border:1px solid #f1dc8f;border-radius:999px;padding:3px;gap:2px;flex:none}
+.lang button{font:inherit;font-size:12.5px;font-weight:600;border:0;background:transparent;color:#7a5c00;padding:5px 12px;border-radius:999px;cursor:pointer;white-space:nowrap}
+.lang button:hover{background:#fff1b8}
+.lang button.on{background:#ffe58a;color:#4a3700;box-shadow:0 1px 2px rgba(122,92,0,.2)}
+html[lang="th"] body{line-height:1.7}
+svg text{font-family:"Be Vietnam Pro","Noto Sans Thai",sans-serif}
+@media (max-width:700px){.tb-note{display:none}}
+.menu-btn{display:none}
+@media (max-width:900px){
+  .layout{grid-template-columns:1fr}
+  aside{position:static;height:auto;display:none}
+  aside.open{display:block}
+  .menu-btn{display:block;margin:12px 16px;padding:9px 14px;border-radius:9px;border:1px solid var(--line);background:#fff;font:inherit}
+  .content{padding:20px 16px}
+  .topbar{padding:10px 16px}
+  .lead{margin-left:0}
+}
+ol.walk{counter-reset:w;list-style:none;padding:0;margin:14px 0}ol.walk>li{counter-increment:w;position:relative;padding:10px 14px 10px 50px;margin:0 0 8px;background:#fff;border:1px solid var(--line);border-radius:12px;font-size:14.5px}ol.walk>li::before{content:counter(w);position:absolute;left:12px;top:9px;width:26px;height:26px;border-radius:50%;background:var(--teal);color:#fff;display:grid;place-items:center;font-weight:700;font-size:13px}ol.walk>li ul{margin:6px 0 0;padding-left:18px}ol.walk>li ul li{margin:3px 0}#portal-steps details>summary{font-size:15.5px;padding:4px 0}#portal-steps details[open]>summary{margin-bottom:8px}
+.gtag{display:inline-block;margin:30px 0 4px;padding:3px 10px;border:1px solid #e6c46a;border-radius:6px;background:#fff8e1;color:#8a6512;font:700 11.5px/1.4 ui-monospace,monospace;letter-spacing:.12em;text-transform:uppercase}h2.gh{margin:6px 0 4px;font-size:22px;border:0;padding:0}h2.gh::before{display:none}.gsub{color:var(--muted,#8a7360);margin:0 0 14px}.gcard{background:#fff;border:1px solid var(--line);border-radius:16px;padding:20px 22px;margin:0 0 16px}.gcard h3{display:flex;align-items:center;gap:10px;margin:0 0 12px;font-size:16.5px;color:var(--navy)}.gnum{display:inline-grid;place-items:center;min-width:22px;height:22px;padding:0 6px;border-radius:5px;background:#1f1a14;color:#f5c542;font-size:12px;font-weight:800}h3.gsubh{margin-top:22px;padding-top:16px;border-top:1px dashed var(--line)}.gcard ol.walk>li{border:0;background:none;padding:6px 0 6px 40px;margin:0}.gcard ol.walk>li::before{left:0;top:5px;background:#f5c542;color:#1f1a14}ol.sub{margin:8px 0 4px;padding-left:20px;list-style:lower-alpha}ol.sub li{margin:3px 0}.gnote{display:block;color:#8a7360;font-size:13px;margin-top:3px}.gflow{display:flex;flex-wrap:wrap;align-items:center;gap:8px;margin:6px 0 12px}.gflow span{background:#fff;border:1px solid var(--line);border-radius:8px;padding:6px 12px;font-weight:600;font-size:13.5px}.gflow i{color:#b9a58c;font-style:normal}.gbox{display:flex;gap:10px;border-radius:10px;padding:12px 14px;margin:12px 0;font-size:14px;border-left:4px solid}.gbox.note{background:#fffbea;border-color:#e6c46a}.gbox.warn{background:#fdf1ee;border-color:#e8a598}.gshots{display:grid;grid-template-columns:repeat(auto-fit,minmax(260px,1fr));gap:12px;margin-top:10px}.gshots figure{margin:0}
+</style>
+</head>
+<body>
+<button class="menu-btn" id="menuBtn">☰ Mục lục</button>
+<div class="layout">
+<aside id="side">
+  <div class="brand">
+    <svg width="40" height="40" viewBox="0 0 40 40"><rect width="40" height="40" rx="10" fill="#fff"/><rect x="5" y="10" width="30" height="20" rx="2" fill="#a51931"/><rect x="5" y="13.33" width="30" height="13.34" fill="#f4f5f8"/><rect x="5" y="16.67" width="30" height="6.66" fill="#2d2a4a"/></svg>
+    <div><b>Thailand BD Playbook</b><small>WeMasterTrade · BD Thailand</small></div>
+  </div>
+  <input class="search" id="q" type="search" placeholder="🔍  Tìm: KPI, FUD, mã giảm giá…  ( / )" autocomplete="off">
+  <nav id="nav"></nav>
+  <div class="side-foot">
+    <div id="todoCount"></div>
+    <button id="todoBtn">Chỉ hiện mục cần điền</button>
+  </div>
+</aside>
+
+<main>
+<div class="topbar"><span>WeMasterTrade · <b id="crumb">Tổng quan</b></span><span class="tb-r"><span class="tb-note">Tài liệu nội bộ · không chia sẻ ra ngoài</span><span class="lang" id="lang" data-noi18n style="display:none"><button data-l="vi" class="on">🇻🇳 Tiếng Việt</button><button data-l="km">🇰🇭 ភាសាខ្មែរ</button></span></span></div>
+<div class="content">
+
+<!-- ================= HOME ================= -->
+<section id="home" data-title="Tổng quan" data-group="Bắt đầu" data-num="★">
+  <div class="hero">
+    <svg class="deco" width="320" height="220" viewBox="0 0 320 220"><g fill="none" stroke="#fff" stroke-width="2"><circle cx="230" cy="90" r="80"/><circle cx="230" cy="90" r="50"/><path d="M20 200 L90 140 L140 160 L210 80 L300 40"/></g></svg>
+    <div class="tag">WeMasterTrade · Business Development</div>
+    <h1>Thailand BD Playbook</h1>
+    <p>Sổ tay vận hành cho BD thị trường Thái Lan: deadline hằng tháng, KPI, quản lý AP, AP Elite, quy trình KOL từ lúc duyệt đến lúc thanh toán, FUD, phỏng vấn trader, community, event và ticket cho Risk Team.</p>
+    <div class="formula"><span>Hằng ngày</span><i>→</i><span>1 &amp; 15: FUD</span><i>→</i><span>15–23: Event plan</span><i>→</i><span>20–28: Test</span><i>→</i><span>25–28: KPI</span></div>
+    <div class="meta"><span>Thị trường: <b>Thái Lan</b></span><span>Múi giờ deadline: <b>GMT+7</b></span><span>Hỏi về quy trình: <b>Audit Team</b></span><span>Cập nhật: <b>07/12/2026</b></span></div>
+  </div>
+  <h2>Đi nhanh tới</h2>
+  <div class="grid">
+    <a class="tile" href="#portal"><div class="ic" style="background:var(--navy);color:#fff">◆</div><b>Playbook Portal</b><span>Đăng nhập, form, quyền BD Lead</span></a>
+    <a class="tile" href="#portal-steps"><div class="ic" style="background:var(--teal);color:#fff">▶</div><b>Portal: từng bước</b><span>Hướng dẫn điền từng form, từng bước</span></a>
+    <a class="tile" href="#timeline"><div class="ic" style="background:var(--blue-soft)">🗓️</div><b>1. Timeline hằng tháng</b><span>Các mốc FUD, Event, Test, KPI</span></a>
+    <a class="tile" href="#fud"><div class="ic" style="background:var(--red-soft)">🛡️</div><b>2. FUD Report</b><span>8 dấu hiệu, khẩn hay thường</span></a>
+    <a class="tile" href="#kpi"><div class="ic" style="background:var(--teal-soft)">🎯</div><b>3. KPI &amp; hoa hồng</b><span>Trên 80 điểm mới có hoa hồng</span></a>
+    <a class="tile" href="#ap"><div class="ic" style="background:var(--violet-soft)">🤝</div><b>4. AP &amp; AP Elite</b><span>Onboard, pipeline HubSpot, Portal</span></a>
+    <a class="tile" href="#kol"><div class="ic" style="background:var(--amber-soft)">📣</div><b>5. Quy trình KOL</b><span>Từ duyệt đến thanh toán, 7 mục con</span></a>
+    <a class="tile" href="#interview"><div class="ic" style="background:var(--blue-soft)">🎙️</div><b>6. Phỏng vấn PO &amp; Trader Stories</b><span>Bắt buộc trước mọi payout</span></a>
+    <a class="tile" href="#community"><div class="ic" style="background:var(--teal-soft)">💬</div><b>7. Community &amp; Social</b><span>Ai đăng gì, ở đâu</span></a>
+    <a class="tile" href="#events"><div class="ic" style="background:var(--violet-soft)">🎉</div><b>8. Event hằng tháng</b><span>Lên kế hoạch và triển khai</span></a>
+    <a class="tile" href="#hubspot"><div class="ic" style="background:var(--red-soft)">🎫</div><b>9. HubSpot ticket</b><span>Yêu cầu Risk Team tạo mã, tài khoản</span></a>
+  </div>
+</section>
+
+<!-- ================= PORTAL ================= -->
+<section id="portal" data-title="Playbook Portal" data-group="Bắt đầu" data-num="◆">
+  <div class="sec-head"><div class="sec-num">◆</div><h1>WMT Playbook Portal</h1></div>
+  <p class="lead">Từ 14/09/2026, mọi hồ sơ KOL và AP Elite (mới, Renewal, Cooperation Report) nộp trên <a href="https://playbook.wemastertrade.com/" target="_blank" rel="noopener">playbook.wemastertrade.com</a> thay cho form Microsoft Lists cũ.</p>
+  <figure class="shot"><img src="img/portal-01.jpg" alt="Trang chủ Playbook Portal" class="zoom" loading="lazy"><figcaption>Trang chủ Portal: vào tab Forms để mở các form nộp hồ sơ</figcaption></figure>
+  <h2>Đăng nhập</h2>
+  <div class="steps">
+    <div class="step"><div class="n">1</div><b>Xin link mời</b><p>Portal chỉ đăng ký qua lời mời. Chưa có tài khoản thì liên hệ dylan.le@wemastertrade.com hoặc bill.vu@wemastertrade.com.</p></div>
+    <div class="step"><div class="n">2</div><b>Đăng nhập</b><p>Dùng email và mật khẩu công ty, bấm Log in.</p></div>
+    <div class="step"><div class="n">3</div><b>Vào tab Forms</b><p>Chọn KOL Submission, AP Elite Submission hoặc FUD Post Report.</p></div>
+  </div>
+  <h2>Các form BD dùng trên Portal</h2>
+  <div class="grid">
+    <a class="tile" href="#kol-forms"><div class="ic" style="background:var(--amber-soft)">📣</div><b>KOL Submission</b><span>New KOL · Renewal · Cooperation Report</span></a>
+    <a class="tile" href="#ap-portal"><div class="ic" style="background:var(--violet-soft)">🤝</div><b>AP Elite Submission</b><span>New AP · Renewal · Cooperation Report</span></a>
+    <a class="tile" href="#fud"><div class="ic" style="background:var(--red-soft)">🛡️</div><b>FUD Post Report</b><span>Ngày 1 và 15, hoặc ngay lập tức nếu khẩn</span></a>
+    <a class="tile" href="#portal-steps"><div class="ic" style="background:var(--teal-soft)">▶</div><b>Hướng dẫn từng bước</b><span>Cách điền từng form trên Portal</span></a>
+  </div>
+  <h2>BD Staff và BD Lead</h2>
+  <div class="tw"><table>
+    <thead><tr><th>Quyền</th><th>BD Staff</th><th>BD Lead ✦</th></tr></thead>
+    <tbody>
+      <tr><td class="k">Xem hồ sơ</td><td>Chỉ hồ sơ mình nộp</td><td>Hồ sơ của mình + cả team, cả KOL và AP Elite</td></tr>
+      <tr><td class="k">Nộp hồ sơ</td><td>Chỉ cho bản thân</td><td>Có thêm <b>Submit on Behalf Of</b>: nộp thay thành viên, hồ sơ vẫn ghi tên người đó</td></tr>
+      <tr><td class="k">Cập nhật Purchase / Payment / Risk Team / PO Payout status</td><td>Chỉ hồ sơ của mình</td><td>Toàn bộ team</td></tr>
+      <tr><td class="k">Approve / Reject</td><td>Không</td><td>Không. KOL do MKT quyết; AP Elite do MKT rồi BOD</td></tr>
+    </tbody></table></div>
+  <figure class="shot"><img src="img/portal-10.jpg" alt="Submit on Behalf Of" class="zoom" loading="lazy"><figcaption>BD Lead: chọn "Submit on Behalf Of" để nộp thay thành viên team</figcaption></figure>
+  <h2>Tài liệu gốc</h2>
+  <div class="grid" style="grid-template-columns:repeat(auto-fit,minmax(300px,1fr))">
+    <a class="tile" href="https://wemastertrade.sharepoint.com/:u:/s/WeMasterTrade/IQACIqlcl3XPSIaYaYKv-zGOAWw-N0fFcZ1LggDBCF2uvmo?e=EPnVCC" target="_blank" rel="noopener"><div class="ic" style="background:var(--blue-soft)">📘</div><b>Playbook Form Guide ↗</b><span>Hướng dẫn Portal cho BD Staff &amp; BD Lead (SharePoint)</span></a>
+    <a class="tile" href="https://wemastertrade.sharepoint.com/:u:/s/BD710/IQB_8UOe62o9QKTgWP7VX3GcAYKVeQRp5SZSL9sRLeopZ4c?e=mYMv3c" target="_blank" rel="noopener"><div class="ic" style="background:var(--amber-soft)">📙</div><b>KOL/KOC Process Guide ↗</b><span>Tiêu chí chọn, định giá, quy tắc YouTube, bằng chứng (SharePoint)</span></a>
+  </div>
+  <h2>Lưu ý chung</h2>
+  <ul>
+    <li>Đã Submit thì không sửa được. KOL: dùng Renewal. AP Elite: nộp hồ sơ mới.</li>
+    <li>Nhãn Pending / Pending BOD nghĩa là đang chờ duyệt, BD không cần làm gì thêm cho đến khi có quyết định.</li>
+    <li>Purchase / Payment / Risk Team / PO Payout status là trạng thái nội bộ của BD, tách biệt với quyết định Approve/Reject của MKT/BOD.</li>
+    <li>Lỗi Portal: liên hệ bill.vu@wemastertrade.com hoặc BD Leader. Hướng dẫn đầy đủ: <a href="https://wemastertrade.sharepoint.com/:u:/s/WeMasterTrade/IQACIqlcl3XPSIaYaYKv-zGOAWw-N0fFcZ1LggDBCF2uvmo?e=IaONtg" target="_blank" rel="noopener">Playbook Form Guide</a>.</li>
+  </ul>
+</section>
+
+<!-- ================= PORTAL STEP BY STEP ================= -->
+<section id="portal-steps" data-title="Portal: từng bước" data-group="Bắt đầu" data-num="▶">
+  <div class="sec-head"><div class="sec-num">▶</div><h1>Điền form trên Portal: từng bước</h1></div>
+  <p class="lead">Cách đăng nhập, nộp hồ sơ và theo dõi hồ sơ của mình trên WMT Playbook Portal, cho cả quy trình KOL và AP Elite. Theo đúng Playbook Form Guide chính thức.</p>
+
+  <!-- LOGIN -->
+  <div class="gtag">Bắt đầu</div>
+  <h2 class="gh">Đăng nhập Portal</h2>
+  <p class="gsub">Dùng chung cho cả KOL và AP Elite. Chỉ cần đăng nhập một lần.</p>
+  <div class="gcard">
+    <ol class="walk">
+      <li>Vào WMT Playbook Portal: <a href="https://playbook.wemastertrade.com/" target="_blank" rel="noopener">playbook.wemastertrade.com</a>.</li>
+      <li>Nhập <b>Email</b> và <b>Password</b> công ty, bấm <b>Log in</b>.<br><span class="gnote">Portal chỉ đăng ký qua lời mời. Nhờ Audit Team / Admin (dylan.le@wemastertrade.com hoặc bill.vu@wemastertrade.com) tạo link mời cho email của bạn, rồi mở link đó để đăng ký.</span></li>
+      <li>Vào tab <b>Forms</b>, chọn <code class="nm">KOL Submission</code> hoặc <code class="nm">AP Elite Submission</code> để bắt đầu.</li>
+    </ol>
+    <figure class="shot"><img src="img/portal-01.jpg" alt="Trang chủ Portal" class="zoom" loading="lazy"><figcaption>Đăng nhập → trang chủ Portal → tab Forms</figcaption></figure>
+  </div>
+
+  <!-- KOL -->
+  <div class="gtag">Quy trình · KOL</div>
+  <h2 class="gh">Nộp và theo dõi hồ sơ KOL</h2>
+  <p class="gsub">4 việc chính: nộp hồ sơ mới, gia hạn, theo dõi trạng thái, và nộp cooperation report sau khi được duyệt.</p>
+
+  <div class="gcard">
+    <h3><span class="gnum">1</span>Nộp hồ sơ KOL mới</h3>
+    <ol class="walk">
+      <li>Vào <code class="nm">KOL Submission</code> → Product <b>WMT</b> → tab <b>New KOL / Renewal</b> → Request Type <b>New KOL</b>.</li>
+      <li>Điền thông tin KOL và tối đa 7 kênh mạng xã hội (mỗi kênh gồm Platform / Link / Follower / Detail).</li>
+      <li>Điền chi tiết hợp tác và chi phí, gắn link bằng chứng, rồi bấm <b>Submit</b>.</li>
+    </ol>
+    <div class="tw"><table>
+      <thead><tr><th>Trường</th><th>*</th><th>Ghi chú</th></tr></thead>
+      <tbody>
+        <tr><td class="k">Name</td><td>*</td><td>Tên KOL (tên hiển thị trên kênh chính)</td></tr>
+        <tr><td class="k">Country</td><td>*</td><td>Quốc gia KOL hoạt động</td></tr>
+        <tr><td class="k">Active Platforms (#)</td><td>*</td><td>Số kênh khai báo bên dưới (tối đa 7)</td></tr>
+        <tr><td class="k">Collaboration Type / Detail</td><td>*</td><td>Hình thức hợp tác và mô tả chi tiết</td></tr>
+        <tr><td class="k">Collaboration History (+ Notes)</td><td></td><td>Lịch sử hợp tác của KOL với brand khác, không phải WMT</td></tr>
+        <tr><td class="k">Channel 1–7: Platform / Link / Follower / Detail</td><td>*</td><td>Mỗi kênh một khối, đúng số đã nhập ở "Active Platforms". Link là trang kênh; Follower nhập số liền (500000)</td></tr>
+        <tr><td class="k">Deal Cost</td><td>*</td><td>Số tiền mặt đề xuất trả KOL, ghi rõ loại tiền (vd: 1200 USD)</td></tr>
+        <tr><td class="k">Term of Payout</td><td>*</td><td>Số đợt thanh toán</td></tr>
+        <tr><td class="k">Cash Payment Details</td><td>*</td><td>Lịch thanh toán (vd: 2 đợt: 50% sau khi chốt brief, 50% sau khi giao đủ)</td></tr>
+        <tr><td class="k">Additional Perks</td><td></td><td>Quà hoặc ưu đãi thêm (vd: 5 tài khoản trị giá $10,000)</td></tr>
+        <tr><td class="k">Start Date / End Date</td><td></td><td>Thời gian hợp tác dự kiến</td></tr>
+        <tr><td class="k">HubSpot Link</td><td></td><td>Link deal trên HubSpot</td></tr>
+        <tr><td class="k">Link Proof</td><td>*</td><td>Bằng chứng trao đổi / thỏa thuận (1 thư mục OneDrive Audit/MKT mở được)</td></tr>
+        <tr><td class="k">Reason (Why Good Fit)</td><td></td><td>Lý do KOL phù hợp. MKT chấm điểm dựa vào phần này</td></tr>
+      </tbody></table></div>
+    <figure class="shot"><img src="img/portal-02.jpg" alt="Form New KOL" class="zoom" loading="lazy"><figcaption>Form New KOL Submission</figcaption></figure>
+  </div>
+
+  <div class="gcard">
+    <h3><span class="gnum">2</span>Gia hạn KOL (Renewal)</h3>
+    <ol class="walk">
+      <li>Vào <code class="nm">KOL Submission</code> → Request Type <b>KOL Renewal</b>.</li>
+      <li>Chọn KOL <span class="pill p-teal">Approved</span> cần gia hạn. Hệ thống tự khóa <b>Name</b> và <b>Country</b>.</li>
+      <li>Cập nhật chi phí, thời hạn và các thông tin còn lại, rồi bấm <b>Submit</b>. Renewal là hồ sơ mới, đi lại toàn bộ luồng duyệt.</li>
+    </ol>
+    <div class="gbox note"><span>📌</span><div><b>Lưu ý:</b> chỉ dùng KOL Renewal khi KOL đã có KOL ID.</div></div>
+    <figure class="shot"><img src="img/portal-03.jpg" alt="Form Renewal" class="zoom" loading="lazy"><figcaption>Form Renewal, Name / Country bị khóa</figcaption></figure>
+  </div>
+
+  <div class="gcard">
+    <h3><span class="gnum">3</span>Theo dõi trạng thái: My Submissions</h3>
+    <p>Mỗi hồ sơ đi qua 5 mốc (Flow Health):</p>
+    <div class="gflow"><span>📨 Submitted</span><i>→</i><span>🔔 Teams Notified</span><i>→</i><span>🔍 MKT Review</span><i>→</i><span>✅ Decision</span><i>→</i><span>📄 PDF Generated</span></div>
+    <p>Kết quả hiện bằng nhãn trong My Submissions: <span class="pill p-amb">Pending</span> <span class="pill p-teal">Approved</span> <span class="pill p-red">Rejected</span></p>
+    <div class="gbox warn"><span>⚠️</span><div><b>Lưu ý:</b> MKT quyết định Approve/Reject. BD không sửa được hồ sơ đã nộp. Cần sửa thì liên hệ MKT hoặc nộp Renewal mới.</div></div>
+    <figure class="shot"><img src="img/portal-04.jpg" alt="My Submissions" class="zoom" loading="lazy"><figcaption>Danh sách My Submissions với nhãn trạng thái</figcaption></figure>
+
+    <h3 class="gsubh">🔁 Purchase Request &amp; Payment Request trong Flow Health</h3>
+    <p>Ngoài 5 mốc trên, Flow Health có 2 mục BD phải tự đánh dấu: <b>Purchase Request</b> và <b>Payment Request</b>.</p>
+    <ol class="walk">
+      <li>KOL đã <span class="pill p-teal">Approved</span> thì lấy <b>MKT Approval Link (PDF)</b> trước. Form Purchase Request sẽ hỏi link này.
+        <ol class="sub">
+          <li>Vào <code class="nm">KOL Submission</code> → tab <b>New KOL / Renewal</b> → bấm <b>My Submissions</b>.</li>
+          <li>Tab <b>KOL Requests</b> → bấm vào KOL đã Approved → kéo xuống cuối → bấm <b>📁 View PDF Report (SharePoint)</b>.</li>
+          <li>File PDF mở trên SharePoint. Copy link trên thanh địa chỉ trình duyệt.</li>
+        </ol>
+        <div class="gshots">
+          <figure class="shot"><img src="img/pdf-01.jpg" alt="Nút My Submissions" class="zoom" loading="lazy"><figcaption>a. KOL Submission → My Submissions</figcaption></figure>
+          <figure class="shot"><img src="img/pdf-02.jpg" alt="Link View PDF Report" class="zoom" loading="lazy"><figcaption>b. KOL đã Approved → View PDF Report (SharePoint)</figcaption></figure>
+        </div>
+      </li>
+      <li>Nộp <b>Purchase Request</b> (<a href="#kol-finance">mục 5.5</a>) theo thỏa thuận đã duyệt. Điền form đến cuối: ô <b>MKT Approval Link (PDF)</b> chỉ hiện ở cuối form, ngay trên nút Submit. Dán link vào, rồi bấm <b>Submit</b>.
+        <figure class="shot"><img src="img/pdf-03.jpg" alt="Ô MKT Approval Link" class="zoom" loading="lazy"><figcaption>Purchase Request: MKT Approval Link (PDF) là ô cuối cùng</figcaption></figure>
+      </li>
+      <li>Xong thì quay lại <code class="nm">Flow Health</code>, chọn <b>Purchase Request</b>, bấm <b>Mark as done</b>.</li>
+      <li>Sau đó nộp <b>KOL Cooperation Report</b> cho đợt hợp tác này (bước 4 bên dưới).</li>
+      <li>Thanh toán xong (<b>Payment Request</b>) thì quay lại <code class="nm">Flow Health</code>, chọn <b>Payment Request</b>, bấm <b>Mark as done</b>.</li>
+    </ol>
+    <div class="gbox note"><span>📌</span><div><b>Quy tắc chung:</b> mỗi khi xong một Purchase hoặc Payment, quay lại Flow Health bấm Mark as done. Hệ thống không tự đánh dấu.</div></div>
+    <figure class="shot"><img src="img/portal-05.jpg" alt="Flow Health Mark as done" class="zoom" loading="lazy"><figcaption>Flow Health: chọn Purchase / Payment Request → Mark as done</figcaption></figure>
+  </div>
+
+  <div class="gcard">
+    <h3><span class="gnum">4</span>Sau khi duyệt: Cooperation Report</h3>
+    <ol class="walk">
+      <li>Vào <code class="nm">KOL Submission</code> → tab <b>Cooperation Report</b> → chọn KOL đã Approved.</li>
+      <li>Báo cáo kết quả từng đợt payout: <b>Term of Payout*</b>, <b>Deal Cost of this Payout*</b>, <b>Report Date*</b>, <b>Link Proof*</b>, <b>Contract PDF Link*</b>, số liệu từng kênh, <b>BD Comment</b>, <b>KOL Email</b>. Rồi bấm <b>Submit</b>.</li>
+    </ol>
+    <div class="gbox warn"><span>⚠️</span><div><b>Đừng quên:</b> xong purchase / payment thì BD tự cập nhật Purchase Request / Payment Request trong Flow Health (bước 3 ở trên). MKT không cập nhật thay.</div></div>
+    <figure class="shot"><img src="img/portal-06.jpg" alt="Cooperation Report" class="zoom" loading="lazy"><figcaption>Form Cooperation Report</figcaption></figure>
+  </div>
+
+  <!-- AP ELITE -->
+  <div class="gtag">Quy trình · AP Elite</div>
+  <h2 class="gh">Nộp và theo dõi hồ sơ AP Elite</h2>
+  <p class="gsub">Quy trình duyệt cho Affiliate Partner hạng Elite. Chạy song song với KOL, có thêm vòng duyệt cuối của BOD.</p>
+
+  <div class="gcard">
+    <h3><span class="gnum">1</span>Nộp AP Elite mới / Renewal</h3>
+    <ol class="walk">
+      <li>Vào <code class="nm">AP Elite Submission</code> → chọn Request Type: <b>New AP</b> hoặc <b>Renewal</b> (Renewal thì chọn AP cần gia hạn).</li>
+      <li>Điền thông tin AP và kênh chính, tối đa 5 Community và 5 kênh social phụ (không bắt buộc, trừ Community 1).</li>
+      <li>Chọn gói và bấm <b>Submit</b>.</li>
+    </ol>
+    <div class="tw"><table>
+      <thead><tr><th>Trường</th><th>*</th><th>Ghi chú</th></tr></thead>
+      <tbody>
+        <tr><td class="k">AP Elite Name</td><td>*</td><td>Tên AP Elite</td></tr>
+        <tr><td class="k">BD Market</td><td>*</td><td>Thị trường BD phụ trách: Thailand</td></tr>
+        <tr><td class="k">AP Country</td><td>*</td><td>Quốc gia của AP</td></tr>
+        <tr><td class="k">AP Email</td><td></td><td>Email liên hệ</td></tr>
+        <tr><td class="k">HubSpot Link</td><td>*</td><td>Link deal trên HubSpot (tạo contact/deal trước)</td></tr>
+        <tr><td class="k">Main Channel: Platform / Link / Members-Followers</td><td>*</td><td>Kênh chính của AP</td></tr>
+        <tr><td class="k">Community 1</td><td>*</td><td>Community chính (Platform / Link / Members)</td></tr>
+        <tr><td class="k">Community 2–5</td><td></td><td>Community phụ, tối đa 5</td></tr>
+        <tr><td class="k">Social Channel 1–5</td><td></td><td>Kênh social phụ, không bắt buộc</td></tr>
+        <tr><td class="k">Package Requested</td><td>*</td><td>Gói AP Elite đề xuất</td></tr>
+        <tr><td class="k">Additional Notes</td><td></td><td>Ghi chú thêm cho MKT / BOD</td></tr>
+      </tbody></table></div>
+    <figure class="shot"><img src="img/portal-07.jpg" alt="Form AP Elite" class="zoom" loading="lazy"><figcaption>Form New AP Elite Submission</figcaption></figure>
+  </div>
+
+  <div class="gcard">
+    <h3><span class="gnum">2</span>Theo dõi trạng thái: My AP Elite Submissions</h3>
+    <p>AP Elite có thêm một vòng duyệt so với KOL. MKT duyệt trước, BOD duyệt cuối:</p>
+    <div class="gflow"><span>📨 Pending MKT</span><i>→</i><span>🧭 Pending BOD</span><i>→</i><span>✅ Approved</span></div>
+    <p>Các nhãn: <span class="pill p-amb">Pending MKT</span> <span class="pill p-amb">Pending BOD</span> <span class="pill p-teal">Approved</span> <span class="pill p-red">Rejected by MKT</span> <span class="pill p-red">Rejected by BOD</span></p>
+    <div class="gbox warn"><span>⚠️</span><div><b>Lưu ý:</b> Rejected by MKT thì hồ sơ dừng luôn, BOD không thấy. BD không sửa được hồ sơ đã nộp; sai thông tin thì nộp hồ sơ mới.</div></div>
+    <figure class="shot"><img src="img/portal-08.jpg" alt="My AP Elite Submissions" class="zoom" loading="lazy"><figcaption>My AP Elite Submissions với nhãn trạng thái</figcaption></figure>
+  </div>
+
+  <div class="gcard">
+    <h3><span class="gnum">3</span>Sau khi duyệt: Cooperation Report &amp; cập nhật trạng thái</h3>
+    <ol class="walk">
+      <li>Vào <code class="nm">AP Elite Submission</code> → tab <b>AP Elite Cooperation Report</b>. Chọn AP đã Approved, điền <b>Payment Date*</b>, <b>Views*</b>, <b>Registrations*</b>, <b>Purchases*</b> của kỳ báo cáo.</li>
+      <li>Tick đủ 3 mục xác nhận, rồi đính kèm <b>Proof of Task Completion*</b>: Deliverables completed · Registration Tracking Link complete · Promo code complete.</li>
+      <li>Report được duyệt thì BD tự cập nhật <b>Risk Team Review Status</b> và <b>PO Payout Status</b>. Chỉ BD mới đổi được hai trạng thái này.</li>
+    </ol>
+    <figure class="shot"><img src="img/portal-09.jpg" alt="Flow Health AP Elite" class="zoom" loading="lazy"><figcaption>Flow Health AP Elite: PO Payout của từng chu kỳ → Mark as done</figcaption></figure>
+  </div>
+
+  <!-- BD LEAD -->
+  <div class="gtag">Vai trò · BD Lead</div>
+  <h2 class="gh">Dành cho BD Lead</h2>
+  <div class="gcard">
+    <p>BD Lead làm được mọi việc của BD Staff, cộng thêm quyền quản lý team ở cả hai quy trình:</p>
+    <ul>
+      <li>Xem hồ sơ của mình và cả team (KOL &amp; AP Elite).</li>
+      <li><b>Submit on Behalf Of</b>: nộp thay thành viên team; hồ sơ vẫn ghi tên người đó.</li>
+      <li>Cập nhật Purchase / Payment / Risk Team / PO Payout status cho cả team.</li>
+    </ul>
+    <div class="gbox warn"><span>⚠️</span><div><b>Quan trọng:</b> BD Lead không có quyền Approve/Reject. KOL do MKT quyết; AP Elite do MKT rồi BOD.</div></div>
+    <figure class="shot"><img src="img/portal-10.jpg" alt="Submit on Behalf Of" class="zoom" loading="lazy"><figcaption>Chọn "Submit on Behalf Of"</figcaption></figure>
+  </div>
+
+  <!-- NOTES -->
+  <h2 class="gh">Lưu ý chung</h2>
+  <div class="gcard">
+    <ul>
+      <li>Đã Submit thì không sửa được. KOL: dùng Renewal. AP Elite: nộp hồ sơ mới.</li>
+      <li>Nhãn Pending / Pending BOD nghĩa là hồ sơ đang được duyệt. Không cần làm gì cho đến khi có quyết định.</li>
+      <li>Purchase / Payment / Risk Team / PO Payout status là trạng thái nội bộ của BD, tách biệt với quyết định Approve/Reject của MKT/BOD.</li>
+      <li>Cần hỗ trợ: liên hệ team MKT phụ trách hoặc BD Lead.</li>
+    </ul>
+  </div>
+</section>
+
+<!-- ================= 1 TIMELINE ================= -->
+<section id="timeline" data-title="Timeline hằng tháng" data-group="Vận hành hằng tháng" data-num="1">
+  <div class="sec-head"><div class="sec-num">1</div><h1>Timeline và deadline hằng tháng</h1></div>
+  <p class="lead">Các mốc nộp báo cáo và kế hoạch cố định mỗi tháng. Giờ tính theo GMT+7.</p>
+  <div class="diagram">
+    <svg viewBox="0 0 900 250" font-family="Be Vietnam Pro, sans-serif">
+      <g font-size="10.5" fill="#8a7360" text-anchor="middle">
+        <!-- day ticks -->
+        <g id="ticks"></g>
+      </g>
+      <g font-size="13" font-weight="600" fill="#5a3e2b">
+        <text x="12" y="82">FUD Report</text>
+        <text x="12" y="127">Kế hoạch Event</text>
+        <text x="12" y="172">Monthly Test</text>
+        <text x="12" y="217">Monthly KPI Report</text>
+      </g>
+      <g stroke="#efe4cc"><line x1="190" y1="100" x2="872" y2="100"/><line x1="190" y1="145" x2="872" y2="145"/><line x1="190" y1="190" x2="872" y2="190"/></g>
+      <!-- FUD diamonds -->
+      <g fill="#a0672f"><path d="M201 64 l11 13 -11 13 -11 -13z"/><path d="M509 64 l11 13 -11 13 -11 -13z"/></g>
+      <text x="218" y="82" font-size="11.5" fill="#7a4a1f">Ngày 1 · kỳ 15 → cuối tháng trước</text>
+      <text x="526" y="82" font-size="11.5" fill="#7a4a1f">Ngày 15 · kỳ 1 → 15</text>
+      <!-- bars -->
+      <rect x="498" y="110" width="198" height="26" rx="13" fill="#c2853d"/><text x="597" y="128" text-anchor="middle" font-size="12" fill="#fff" font-weight="600">15 → 23 · nộp plan tháng sau</text>
+      <rect x="608" y="155" width="198" height="26" rx="13" fill="#c9971c"/><text x="707" y="173" text-anchor="middle" font-size="12" fill="#fff" font-weight="600">20 → 28 · làm test</text>
+      <rect x="718" y="200" width="88" height="26" rx="13" fill="#c0392b"/><text x="762" y="218" text-anchor="middle" font-size="12" fill="#fff" font-weight="600">25 → 28</text>
+      <text x="814" y="218" font-size="11" fill="#c0392b" font-weight="600">trước 17h</text>
+    </svg>
+    <div class="cap">Lịch một tháng: mỗi ô là một ngày từ 1 đến 31</div>
+  </div>
+  <div class="tw"><table>
+    <thead><tr><th>Thời gian</th><th>Việc cần làm</th></tr></thead>
+    <tbody>
+      <tr><td class="k">Ngày 1 hằng tháng</td><td>Nộp FUD Report cho giai đoạn từ ngày 15 đến cuối tháng trước (<a href="#fud">cách nhận diện FUD</a>)</td></tr>
+      <tr><td class="k">Ngày 15</td><td>Nộp FUD Report cho giai đoạn từ ngày 1 đến ngày 15. Ca khẩn (pháp lý, bảo mật) nộp ngay, không chờ</td></tr>
+      <tr><td class="k">Ngày 15 – 23</td><td>Nộp kế hoạch Business Event cho tháng sau vào <a href="https://docs.google.com/spreadsheets/d/1sa0sSEFwJ1vj75K3wx1BUJt39Lu6KpgUnBiaXjJbEOE/edit?gid=1756045115#gid=1756045115" target="_blank" rel="noopener">file Business Event</a></td></tr>
+      <tr><td class="k">Ngày 20 – 28</td><td>Làm Monthly Test</td></tr>
+      <tr><td class="k">Ngày 25 – 28, trước 17h</td><td>Nộp Monthly KPI Report, mỗi BD tự nộp báo cáo của mình</td></tr>
+    </tbody></table></div>
+  <div class="co info"><span class="i">🔗</span><div>Nộp KPI report trên BD dashboard: <a href="https://bd.wemastertrade.com/#dashboard/kpi-reports" target="_blank" rel="noopener">bd.wemastertrade.com/#dashboard/kpi-reports</a>. Phải đăng ký tài khoản và đăng nhập trước khi nộp.</div></div>
+</section>
+
+<!-- ================= 2 FUD ================= -->
+<section id="fud" data-title="FUD Report" data-group="Vận hành hằng tháng" data-num="2">
+  <div class="sec-head"><div class="sec-num">2</div><h1>Nhận diện và báo cáo FUD</h1></div>
+  <p class="lead">Theo SOP-MKT-003 (v1.2). Không phải bình luận tiêu cực nào cũng là FUD.</p>
+  <div class="co info"><span class="i">🔍</span><div><b>FUD là gì?</b> Nội dung tiêu cực về công ty, đăng <b>bên ngoài</b> các kênh WeMasterTrade quản lý (không phải page, app hay kênh CS chính thức), có cáo buộc, phàn nàn hoặc thông tin bất lợi về thương hiệu, sản phẩm, dịch vụ, nhân viên hay vận hành, và có khả năng ảnh hưởng uy tín hoặc lan trong cộng đồng.</div></div>
+  <div class="diagram">
+    <svg viewBox="0 0 900 420" font-family="Be Vietnam Pro, sans-serif" font-size="12.5">
+      <defs><marker id="a8" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="7" markerHeight="7" orient="auto"><path d="M0 0 L10 5 L0 10z" fill="#5a3e2b"/></marker></defs>
+      <rect x="330" y="10" width="240" height="44" rx="22" fill="#5a3e2b"/><text x="450" y="37" text-anchor="middle" fill="#fff" font-weight="700">Phát hiện nội dung tiêu cực</text>
+      <path d="M450 54 V78" stroke="#5a3e2b" stroke-width="2" marker-end="url(#a8)"/>
+      <path d="M450 82 L560 117 L450 152 L340 117 Z" fill="#fef3e2" stroke="#b45309"/><text x="450" y="114" text-anchor="middle" fill="#8a4106" font-weight="700">Nằm trong hay</text><text x="450" y="131" text-anchor="middle" fill="#8a4106" font-weight="700">ngoài hệ thống WMT?</text>
+      <path d="M340 117 H200" stroke="#5a3e2b" stroke-width="2" marker-end="url(#a8)"/><text x="270" y="108" text-anchor="middle" fill="#8a7360">Trong</text>
+      <rect x="20" y="92" width="176" height="52" rx="12" fill="#f8eddd" stroke="#a0672f"/><text x="108" y="114" text-anchor="middle" fill="#7a4a1f" font-weight="700">Vấn đề CS</text><text x="108" y="132" text-anchor="middle" fill="#7a4a1f" font-size="11.5">CS xử lý trực tiếp</text>
+      <path d="M450 152 V180" stroke="#5a3e2b" stroke-width="2" marker-end="url(#a8)"/><text x="462" y="172" fill="#8a7360">Ngoài</text>
+      <path d="M450 184 L560 219 L450 254 L340 219 Z" fill="#fef3e2" stroke="#b45309"/><text x="450" y="216" text-anchor="middle" fill="#8a4106" font-weight="700">Đạt ≥ 2 / 8</text><text x="450" y="233" text-anchor="middle" fill="#8a4106" font-weight="700">dấu hiệu?</text>
+      <path d="M340 219 H200" stroke="#5a3e2b" stroke-width="2" marker-end="url(#a8)"/><text x="270" y="210" text-anchor="middle" fill="#8a7360">Chưa đủ</text>
+      <rect x="20" y="194" width="176" height="52" rx="12" fill="#fbf6ea" stroke="#b9a58c"/><text x="108" y="216" text-anchor="middle" fill="#5a3e2b" font-weight="700">Tiếp tục theo dõi</text><text x="108" y="234" text-anchor="middle" fill="#8a7360" font-size="11.5">lan rộng thì đánh giá lại</text>
+      <path d="M450 254 V282" stroke="#5a3e2b" stroke-width="2" marker-end="url(#a8)"/><text x="462" y="274" fill="#8a7360">Đủ</text>
+      <rect x="330" y="286" width="240" height="44" rx="12" fill="#c9971c"/><text x="450" y="313" text-anchor="middle" fill="#fff" font-weight="700">Ghi nhận là FUD</text>
+      <path d="M570 308 H640" stroke="#5a3e2b" stroke-width="2"/>
+      <path d="M640 308 V248 H670" stroke="#c0392b" stroke-width="2" fill="none" marker-end="url(#a8)"/>
+      <path d="M640 308 V368 H670" stroke="#5a3e2b" stroke-width="2" fill="none" marker-end="url(#a8)"/>
+      <rect x="674" y="210" width="216" height="76" rx="12" fill="#fdecea" stroke="#c0392b"/><text x="782" y="232" text-anchor="middle" fill="#962d22" font-weight="800">🚨 KHẨN</text><text x="782" y="252" text-anchor="middle" fill="#962d22" font-size="11.5">Nộp form ngay khi phát hiện</text><text x="782" y="270" text-anchor="middle" fill="#962d22" font-size="11.5">+ báo trực tiếp team lead</text>
+      <rect x="674" y="330" width="216" height="76" rx="12" fill="#f8eddd" stroke="#a0672f"/><text x="782" y="352" text-anchor="middle" fill="#7a4a1f" font-weight="800">📋 THƯỜNG</text><text x="782" y="372" text-anchor="middle" fill="#7a4a1f" font-size="11.5">Xử lý theo 4 bước, gộp vào</text><text x="782" y="390" text-anchor="middle" fill="#7a4a1f" font-size="11.5">báo cáo ngày 1 và 15</text>
+      <text x="330" y="365" fill="#8a7360" font-size="11.5">Khẩn: Legal/Compliance, Security/Data Privacy,</text>
+      <text x="330" y="382" fill="#8a7360" font-size="11.5">hoặc BD thấy ảnh hưởng lớn tới thị trường.</text>
+      <text x="330" y="399" fill="#8a7360" font-size="11.5">Còn lại là thường.</text>
+    </svg>
+  </div>
+  <h2>8 dấu hiệu nhận diện (cần ≥ 2/8)</h2>
+  <div class="crit">
+    <div><b>1</b>Cáo buộc cụ thể nhắm vào công ty, sản phẩm, dịch vụ hoặc nhân viên</div>
+    <div><b>2</b>Đăng trong cộng đồng bên ngoài, WMT không quản lý</div>
+    <div><b>3</b>Có kèm bằng chứng: ảnh, video, screenshot</div>
+    <div><b>4</b>Nhiều người bình luận, chia sẻ, hỏi về nó</div>
+    <div><b>5</b>Có thể gây hiểu lầm hoặc ảnh hưởng uy tín</div>
+    <div><b>6</b>Lan sang nhiều group, page, nền tảng</div>
+    <div><b>7</b>Người đăng kêu gọi share, tẩy chay, report</div>
+    <div><b>8</b>Chạm chủ đề nhạy cảm: tiền, payout, lừa đảo, pháp lý, bảo mật, đạo đức</div>
+  </div>
+  <h2>Trong hay ngoài hệ thống?</h2>
+  <div class="tw"><table>
+    <thead><tr><th></th><th>Trong hệ thống WMT: chưa phải FUD</th><th>Ngoài hệ thống: có thể là FUD</th></tr></thead>
+    <tbody>
+      <tr><td class="k">Ở đâu</td><td>Comment trên page chính thức; Telegram/Discord WMT quản lý; inbox, WhatsApp, Live Chat, kênh CS; review/khiếu nại gửi nội bộ</td><td>Group Facebook/Telegram/Discord bên ngoài; page cá nhân của khách, KOL, Affiliate; TikTok, YouTube, X, Reddit, forum, website; trang review, blog, báo (trừ Trustpilot, Forex Peace Army, FXVerify, Google review); nội dung chụp từ kênh WMT rồi đăng lại bên ngoài</td></tr>
+      <tr><td class="k">Phân loại</td><td>Khiếu nại / phản hồi tiêu cực / vấn đề CS. Không tự động là FUD dù gay gắt hay nhiều comment</td><td>Cần đánh giá thêm: mức lan, tính chất cáo buộc, bằng chứng, tương tác, ảnh hưởng thương hiệu</td></tr>
+      <tr><td class="k">Xử lý</td><td>CS xử lý trực tiếp, làm rõ rule/quy trình, theo dõi khả năng lan ra ngoài</td><td>Thông tin sai: CS chủ động phản hồi, nêu quan điểm, kéo khách về chatbox để xử lý. Khách không hợp tác và tiếp tục đăng: đề xuất RIP (report/gỡ bài)</td></tr>
+    </tbody></table></div>
+  <details><summary>Những trường hợp chưa gọi là FUD (vẫn theo dõi)</summary>
+    <ul>
+      <li>Một khách phàn nàn về trải nghiệm cá nhân; một comment tiêu cực lẻ dưới bài.</li>
+      <li>Khách chưa hiểu rule hoặc quy trình; phàn nàn về thời gian CS phản hồi.</li>
+      <li>Review 1 sao không có cáo buộc nghiêm trọng; ý kiến cá nhân không có dấu hiệu lan.</li>
+      <li>Khách hỏi nghi vấn nhưng chưa kết luận hay cáo buộc; tài khoản ít tương tác đăng bài tiêu cực chưa gây ảnh hưởng.</li>
+    </ul>
+    <p class="ex">Cách xử lý: CS giải quyết trực tiếp, theo dõi, có thể đề xuất seeding trung lập/tích cực. Nếu lan rộng thì nâng lên FUD.</p>
+  </details>
+  <h2>4 bước xử lý FUD</h2>
+  <div class="steps">
+    <div class="step"><div class="n">1</div><b>Xác minh</b><p>Khách là ai, nội dung cụ thể, rule liên quan, bằng chứng hai bên, dữ liệu nội bộ.</p></div>
+    <div class="step"><div class="n">2</div><b>Giải quyết gốc rễ</b><p>CS làm rõ thông tin sai dựa trên rule và dữ liệu, hướng khách về kênh CS chính thức.</p></div>
+    <div class="step"><div class="n">3</div><b>Theo dõi hành vi</b><p>Khách tiếp tục đăng lại, lan sang cộng đồng khác, tung tin sai → nâng mức xử lý.</p></div>
+    <div class="step"><div class="n">4</div><b>Chọn cách phản hồi</b><p>Trả lời trực tiếp, chuyển CS, seeding, đăng làm rõ, báo cấp quản lý, report/gỡ bài khi đủ điều kiện.</p></div>
+  </div>
+  <details><summary>Riêng ca payment / payout</summary>
+    <p>Bộ phận liên quan kiểm tra lại trạng thái của khách và hướng dẫn xử lý đúng rule trước. Nếu khách vẫn tiếp tục tung tin sai:</p>
+    <ol><li>Brand lưu bằng chứng các email đã hướng dẫn khách, ghi nhận vi phạm để đăng bài về trường hợp này.</li><li>Chạy bài seeding làm rõ FUD, dẫn link tới bài giải thích.</li><li>Khách vẫn tiếp tục lan tin đồn → đề nghị RIP.</li></ol>
+  </details>
+  <h2>Nộp FUD Post Report trên Portal</h2>
+  <p>Playbook Portal → tab 📝 Forms → dòng <b>FUD Post Report</b> → bấm để mở → <b>Submit report here</b>.</p>
+  <div class="viewer"><div class="vt"><span class="vlab">📝 Hình hướng dẫn điền form</span><span class="note">Dựng theo WMT FUD Report Guide (BD &amp; MKT) v1.1</span></div><div class="vm"><div class="pmock" data-form="fud"></div></div></div>
+  <div class="flowpills"><span class="pa">BD nộp report</span><i>→</i><span class="pa">Có FUD: thẻ tự gửi vào Teams của MKT</span><i>→</i><span class="pa">MKT chọn Status + Comment ngay trên thẻ</span><i>→</i><span class="pt">BD xem kết quả trong My Submissions</span></div>
+  <ul>
+    <li><b>Xem kết quả:</b> tab 📝 Forms → dòng FUD Post Report → <b>My Submissions</b>. Danh sách có ngày nộp, Status (vd: In progress, Post removed, Escalated to 3rd party, Could not be processed) và Comment của MKT.</li>
+    <li>Nộp lỗi hoặc MKT không nhận được thẻ Teams: liên hệ IT/Portal Admin.</li>
+  </ul>
+  <div class="co bad"><span class="i">⚠️</span><div><b>Trách nhiệm:</b> nếu đã chọn "No" cho một kỳ mà sau đó phát hiện có bài FUD trong kỳ đó chưa được báo, BD chịu trách nhiệm hoàn toàn.</div></div>
+  <h2>Báo cáo định kỳ (BD)</h2>
+  <div class="tw"><table>
+    <thead><tr><th>Hạng mục</th><th>Yêu cầu</th></tr></thead>
+    <tbody>
+      <tr><td class="k">Form</td><td>Playbook Portal → tab Forms → <b>FUD Post Report</b> → Submit report</td></tr>
+      <tr><td class="k">Tần suất</td><td>Ngày 1 và ngày 15 hằng tháng (ca thường). Ca khẩn nộp ngay, không chờ kỳ báo cáo</td></tr>
+      <tr><td class="k">Phạm vi</td><td>Mọi ca FUD đã xác nhận từ lần báo cáo trước. Ca đã giải quyết xong hoàn toàn thì không cần đưa vào</td></tr>
+      <tr><td class="k">Thông tin tối thiểu mỗi ca</td><td>Link nguồn / nơi phát hiện · ngày phát hiện · mô tả ngắn nội dung cáo buộc · chủ đề (payment, CS, partner, brand, legal, security) · trạng thái / kết quả xử lý</td></tr>
+    </tbody></table></div>
+  <div class="co warn"><span class="i">🗒️</span><div>Đừng đợi tới ngày báo cáo mới tổng hợp: ghi log mỗi ca ngay khi xác nhận. Ca phát hiện sát ngày báo cáo vẫn đưa vào kỳ đó; ca sót thì đưa vào kỳ sau, không bỏ.</div></div>
+  <p class="ex">Tài liệu: <a href="https://wemastertrade-my.sharepoint.com/personal/dylan_le_wemastertrade_com/Documents/Microsoft%20Teams%20Chat%20Files/SOP-MKT-003%20FUD%20identification,%20classification%20and%20handling%20standard%202.docx" target="_blank" rel="noopener">SOP-MKT-003 FUD identification, classification and handling standard</a></p>
+</section>
+
+<!-- ================= 2 KPI ================= -->
+<section id="kpi" data-title="KPI & hoa hồng" data-group="Vận hành hằng tháng" data-num="3">
+  <div class="sec-head"><div class="sec-num">3</div><h1>KPI và hoa hồng</h1></div>
+  <p class="lead">Cơ cấu điểm KPI hằng tháng và điều kiện nhận hoa hồng.</p>
+  <div class="diagram" style="display:flex;gap:28px;align-items:center;flex-wrap:wrap">
+    <svg viewBox="0 0 220 220" style="width:220px;min-width:220px">
+      <g transform="rotate(-90 110 110)" fill="none" stroke-width="30">
+        <circle cx="110" cy="110" r="80" stroke="#a0672f" stroke-dasharray="150.8 351.9" stroke-dashoffset="0"/>
+        <circle cx="110" cy="110" r="80" stroke="#c9971c" stroke-dasharray="150.8 351.9" stroke-dashoffset="-150.8"/>
+        <circle cx="110" cy="110" r="80" stroke="#c2853d" stroke-dasharray="100.5 402.1" stroke-dashoffset="-301.6"/>
+        <circle cx="110" cy="110" r="80" stroke="#f0a020" stroke-dasharray="100.5 402.1" stroke-dashoffset="-402.1"/>
+      </g>
+      <text x="110" y="104" text-anchor="middle" font-size="30" font-weight="800" fill="#5a3e2b" font-family="Be Vietnam Pro">&gt;80</text>
+      <text x="110" y="128" text-anchor="middle" font-size="12" fill="#8a7360" font-family="Be Vietnam Pro">điểm để có hoa hồng</text>
+    </svg>
+    <div style="flex:1;min-width:260px">
+      <div style="display:grid;gap:10px">
+        <div><span class="pill" style="background:#a0672f;color:#fff">30%</span> <b>New AP</b> · target 2 / tháng</div>
+        <div><span class="pill" style="background:#c9971c;color:#fff">30%</span> <b>New Influencer</b> · target 2 / tháng</div>
+        <div><span class="pill" style="background:#c2853d;color:#fff">20%</span> <b>Webinars / Events</b> · target 4 / tháng</div>
+        <div><span class="pill" style="background:#f0a020;color:#fff">20%</span> <b>Regional KPI</b> · riêng của Thái Lan</div>
+        <div class="ex">Active AP chỉ theo dõi, không tính điểm (dùng để tính hoa hồng).</div>
+      </div>
+    </div>
+  </div>
+  <div class="co bad"><span class="i">⚠️</span><div>BD phải đạt <b>trên 80 điểm KPI</b> trong tháng mới đủ điều kiện nhận hoa hồng.</div></div>
+  <div class="tw"><table>
+    <thead><tr><th>KPI</th><th>Định nghĩa</th><th>Target / tháng</th><th>Trọng số</th></tr></thead>
+    <tbody>
+      <tr><td class="k">Active AP</td><td>AP có từ 2 khách hàng phát sinh doanh thu trở lên trong 30 ngày gần nhất. Đăng ký qua Manual AP Claim → Type "Active AP"</td><td>Chỉ theo dõi</td><td>Không tính điểm</td></tr>
+      <tr><td class="k">New AP</td><td>Lần đầu tiên một AP đạt 2 khách hàng có doanh thu</td><td>2</td><td>30%</td></tr>
+      <tr><td class="k">New Influencer</td><td>YouTuber, chủ group Telegram, TikTok creator, Forex educator… Chỉ tính khi đã hợp tác thực tế, không tính lần liên hệ đầu tiên</td><td>2</td><td>30%</td></tr>
+      <tr><td class="k">Webinars / Events</td><td>Webinar, training, workshop, meetup… Chỉ tính khi đã thực sự tổ chức</td><td>4</td><td>20%</td></tr>
+      <tr><td class="k">Regional KPI</td><td>KPI riêng của thị trường Thái Lan (bên dưới)</td><td>–</td><td>20%</td></tr>
+    </tbody></table></div>
+  <h2>Regional KPI (Thái Lan)</h2>
+  <p>Nhóm KPI: <b>Re-collaborate &amp; Community Growth</b> · 4 chỉ tiêu mỗi tháng.</p>
+  <div class="tw"><table><thead><tr><th>Chỉ tiêu</th><th>Target / tháng</th></tr></thead><tbody>
+    <tr><td class="k">Hợp tác lại với influencer đã từng hợp tác (Re-collaborate with previous influencers)</td><td>2</td></tr>
+    <tr><td class="k">Bài đăng community (Community posts)</td><td>4</td></tr>
+    <tr><td class="k">Cuộc thi local (Local contests)</td><td>2</td></tr>
+    <tr><td class="k">Trader Stories</td><td>2</td></tr>
+  </tbody></table></div>
+  <h2>Cách đạt KPI Events (4 event)</h2>
+  <div class="steps">
+    <div class="step"><div class="n">1</div><b>Event nhỏ mỗi tháng</b><p>Ví dụ mã giảm giá cho toàn bộ khách hàng Thái Lan trong một khoảng thời gian.</p></div>
+    <div class="step"><div class="n">2</div><b>Khảo sát khách hàng</b><p>Một khảo sát mỗi tháng, tính là 1 event.</p></div>
+    <div class="step"><div class="n">3</div><b>Livestream hằng tuần</b><p>Trên nền tảng trader Thái hay xem (Facebook Live, YouTube, TikTok Live). 4 livestream = 4 event.</p></div>
+  </div>
+</section>
+
+<!-- ================= 4.1 AP ================= -->
+<section id="ap" data-title="Quản lý AP" data-group="4 · Đối tác AP" data-num="4.1" data-sub="1">
+  <div class="sec-head"><div class="sec-num">4.1</div><h1>Quản lý AP</h1></div>
+  <p class="lead">Theo dõi KOL/AP ngay trên Teams, không dùng file riêng.</p>
+  <a class="tile" href="https://teams.microsoft.com/l/channel/19%3AH8YSHFdg1jW11dgc03OEYpw90XlrOhXW-FPC2c70_bk1%40thread.tacv2/tab%3A%3Aa2b3c5f1-56a4-4a74-94f1-53f63c947d06?context=%7B%22channelId%22%3A%2219%3AH8YSHFdg1jW11dgc03OEYpw90XlrOhXW-FPC2c70_bk1%40thread.tacv2%22%7D&amp;tenantId=53cf0fe8-82b8-49ed-b19b-820d44589684" target="_blank" rel="noopener" style="margin:0 0 6px"><div class="ic" style="background:var(--violet-soft)">📋</div><b>WMT - BD Thailand → Page của từng saler ↗</b><span>Mỗi saler có Page riêng (vd Kiti's Page, Vivi's Page, Milor's Page): quản lý AP và bảng Danh sách KOL của mình</span></a>
+  <figure class="shot"><img src="img/teams-bd-thailand.jpg" alt="Channel WMT - BD Thailand với Page riêng của từng saler" class="zoom" loading="lazy"><figcaption>Teams → WMT - BD Thailand → mở đúng Page mang tên mình (Kiti's Page, Vivi's Page, Milor's Page…)</figcaption></figure>
+  <ul>
+    <li>Mỗi saler quản lý AP và ghi KOL trên <b>Page riêng của mình</b>, không ghi vào Page của người khác. Saler mới thì tạo Page mang tên mình trong channel WMT - BD Thailand.</li>
+    <li>Mỗi KOL/AP đã tìm hoặc đã liên hệ là một dòng. Cập nhật cột <b>Trạng thái</b> sau mỗi lần trao đổi: Chưa liên hệ → Chờ phản hồi → Đang đàm phán / Đã hợp tác / Đã từ chối.</li>
+    <li>Auditor dùng bảng này để kiểm tra lịch sử liên hệ AP/KOL.</li>
+  </ul>
+  <h2>Onboard AP</h2>
+  <ul>
+    <li>Mọi AP/KOL mới phải đăng ký qua AP link của BD. Nếu họ đã có tài khoản và không đăng ký lại được, họ vẫn tính là AP của BD và BD vẫn nhận 2% hoa hồng trên doanh thu của họ.</li>
+    <li>Liên hệ các AP hiện có (danh sách lấy từ HubSpot) bằng email công ty; hỏi họ cần hỗ trợ gì.</li>
+    <li>Với AP doanh thu thấp: hỏi họ có community, kênh YouTube hay mạng xã hội nào không, và đề xuất hợp tác theo tháng (admin account + giveaway account) để họ làm video, quảng bá WMT.</li>
+    <li>Chăm sóc riêng các AP mạnh: liên hệ thường xuyên và hỗ trợ tốt.</li>
+  </ul>
+  <h2>Những gì có thể đề xuất cho AP</h2>
+  <p>AP (hoặc KOL) chỉ cần tài khoản, không lấy tiền mặt: đánh giá kênh, <b>kênh trên 1K view</b> thì có thể đề xuất:</p>
+  <div class="grid">
+    <div class="tile"><div class="ic" style="background:var(--blue-soft)">✈️</div><b>Group private LINE / Telegram</b><span>Để support AP nhanh nhất (AP Thái thường dùng LINE)</span></div>
+    <div class="tile"><div class="ic" style="background:var(--teal-soft)">💼</div><b>1 tài khoản 10K–25K</b><span>Cho admin của kênh</span></div>
+    <div class="tile"><div class="ic" style="background:var(--violet-soft)">🎁</div><b>2–5 tài khoản 10K giveaway</b><span>Để AP tương tác với khách của họ</span></div>
+    <div class="tile"><div class="ic" style="background:var(--amber-soft)">🏷️</div><b>Mã giảm giá riêng</b><span>Dành cho community của AP</span></div>
+  </div>
+  <div class="co warn"><span class="i">💵</span><div>Nếu AP/KOL muốn hợp tác <b>có tiền mặt</b>: phải nộp form để Marketing check traffic kênh trước khi đồng ý mức giá, hoặc MKT sẽ đề xuất mức giá khác (xem <a href="#kol">mục 5.1</a>).</div></div>
+  <h2>AP Elite là gì?</h2>
+  <ul>
+    <li>Chương trình duyệt cho Affiliate Partner hạng Elite. Chạy song song với KOL nhưng có thêm vòng duyệt cuối của BOD.</li>
+    <li>AP Elite được cấp 1 trading account (gói quà tặng). AP tự giao dịch bằng gói này, đồng thời làm các deliverables truyền thông đã thỏa thuận.</li>
+    <li>Không chia lợi nhuận. Khi AP vượt qua gói giao dịch, AP nhận khoản payout cố định theo <b>PO Tier</b> do MKT duyệt (budget 300–3,000 USD, dựa trên follower, view, engagement). Mức này được xem lại mỗi kỳ: tăng nếu AP phát triển, giảm nếu đi xuống. Rút tối đa $1,000.</li>
+    <li>Đàm phán theo quy mô: AP nhỏ chỉ cần một tài khoản AP Elite để trải nghiệm và làm video. AP/KOL lớn có thể thêm tài khoản 51010 loại 25K hoặc 50K USD (xử lý như tài khoản khách hàng: payout một lần, chia 50% lợi nhuận, áp dụng luật giao dịch bình thường), đổi lại 1–3 video.</li>
+    <li>Công cụ tăng tương tác: mã giảm giá cá nhân hoá + 3–5 tài khoản giveaway 51010 $10K.</li>
+  </ul>
+  <div class="co bad"><span class="i">🔴</span><div><b>Quy tắc payout AP Elite:</b> mỗi tài khoản AP Elite chỉ nhận <b>1 PO payout mỗi tháng</b>, và giữa hai lần payout phải cách nhau <b>ít nhất 30 ngày</b>.</div></div>
+  <h2>Tài khoản tặng (không thanh toán tiền mặt)</h2>
+  <p>Nếu AP chỉ muốn tài khoản miễn phí: làm một file riêng cho từng AP và gửi duyệt. Sau khi được duyệt, tạo HubSpot ticket để Risk Team tạo tài khoản (xem <a href="#hubspot">mục 9</a>).</p>
+</section>
+
+<!-- ================= 4.2 AP ELITE PIPELINE ================= -->
+<section id="ap-elite" data-title="AP Elite: quy trình HubSpot" data-group="4 · Đối tác AP" data-num="4.2" data-sub="1">
+  <div class="sec-head"><div class="sec-num">4.2</div><h1>AP Elite: xử lý ticket trên HubSpot</h1></div>
+  <p class="lead">Theo WMT SOP AP Elite – BD (v1.0, 29/10/2026). Pipeline: AP Elite Program trên <a href="https://app.hubspot.com/contacts/40064470/objects/0-5/views/all/board" target="_blank" rel="noopener">HubSpot Board</a>.</p>
+  <div class="diagram">
+    <svg viewBox="0 0 900 330" font-family="Be Vietnam Pro, sans-serif" font-size="12">
+      <defs><marker id="a7" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="7" markerHeight="7" orient="auto"><path d="M0 0 L10 5 L0 10z" fill="#5a3e2b"/></marker></defs>
+      <text x="10" y="20" font-size="14" font-weight="700" fill="#5a3e2b">Các cột trong pipeline AP Elite Program</text>
+      <g id="hsboard"></g>
+      <g font-size="12">
+        <rect x="10" y="296" width="16" height="16" rx="4" fill="#c9971c"/><text x="32" y="309" fill="#5a3e2b">BD được kéo ticket ra khỏi cột này</text>
+        <rect x="300" y="296" width="16" height="16" rx="4" fill="#fff" stroke="#b9a58c"/><text x="322" y="309" fill="#5a3e2b">Cột của CS / Risk, BD không kéo</text>
+        <rect x="560" y="296" width="16" height="16" rx="4" fill="#fdecea" stroke="#c0392b"/><text x="582" y="309" fill="#5a3e2b">Kết thúc / từ chối</text>
+      </g>
+    </svg>
+    <div class="cap">BD chỉ kéo ticket ở 3 cột: BD Claim, Need Information và PO Process</div>
+  </div>
+
+  <h2>Từng bước BD làm</h2>
+  <div class="steps" style="grid-template-columns:repeat(auto-fit,minmax(240px,1fr))">
+    <div class="step"><div class="n">1</div><b>BD Claim: xét duyệt hồ sơ</b>
+      <p>CS lọc ticket hợp lệ từ Raw Data sang BD Claim. BD sàng lọc AP theo <a href="https://wemastertrade.sharepoint.com/:w:/s/WeMasterTrade/IQA_YP3TR12CT6Lo79rfTjrTAYM3v1HgWdltQOT2y-fES8Y?e=drP6h9" target="_blank" rel="noopener">AP Elite Approval Standard</a>, dùng số liệu kênh thật (không dựa vào số AP tự khai), rồi nộp 🟦 AP Elite Approval Form trên Playbook để MKT &amp; BOD duyệt.</p>
+      <p style="margin-top:8px">Có quyết định thì đính file AP Elite Approval vào property <b>Approval File</b>, rồi kéo ticket:</p>
+      <ul style="font-size:13.5px;margin:6px 0 0">
+        <li>✅ Approved → <b>Risk Team Review</b></li>
+        <li>🎁 Reject - Gift 5K Package → <b>Reject - Gift 5K Package</b></li>
+        <li>❌ Reject → <b>Close</b> (email cảm ơn tự động gửi cho AP)</li>
+      </ul></div>
+    <div class="step"><div class="n">2</div><b>Need Information: bổ sung thông tin</b><p>Risk thiếu thông tin để tạo tài khoản thì ghi note và chuyển ticket sang Need Information. BD đọc note, bổ sung đủ, rồi kéo lại về <b>Risk Team Review</b>. Risk tạo tài khoản, CS gửi cho AP, ticket sang Process and Tracking.</p></div>
+    <div class="step"><div class="n">3</div><b>Process and Tracking: theo dõi AP</b><p>Ticket nằm yên ở cột này suốt thời gian hợp tác, BD <b>không kéo</b>. BD theo dõi hoạt động giao dịch và deliverables của AP.</p><ul style="font-size:13.5px;margin:6px 0 0"><li>Tài khoản AP bị terminate → tạo ticket reset theo quy trình riêng, giữ nguyên ticket AP Elite.</li><li>Payout đầu tiên do Risk xử lý, BD không cần làm gì.</li></ul></div>
+    <div class="step"><div class="n">4</div><b>PO Process: payout từ lần 2</b><p>Risk ghi note <code>Payout N - [Số tiền] - Pending</code> và chuyển ticket sang PO Process. BD nộp AP Elite Cooperation Report trên Portal, đính file PDF Cooperation Report của payout N vào Note của ticket, rồi kéo sang <b>PO Final</b>.</p><p style="margin-top:6px">Risk trả ticket về PO Process kèm note lỗi → BD sửa đúng như note → kéo lại sang PO Final.</p></div>
+  </div>
+
+  <h2>Check trước khi kéo ticket</h2>
+  <div class="tw"><table>
+    <thead><tr><th>Từ</th><th>Sang</th><th>Điều kiện bắt buộc</th></tr></thead>
+    <tbody>
+      <tr><td class="k">BD Claim</td><td>Risk Team Review</td><td>Quyết định Approved; file đã đính vào Approval File</td></tr>
+      <tr><td class="k">BD Claim</td><td>Reject - Gift 5K Package</td><td>Quyết định Reject - Gift 5k Package; file đã đính vào Approval File</td></tr>
+      <tr><td class="k">BD Claim</td><td>Close</td><td>Quyết định Reject</td></tr>
+      <tr><td class="k">Need Information</td><td>Risk Team Review</td><td>Đã bổ sung đủ mọi thông tin Risk yêu cầu</td></tr>
+      <tr><td class="k">PO Process</td><td>PO Final</td><td>Đã đính PDF Cooperation Report của payout N, đúng AP, đúng số payout</td></tr>
+    </tbody></table></div>
+
+  <h2>Khi Cooperation Report bị từ chối</h2>
+  <div class="co warn"><span class="i">⏸️</span><div>MKT hoặc BOD không duyệt Cooperation Report thì Risk <b>không</b> trả PO đó. BD chuyển ticket sang cột từ chối và gửi email cho AP thông báo tạm dừng hợp tác, ghi rõ có thể xét lại sau <b>2 tháng</b> kể từ ngày gửi email. Duyệt thì Risk trả PO, BD gửi AP đợt nhiệm vụ truyền thông tiếp theo.</div></div>
+
+  <h2>Quy tắc chung</h2>
+  <div class="tw"><table>
+    <thead><tr><th>Quy tắc</th><th>Chuẩn</th><th>Vì sao</th></tr></thead>
+    <tbody>
+      <tr><td class="k">Sàng lọc dựa trên bằng chứng</td><td>Check số liệu kênh thật, không dựa vào số AP tự khai</td><td>Tránh duyệt nhầm AP</td></tr>
+      <tr><td class="k">Đính file trước khi kéo</td><td>File AP Elite Approval phải có trong Approval File trước khi kéo sang Risk Team Review / Reject - Gift 5K Package</td><td>Risk và CS cần file để xử lý</td></tr>
+      <tr><td class="k">Đúng file, đúng đợt</td><td>Cooperation Report phải đúng AP và đúng payout N</td><td>Tránh Risk trả về hoặc trả nhầm</td></tr>
+      <tr><td class="k">Phạm vi kéo ticket</td><td>BD chỉ kéo ở BD Claim, Need Information, PO Process</td><td>Tránh chồng việc với CS / Risk</td></tr>
+      <tr><td class="k">Reset tài khoản</td><td>Không xử lý trong pipeline AP Elite; tạo ticket reset riêng</td><td>Pipeline chỉ theo dõi tài khoản và payout</td></tr>
+      <tr><td class="k">Chuyển dữ liệu cũ</td><td>Chuyển toàn bộ thông tin từ quy trình cũ sang quy trình mới, cập nhật đủ dữ liệu</td><td>Không mất lịch sử AP</td></tr>
+    </tbody></table></div>
+  <details><summary>📎 Sơ đồ gốc trong WMT SOP AP Elite – BD (EN)</summary>
+    <div class="imgbox" style="margin-top:12px"><img src="img/sop-apelite-diagram.jpg" alt="Sơ đồ 4 giai đoạn AP Elite" class="zoom"></div>
+    <p class="ex">Ô xanh lá: BD làm · ô trắng: team khác (CS / MKT / Risk) · ô đỏ: từ chối / thiếu / sai.</p>
+  </details>
+  <p class="ex">Tài liệu: <a href="https://wemastertrade.sharepoint.com/:w:/s/WeMasterTrade/IQDpWfkPgVV4TZkeFUEHGxFmAW6tENWk6NB8rAjFKXUhq9k?e=GO1ZtU" target="_blank" rel="noopener">WMT SOP AP Elite – BD (EN)</a> · <a href="https://wemastertrade.sharepoint.com/:w:/s/WeMasterTrade/IQA_YP3TR12CT6Lo79rfTjrTAYM3v1HgWdltQOT2y-fES8Y?e=drP6h9" target="_blank" rel="noopener">AP Elite Approval Standard</a>. Có câu hỏi thì liên hệ Audit Team.</p>
+</section>
+
+<!-- ================= 4.3 AP ELITE PORTAL ================= -->
+<section id="ap-portal" data-title="AP Elite: form trên Portal" data-group="4 · Đối tác AP" data-num="4.3" data-sub="1">
+  <div class="sec-head"><div class="sec-num">4.3</div><h1>AP Elite: nộp form trên Playbook Portal</h1></div>
+  <p class="lead">AP Elite Approval Form và AP Elite Cooperation Report. MKT duyệt trước, BOD duyệt cuối.</p>
+  <h2>Nộp AP Elite mới hoặc Renewal</h2>
+  <div class="viewer"><div class="vt"><span class="vlab">📝 Hình hướng dẫn điền form</span><span class="note">Số đỏ trên form ↔ hướng dẫn bên phải · ảnh thật trên Portal ở bên dưới</span></div><div class="vm"><div class="pmock" data-form="ap-new"></div></div><div class="vs"><div class="vs-h">📷 Ảnh chụp thật trên Playbook Portal</div><figure class="shot"><img src="img/portal-07.jpg" alt="Form AP Elite Submission" class="zoom" loading="lazy"><figcaption>Forms (1) → AP Elite Approval (2) → Request Type: New AP hoặc Renewal (3)</figcaption></figure></div></div>
+  <ul>
+    <li>Vào tab AP Elite Submission → Request Type chọn <b>New AP</b> hoặc <b>Renewal</b> (Renewal thì chọn AP cần gia hạn).</li>
+    <li>Điền thông tin AP, kênh chính, tối đa 5 Community và 5 kênh social phụ. Chọn package rồi Submit.</li>
+  </ul>
+  
+  <h2>Theo dõi trạng thái</h2>
+  <figure class="shot"><img src="img/portal-08.jpg" alt="My AP Elite Submissions" class="zoom" loading="lazy"><figcaption>My AP Elite Submissions: xem trạng thái, PO Tier, AP ID và tải PDF Approval</figcaption></figure>
+  <div class="flowpills"><span class="pa">Pending MKT</span><i>→</i><span class="pa">Pending BOD</span><i>→</i><span class="pt">Approved</span><i>·</i><span class="pr">Rejected by MKT</span><span class="pr">Rejected by BOD</span></div>
+  <div class="co warn"><span class="i">⚠️</span><div>MKT từ chối thì hồ sơ dừng luôn, BOD không thấy. Hồ sơ đã nộp thì không sửa được; sai thông tin thì nộp hồ sơ mới. Duyệt xong: nhận <b>AP ID</b> và <b>PDF AP Elite Approval</b> → đính PDF vào ticket HubSpot (<a href="#ap-elite">mục 4.2</a>).</div></div>
+  <h2>AP Elite Cooperation Report và Flow Health</h2>
+  <div class="viewer"><div class="vt"><span class="vlab">📝 Hình hướng dẫn điền form</span><span class="note">Số đỏ trên form ↔ hướng dẫn bên phải</span></div><div class="vm"><div class="pmock" data-form="ap-coop"></div></div></div>
+  <figure class="shot"><img src="img/portal-09.jpg" alt="Flow Health AP Elite" class="zoom" loading="lazy"><figcaption>Flow Health của AP Elite: mỗi chu kỳ (Cycle) có PO Payout, bấm Mark as done khi đã xong</figcaption></figure>
+  <ul>
+    <li>Chọn AP đã Approved, điền <b>Payment Date*</b>, <b>Views*</b>, <b>Registrations*</b>, <b>Purchases*</b> của kỳ báo cáo (dùng AP ID nhận ở bước duyệt).</li>
+    <li>Tick đủ 3 mục xác nhận: Deliverables completed · Registration Tracking Link complete · Promo code complete. Đính kèm <b>Proof of Task Completion*</b>.</li>
+    <li>Report được duyệt thì BD tự cập nhật <b>Risk Team Review Status</b> và <b>PO Payout Status</b>. Chỉ BD mới đổi được hai trạng thái này.</li>
+    <li>Mỗi chu kỳ PO tiếp theo: nộp lại AP Elite Cooperation Report và lặp lại bước 4 ở mục 4.2.</li>
+  </ul>
+  <div class="co info"><span class="i">📌</span><div><b>PO Tier:</b> là số tiền MKT duyệt, sẽ trả cho AP khi AP vượt qua (hoàn thành) gói giao dịch. Khoản này đi qua quy trình PO (Payout).</div></div>
+</section>
+
+<!-- ================= 4 KOL OVERVIEW ================= -->
+<section id="kol" data-title="Tổng quan quy trình" data-group="5 · Quy trình KOL" data-num="5.1" data-sub="1">
+  <div class="sec-head"><div class="sec-num">5.1</div><h1>Quy trình KOL: từ duyệt đến thanh toán</h1></div>
+  <p class="lead">Mỗi deal KOL/KOC phải đi đủ các bước dưới đây. Không bỏ bước, không chốt deal khi chưa được duyệt.</p>
+  <div class="co warn"><span class="i">💵</span><div><b>Đề xuất hợp tác có tiền:</b> phải nộp form để Marketing check traffic kênh trước khi đồng ý mức giá, hoặc MKT sẽ đề xuất mức giá khác. KOL chỉ cần tài khoản thì xem điều kiện ở <a href="#kol-pricing">mục 5.3</a>.</div></div>
+  <div class="diagram">
+    <svg viewBox="0 0 900 830" font-family="Be Vietnam Pro, sans-serif" font-size="13">
+      <defs>
+        <marker id="a2" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="7" markerHeight="7" orient="auto"><path d="M0 0 L10 5 L0 10z" fill="#5a3e2b"/></marker>
+        <marker id="a3" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="7" markerHeight="7" orient="auto"><path d="M0 0 L10 5 L0 10z" fill="#c0392b"/></marker>
+      </defs>
+      <!-- step 0 -->
+      <rect x="180" y="10" width="540" height="70" rx="14" fill="#f8f1e2" stroke="#b9a58c" stroke-dasharray="6 4"/>
+      <text x="450" y="38" text-anchor="middle" font-weight="700" fill="#5a3e2b" font-size="14">Bước 0 · Chuẩn bị (không có form)</text>
+      <text x="450" y="62" text-anchor="middle" fill="#8a7360">Mục tiêu → Tìm &amp; sàng lọc KOL → Định giá sơ bộ → Chọn hình thức deal</text>
+      <path d="M450 80 V106" stroke="#5a3e2b" stroke-width="2" marker-end="url(#a2)"/>
+      <!-- step 1 -->
+      <rect x="180" y="110" width="540" height="80" rx="14" fill="#f8eddd" stroke="#a0672f" stroke-width="1.5"/>
+      <text x="450" y="140" text-anchor="middle" font-weight="700" fill="#5a3e2b" font-size="14">Bước 1 · 🟦 KOL Approval Form (Playbook Portal)</text>
+      <text x="450" y="164" text-anchor="middle" fill="#7a4a1f">MKT review, chấm điểm và duyệt · SLA 3 ngày làm việc</text>
+      <path d="M720 150 H752" stroke="#c0392b" stroke-width="2" stroke-dasharray="4 3" marker-end="url(#a3)"/>
+      <rect x="755" y="118" width="135" height="64" rx="12" fill="#fdecea" stroke="#c0392b"/>
+      <text x="822" y="145" text-anchor="middle" fill="#962d22" font-weight="700" font-size="12">Rejected</text>
+      <text x="822" y="164" text-anchor="middle" fill="#962d22" font-size="11.5">BD sửa / đàm phán lại</text>
+      <path d="M450 190 V212" stroke="#5a3e2b" stroke-width="2" marker-end="url(#a2)"/>
+      <rect x="300" y="215" width="300" height="34" rx="17" fill="#c9971c"/>
+      <text x="450" y="237" text-anchor="middle" fill="#fff" font-weight="700">✓ Nhận KOL ID + PDF Approval Report</text>
+      <path d="M450 249 V271" stroke="#5a3e2b" stroke-width="2" marker-end="url(#a2)"/>
+      <!-- step 2 -->
+      <rect x="180" y="274" width="540" height="80" rx="14" fill="#f8eddd" stroke="#a0672f" stroke-width="1.5"/>
+      <text x="450" y="304" text-anchor="middle" font-weight="700" fill="#5a3e2b" font-size="14">Bước 2 · 🟦 Purchase Request</text>
+      <text x="450" y="328" text-anchor="middle" fill="#7a4a1f">Nộp KOL ID + PDF → Compliance gửi hợp đồng → KOL ký → gửi lại bản đã ký</text>
+      <path d="M450 354 V376" stroke="#5a3e2b" stroke-width="2" marker-end="url(#a2)"/>
+      <rect x="300" y="379" width="300" height="34" rx="17" fill="#c9971c"/>
+      <text x="450" y="401" text-anchor="middle" fill="#fff" font-weight="700">✓ Contract đã ký + PO Number</text>
+      <!-- split -->
+      <path d="M450 413 V435 M225 435 H675 M225 435 V458 M675 435 V458" stroke="#5a3e2b" stroke-width="2" fill="none"/>
+      <path d="M225 448 V458" stroke="#5a3e2b" stroke-width="2" marker-end="url(#a2)"/>
+      <path d="M675 448 V458" stroke="#5a3e2b" stroke-width="2" marker-end="url(#a2)"/>
+      <text x="450" y="452" text-anchor="middle" font-size="11.5" fill="#8a7360">Tùy cách thanh toán trong Contract</text>
+      <!-- left col -->
+      <rect x="40" y="462" width="370" height="40" rx="10" fill="#5a3e2b"/>
+      <text x="225" y="487" text-anchor="middle" fill="#fff" font-weight="700">✅ Thanh toán 1 lần</text>
+      <g id="leftcol"></g>
+      <!-- right col -->
+      <rect x="490" y="462" width="340" height="40" rx="10" fill="#5a3e2b"/>
+      <text x="660" y="487" text-anchor="middle" fill="#fff" font-weight="700">✅ Thanh toán nhiều đợt (2+)</text>
+      <g id="rightcol"></g>
+      <path d="M830 730 H866 V600 H836" fill="none" stroke="#c2853d" stroke-width="2" stroke-dasharray="5 3" marker-end="url(#a4)"/>
+      <defs><marker id="a4" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="7" markerHeight="7" orient="auto"><path d="M0 0 L10 5 L0 10z" fill="#c2853d"/></marker></defs>
+      <rect x="490" y="775" width="340" height="34" rx="17" fill="#faf0e3" stroke="#c2853d"/>
+      <text x="660" y="797" text-anchor="middle" fill="#8a5520" font-weight="600" font-size="12.5">↻ Lặp lại bước 2–4 cho từng đợt còn lại</text>
+    </svg>
+    <div class="cap">Không có KOL ID từ Bước 1 thì không nộp được Purchase Request, Cooperation Report hay Payment Request</div>
+  </div>
+
+  <h2>Chi tiết từng bước</h2>
+  <div class="steps">
+    <div class="step" style="border-top-color:#b9a58c"><div class="n" style="background:#b9a58c">0</div><b>Chuẩn bị</b><p>Xác định mục tiêu → tìm &amp; sàng lọc KOL → định giá sơ bộ → chọn hình thức deal. Không có form.</p><span class="who">BD</span></div>
+    <div class="step" style="border-top-color:var(--blue)"><div class="n" style="background:var(--blue)">1</div><b>KOL Approval Form</b><p>Nộp trên <a href="https://playbook.wemastertrade.com/" target="_blank" rel="noopener">WMT Playbook Portal</a>. MKT review, chấm điểm, duyệt. Kết quả: <b>KOL ID</b> + <b>PDF Approval Report</b>.</p><span class="who">BD → MKT</span></div>
+    <div class="step" style="border-top-color:var(--blue)"><div class="n" style="background:var(--blue)">2</div><b>Purchase Request</b><p>Nộp kèm KOL ID và PDF Approval Report từ Bước 1. Xử lý xong thì nhận <b>Contract</b>, gửi KOL ký. Chi tiết luồng duyệt ở <a href="#kol-finance">mục 5.5</a>.</p><span class="who">BD → Legal → Leader → Accountant</span></div>
+  
+    <div class="step" style="border-top-color:var(--violet)"><div class="n" style="background:var(--violet)">3</div><b>Ký Cooperation Agreement</b><p>Compliance gửi hợp đồng → BD gửi KOL ký → BD gửi lại bản đã ký cho Compliance. Compliance xác nhận hợp đồng đã ký thì có <b>PO Number</b> để chuyển sang thanh toán.</p><span class="who">Compliance → BD → KOL</span></div>
+  </div>
+  <div class="grid" style="grid-template-columns:repeat(auto-fit,minmax(320px,1fr))">
+    <div class="card" style="margin:0;border-top:4px solid var(--teal)">
+      <h3 style="margin-top:0">✅ Thanh toán 1 lần</h3>
+      <ol>
+        <li>KOL hoàn thành deliverables theo Contract → nộp 🟦 <b>KOL Cooperation Report</b> trên <a href="https://playbook.wemastertrade.com/" target="_blank" rel="noopener">Playbook Portal</a></li>
+        <li>Marketing xác nhận</li>
+        <li>Nộp 🟦 <a href="https://wemastertrade.sharepoint.com/:l:/s/WeMasterTrade/JADpEzdCFGUzToUMXVMIX28ZAYj3h0XW4mAOMcGcld89LBE?nav=YjY3MTg0MmEtMTk2Mi00ZjJiLThkMDgtYTQ0OWYwNTVhZDJk" target="_blank" rel="noopener"><b>Payment Request</b></a></li>
+        <li>Accounting thanh toán</li>
+      </ol>
+    </div>
+    <div class="card" style="margin:0;border-top:4px solid var(--violet)">
+      <h3 style="margin-top:0">✅ Thanh toán nhiều đợt (2+)</h3>
+      <ol>
+        <li>Ngay sau khi xong Contract → nộp 🟦 <a href="https://wemastertrade.sharepoint.com/:l:/s/WeMasterTrade/JADpEzdCFGUzToUMXVMIX28ZAYj3h0XW4mAOMcGcld89LBE?nav=YjY3MTg0MmEtMTk2Mi00ZjJiLThkMDgtYTQ0OWYwNTVhZDJk" target="_blank" rel="noopener"><b>Payment Request</b></a> → Accounting trả đợt 1</li>
+        <li>KOL hoàn thành deliverables hoặc milestone theo Contract → nộp 🟦 <b>KOL Cooperation Report</b></li>
+        <li>Marketing xác nhận</li>
+        <li>Nộp 🟦 <b>Payment Request</b> → Accounting trả đợt tiếp theo</li>
+        <li>Lặp lại bước 2–4 cho từng đợt còn lại</li>
+      </ol>
+    </div>
+  </div>
+  <div class="co bad"><span class="i">🔴</span><div><b>Quan trọng:</b> Không bỏ bước nào. Không có KOL ID từ Bước 1 thì không nộp được Purchase Request, KOL Cooperation Report hay Payment Request. Accounting <b>không</b> tự thanh toán sau Cooperation Report, BD phải nộp Payment Request.</div></div>
+
+  <h2>Playbook Portal và Flow Health</h2>
+  <ul>
+    <li>Từ 14/09/2026, mọi hồ sơ KOL/Influencer nộp trên <a href="https://playbook.wemastertrade.com" target="_blank" rel="noopener">playbook.wemastertrade.com</a>: KOL mới, Renewal và Cooperation Report.</li>
+    <li>Đăng nhập bằng email và mật khẩu công ty. Portal chỉ đăng ký qua lời mời: chưa có tài khoản thì liên hệ dylan.le@wemastertrade.com hoặc bill.vu@wemastertrade.com để xin link mời. Sau khi đăng nhập, vào tab Forms để mở các form.</li>
+    <li>Mỗi hồ sơ KOL đi qua 5 mốc trong My Submissions: Submitted → Teams Notified → MKT Review → Decision → PDF Generated.</li>
+    <li>Flow Health (trong tab Forms) theo dõi 4 bước: KOL Approval → Purchase Request → KOL Cooperation Report → Payment Request.</li>
+  </ul>
+  <div class="co warn"><span class="i">☑️</span><div>Hệ thống <b>không</b> tự đánh dấu Purchase Request / Payment Request. Nộp xong, BD phải tự vào Flow Health bấm <b>Mark as done</b>. MKT không cập nhật thay.</div></div>
+  <figure class="shot"><img src="img/portal-05.jpg" alt="Flow Health Mark as done" class="zoom" loading="lazy"><figcaption>Flow Health: bấm Purchase Request / Payment Request → Mark as done</figcaption></figure>
+  <details><summary>📎 Sơ đồ gốc trong SOP-AUD-001 (KOL/Influencers Approval, v1.2)</summary>
+    <div class="imgbox" style="margin-top:12px"><img src="img/sop-kol-diagram.jpg" alt="Sơ đồ 3 giai đoạn KOL trong SOP-AUD-001" class="zoom"></div>
+    <p class="ex">Khung cam nét đứt là SLA 3 ngày làm việc để Marketing phản hồi ở mỗi điểm quyết định.</p>
+  </details>
+  <p class="ex">Tài liệu gốc: <a href="https://wemastertrade.sharepoint.com/:u:/s/BD710/IQB_8UOe62o9QKTgWP7VX3GcAYKVeQRp5SZSL9sRLeopZ4c?e=mYMv3c" target="_blank" rel="noopener">KOL/KOC Process Guide</a> · <a href="https://wemastertrade.sharepoint.com/:u:/s/WeMasterTrade/IQACIqlcl3XPSIaYaYKv-zGOAWw-N0fFcZ1LggDBCF2uvmo?e=EPnVCC" target="_blank" rel="noopener">Playbook Form Guide</a>. Có câu hỏi về quy trình thì liên hệ Audit Team.</p>
+</section>
+
+<!-- ================= 4.2 SELECT ================= -->
+<section id="kol-select" data-title="Tìm & chọn KOL" data-group="5 · Quy trình KOL" data-num="5.2" data-sub="1">
+  <div class="sec-head"><div class="sec-num">5.2</div><h1>Tìm và chọn KOL/KOC</h1></div>
+  <p class="lead">Bước 0 của quy trình. Làm kỹ phần này thì hồ sơ dễ được MKT duyệt.</p>
+  <div class="steps">
+    <div class="step"><div class="n">1</div><b>Xác định mục tiêu</b><p>Branding, lead, đẩy affiliate, livestream cho community hay test thị trường?</p><p class="ex" style="margin-top:6px">Mục tiêu khác thì hình thức deal và budget khác.</p></div>
+    <div class="step"><div class="n">2</div><b>Tìm KOL</b><p>Ưu tiên trading, forex, crypto, đầu tư, tài chính cá nhân, community trader địa phương. Có thể mở sang Entrepreneur, Business/Luxury Lifestyle, Digital Nomad.</p></div>
+    <div class="step"><div class="n">3</div><b>Check số liệu</b><p>Follower, view trung bình, comment thật, tần suất đăng, chất lượng nội dung, scandal.</p><p class="ex" style="margin-top:6px">Lấy trung bình 5–10 bài gần nhất, không lấy bài tốt nhất.</p></div>
+    <div class="step"><div class="n">4</div><b>Định giá sơ bộ</b><p>Theo view, follower, hình thức (<a href="#kol-pricing">mục 5.3</a>). KOL nhỏ hoặc view thấp: ưu tiên tài khoản, giveaway, affiliate.</p></div>
+  </div>
+  <h2>Cách tìm KOL</h2>
+  <ul>
+    <li>Tìm thủ công bằng từ khoá tiếng Anh (forex, trading, prop firm, funded account…) và tiếng Thái (<span lang="th">เทรด, ฟอเร็กซ์, เทรดทอง</span>) trên YouTube, TikTok, Facebook, LINE OpenChat… và liên hệ càng nhiều càng tốt. Ở giai đoạn đầu, khoảng 10 lần liên hệ mới có 1 lần hợp tác thực tế.</li>
+    <li>Ghi mọi KOL đã tìm/liên hệ vào bảng Danh sách KOL trên <a href="https://teams.microsoft.com/l/channel/19%3AH8YSHFdg1jW11dgc03OEYpw90XlrOhXW-FPC2c70_bk1%40thread.tacv2/tab%3A%3Aa2b3c5f1-56a4-4a74-94f1-53f63c947d06?context=%7B%22channelId%22%3A%2219%3AH8YSHFdg1jW11dgc03OEYpw90XlrOhXW-FPC2c70_bk1%40thread.tacv2%22%7D&amp;tenantId=53cf0fe8-82b8-49ed-b19b-820d44589684" target="_blank" rel="noopener">Page riêng của mình trong WMT - BD Thailand</a> và cập nhật trạng thái.</li>
+    <li>Trước khi nộp KOL Approval Form, trao đổi với team Marketing hoặc gửi proposal để họ review trước.</li>
+    <li>Điều khoản thanh toán: thường là 50% trả trước, 50% sau khi video hoàn thành. Đàm phán được 100% sau khi giao thì càng tốt.</li>
+  </ul>
+  <h2>7 tiêu chí chọn KOL</h2>
+  <p>Một tiêu chí <span class="pill p-red">Bắt buộc</span> không đạt thì không đề xuất.</p>
+  <div class="tw"><table>
+    <thead><tr><th>Tiêu chí</th><th>BD check gì?</th><th>Dấu hiệu tốt ✅</th><th>Dấu hiệu cảnh báo ⚠️</th><th>Mức</th></tr></thead>
+    <tbody>
+      <tr><td class="k">Audience fit</td><td>Follower có quan tâm (hoặc dễ quan tâm) trading / forex / prop firm không?</td><td><b>Ưu tiên nhất:</b> nội dung trading, forex, đầu tư, tài chính. <b>Cân nhắc:</b> Entrepreneur, Business/Luxury Lifestyle, Digital Nomad nếu audience phù hợp. KOL lifestyle nên có nội dung về quản lý tài chính, nhiều nguồn thu nhập, tư duy kinh doanh.</td><td>Creator lifestyle/general: kiểm tra kỹ follower, view, engagement, giá. Chỉ chọn khi đủ lớn, view ổn định, giá hợp lý.</td><td><span class="pill p-red">Bắt buộc</span></td></tr>
+      <tr><td class="k">Follower/sub</td><td>Không cần lớn nhưng phải thật</td><td>Nano/KOC: 1K–10K · Micro: 10K–100K</td><td>1K follower vẫn được nếu community đúng ngách</td><td><span class="pill p-blue">Trung bình</span></td></tr>
+      <tr><td class="k">View trung bình</td><td>Xem 5–10 video gần nhất, không lấy video tốt nhất</td><td>Kênh YouTube nhỏ: vài trăm – 2K view/video là bình thường</td><td>View &lt;300: không trả tiền mặt, đề xuất giveaway hoặc tài khoản</td><td><span class="pill p-red">Bắt buộc</span></td></tr>
+      <tr><td class="k">Engagement thật</td><td>Comment thật hay chỉ emoji/spam?</td><td>Hỏi đáp, thảo luận, tranh luận, feedback</td><td>Like cao nhưng comment rác → giảm giá / từ chối</td><td><span class="pill p-red">Bắt buộc</span></td></tr>
+      <tr><td class="k">Uy tín</td><td>Có kinh nghiệm trading thật không?</td><td>Phân tích chart, lịch sử live trade, chia sẻ kiến thức, bằng chứng rút tiền</td><td>Tránh guru giả, cam kết lợi nhuận, tín hiệu lừa đảo</td><td><span class="pill p-red">Bắt buộc</span></td></tr>
+      <tr><td class="k">Brand safety</td><td>Có scandal, scam, MLM, casino, sàn mờ ám không?</td><td>Search tên + "scam / review / complaint"; xem comment cũ</td><td>Có dấu hiệu lừa đảo → từ chối</td><td><span class="pill p-red">Bắt buộc</span></td></tr>
+      <tr><td class="k">Khả năng chuyển đổi</td><td>Audience có mua challenge / đăng ký không?</td><td>Community hoạt động, từng làm affiliate, có traffic địa phương</td><td>"View cho vui" không có nghĩa là chuyển đổi</td><td><span class="pill p-amb">Cao</span></td></tr>
+    </tbody></table></div>
+  <div class="co tip"><span class="i">💡</span><div><b>Mẹo:</b> Đề xuất KOL thành AP/affiliate dài hạn. Nếu KOL có community thật và kéo được user, ưu tiên deal có <b>tracking link/code để đo chuyển đổi</b> thay vì chỉ trả phí booking.</div></div>
+</section>
+
+<!-- ================= 4.3 PRICING ================= -->
+<section id="kol-pricing" data-title="Định giá & hình thức deal" data-group="5 · Quy trình KOL" data-num="5.3" data-sub="1">
+  <div class="sec-head"><div class="sec-num">5.3</div><h1>Định giá và chọn hình thức deal</h1></div>
+  <p class="lead">Định giá theo <b>view thật</b>, không theo follower. Luôn đàm phán dưới rate card, chỉ trả cao hơn khi có bằng chứng.</p>
+  <h2>Hai hướng hợp tác</h2>
+  <div class="two">
+    <div class="c cash"><h3>💵 Hợp tác có tiền mặt</h3><span class="cond" style="background:var(--amber-soft);color:var(--amber)">Bắt buộc nộp KOL Approval Form</span>
+      <p style="margin:0">Mọi đề xuất trả tiền cho KOL đều phải điền form để team Marketing <b>check traffic kênh</b> trước khi đồng ý mức giá. MKT có thể duyệt mức giá đó, hoặc <b>đề xuất mức giá khác</b> để BD đàm phán lại với KOL.</p>
+      <p class="ex" style="margin:8px 0 0">BD không tự chốt giá với KOL trước khi MKT phản hồi.</p></div>
+    <div class="c acc"><h3>🎁 Chỉ cần tài khoản (KOL hoặc AP)</h3><span class="cond" style="background:var(--teal-soft);color:#8a6512">Kênh trên 1K view</span>
+      <p style="margin:0">Đánh giá kênh, nếu trên 1K view thì có thể đề xuất:</p>
+      <ul>
+        <li>Group private trên LINE hoặc Telegram để support</li>
+        <li>1 tài khoản 10K–25K cho admin</li>
+        <li>2–5 tài khoản 10K giveaway để KOL/AP tương tác với khách của họ</li>
+      </ul></div>
+  </div>
+  <div class="co info"><span class="i">🤔</span><div><b>KOL không biết nên báo giá bao nhiêu?</b> BD có 2 cách:
+    <ol style="margin:6px 0 0">
+      <li><b>Hỏi team MKT trước:</b> gửi MKT link kênh, view trung bình, engagement và hình thức dự kiến để MKT gợi ý mức giá phù hợp, rồi BD mới deal với KOL theo mức đó.</li>
+      <li><b>Đề xuất chỉ tặng tài khoản:</b> nếu kênh trên 1K view, đề xuất gói tài khoản (group LINE/Telegram support, 1 tài khoản 10K–25K cho admin, 2–5 tài khoản 10K giveaway) thay vì tiền mặt.</li>
+    </ol>
+    <p style="margin:8px 0 0">BD không tự đưa ra con số khi chưa hỏi MKT.</p></div></div>
+  <div class="diagram">
+    <svg viewBox="0 0 900 200" font-family="Be Vietnam Pro, sans-serif" font-size="12.5">
+      <text x="10" y="20" font-size="14" font-weight="700" fill="#5a3e2b">Ngưỡng duyệt theo chi phí deal</text>
+      <defs><linearGradient id="gr" x1="0" x2="1"><stop offset="0" stop-color="#c9971c"/><stop offset=".45" stop-color="#f0a020"/><stop offset="1" stop-color="#c0392b"/></linearGradient></defs>
+      <rect x="20" y="60" width="860" height="22" rx="11" fill="url(#gr)"/>
+      <g fill="#5a3e2b" font-weight="700"><line x1="20" y1="52" x2="20" y2="90" stroke="#5a3e2b"/><text x="20" y="46">$0</text>
+      <line x1="330" y1="52" x2="330" y2="90" stroke="#5a3e2b" stroke-width="2"/><text x="330" y="46" text-anchor="middle">$500</text>
+      <line x1="640" y1="52" x2="640" y2="90" stroke="#5a3e2b" stroke-width="2"/><text x="640" y="46" text-anchor="middle">$2,000</text></g>
+      <text x="175" y="112" text-anchor="middle" font-weight="700" fill="#8a6512">MKT duyệt</text>
+      <text x="175" y="132" text-anchor="middle" fill="#8a7360">Ưu tiên tài khoản / giveaway /</text>
+      <text x="175" y="150" text-anchor="middle" fill="#8a7360">affiliate với KOL nhỏ</text>
+      <text x="485" y="112" text-anchor="middle" font-weight="700" fill="#8a4106">MKT/BOD duyệt</text>
+      <text x="485" y="132" text-anchor="middle" fill="#8a7360">Cần lý do rõ, breakdown deliverables,</text>
+      <text x="485" y="150" text-anchor="middle" fill="#8a7360">bằng chứng view; nên chia 2 đợt</text>
+      <text x="760" y="112" text-anchor="middle" font-weight="700" fill="#962d22">BOD duyệt trước khi chốt</text>
+      <text x="760" y="132" text-anchor="middle" fill="#8a7360">So sánh với KOL khác cùng</text>
+      <text x="760" y="150" text-anchor="middle" fill="#8a7360">thị trường + lý do chọn</text>
+      <text x="450" y="188" text-anchor="middle" font-size="12" fill="#7a4a1f" font-weight="600">Check nhanh: CPV = Phí ÷ View trung bình · ví dụ $200 cho 500 view = $0.40/view → quá cao với creator nhỏ</text>
+    </svg>
+  </div>
+  <h2>Giá theo tier</h2>
+  <div class="tw"><table>
+    <thead><tr><th>Follower</th><th>View TB</th><th>Tier</th><th>Giá tiền mặt gợi ý</th><th>Đề xuất gì?</th><th>Quy tắc</th></tr></thead>
+    <tbody>
+      <tr><td class="k">1K – 5K</td><td>&lt;500 view</td><td><span class="pill p-teal">KOC nhỏ</span></td><td>Ưu tiên <b>tài khoản / giveaway / affiliate</b></td><td>Story, community post, video ngắn đơn giản</td><td>Không trả tiền mặt cao khi chưa có bằng chứng chuyển đổi. Test 1 lần, không ký dài hạn.</td></tr>
+      <tr><td class="k">5K – 10K</td><td>500 – 2,000+ view hoặc community tốt</td><td><span class="pill p-teal">KOC nhỏ / Micro tiềm năng</span></td><td>Tài khoản/giveaway/affiliate. <span class="money">$100 – $500</span> tùy view, chất lượng, audience</td><td>Video ngắn, mention YouTube, story + link/code ghim, livestream nhỏ</td><td>Bắt buộc đủ link/code/proof. <b>Trên $500 cần lý do rõ + MKT/BOD duyệt.</b></td></tr>
+      <tr><td class="k">10K – 50K</td><td>Check view thật, không chỉ dựa follower</td><td><span class="pill p-blue">Micro vững – Mid-tier</span></td><td>Đàm phán giá tốt nhất cho WMT, không khóa theo rate card</td><td>YouTube integration, review ngắn, livestream, bundle story/community</td><td>Bắt đầu dưới rate card. So sánh 2–3 KOL cùng thị trường nếu chi phí cao.</td></tr>
+      <tr><td class="k">50K+ / Thought Leader</td><td>View ổn định, có uy tín ngành</td><td><span class="pill p-amb">Macro</span></td><td>Theo từng case, theo budget thị trường và mục tiêu</td><td>Campaign chiến lược, ambassador, launch lớn, live event</td><td><b>Bắt buộc MKT/BOD duyệt.</b> Chỉ làm khi deliverables, KPI, timeline, tracking rõ.</td></tr>
+    </tbody></table></div>
+  <h2>Khung giá theo hình thức</h2>
+  <div class="tw"><table>
+    <thead><tr><th>Hình thức</th><th>Khung gợi ý</th><th>Khi nào dùng?</th><th>Lưu ý deal</th></tr></thead>
+    <tbody>
+      <tr><td class="k">Video ngắn / Reels / TikTok</td><td class="money">$20 – $150</td><td>Tùy view và chất lượng hook</td><td>Yêu cầu caption, hashtag, link/code nếu có</td></tr>
+      <tr><td class="k">Story</td><td class="money">$10 – $80</td><td>Chỉ mua kèm deal chính</td><td>Không mua riêng nếu không có bằng chứng story view</td></tr>
+      <tr><td class="k">YouTube integration 30–90s</td><td class="money">$50 – $500</td><td>Hợp kênh nhỏ 500–2K view</td><td>Cần transcript/talking points + link/code trong description</td></tr>
+      <tr><td class="k">YouTube review riêng</td><td class="money">$100 – $550</td><td>Chỉ trả cao khi kênh uy tín, view ổn định</td><td>KOL nhỏ đòi cao → đàm phán về integration hoặc chỉ tài khoản</td></tr>
+      <tr><td class="k">Livestream</td><td class="money">$50 – $500</td><td>Tùy số người xem live thật</td><td>Cần bằng chứng viewer, agenda, brand mention, link/code</td></tr>
+      <tr><td class="k">Minigame / Giveaway</td><td>Ưu tiên tài khoản, không hoặc ít tiền mặt</td><td>Dùng tài khoản để tăng tương tác</td><td>Tài khoản của mình không tốn tiền mặt, dùng linh hoạt</td></tr>
+      <tr><td class="k">Affiliate / CPA</td><td>Không cần trả trước cao</td><td>Creator nhỏ đúng ngách</td><td>Ưu tiên cho creator chưa có bằng chứng hiệu quả</td></tr>
+    </tbody></table></div>
+  <h2>Xử lý các trường hợp chi phí cao</h2>
+  <div class="tw"><table>
+    <thead><tr><th>Trường hợp</th><th>BD phải làm gì?</th><th>Gợi ý xử lý</th></tr></thead>
+    <tbody>
+      <tr><td class="k">KOL không biết báo giá</td><td>Không tự đưa giá. Hỏi MKT mức giá phù hợp trước (gửi link kênh, view, engagement, hình thức)</td><td>Deal với KOL theo mức MKT gợi ý, hoặc đề xuất chỉ tặng tài khoản</td></tr>
+      <tr><td class="k">Vượt budget thị trường</td><td>Không tự chốt. Xin duyệt hoặc đàm phán gói nhỏ hơn</td><td>Chuyển sang affiliate / chỉ tài khoản / gói test thấp hơn</td></tr>
+      <tr><td class="k">Giá cao hơn khung</td><td>Không từ chối ngay</td><td>Giảm hình thức, chuyển gói test, chia đợt, thêm tài khoản thay tiền mặt</td></tr>
+      <tr><td class="k">Đòi 100% trả trước</td><td>Không chấp nhận với KOL chưa từng hợp tác</td><td>Đề xuất 50/50 hoặc trả sau khi đăng</td></tr>
+      <tr><td class="k">Không cung cấp số liệu</td><td>Không đủ cơ sở định giá</td><td>Chỉ đề xuất tài khoản/affiliate hoặc từ chối</td></tr>
+      <tr><td class="k">Chi phí &gt; $500</td><td>Phải có breakdown deliverables, timeline, bằng chứng view, điều khoản thanh toán rõ</td><td>Nên chia 2 đợt. Đợt 2 chỉ trả sau khi MKT xác nhận deliverables</td></tr>
+      <tr><td class="k">Chi phí &gt; $2,000</td><td>So sánh với KOL khác cùng thị trường và nêu lý do chọn</td><td><b>BOD duyệt trước khi chốt deal/hợp đồng</b></td></tr>
+    </tbody></table></div>
+  <h2>Chọn hình thức deal theo loại creator</h2>
+  <div class="tw"><table>
+    <thead><tr><th>Loại KOL/KOC</th><th>Nhận biết</th><th>Hình thức nên dùng</th><th>Đề xuất</th><th>Lưu ý</th></tr></thead>
+    <tbody>
+      <tr><td class="k">Creator rất nhỏ</td><td>~1K follower hoặc view thấp</td><td>Chỉ tài khoản / giveaway / affiliate</td><td>Tài khoản test/giveaway, không hoặc rất ít tiền mặt</td><td>Dùng để test thị trường</td></tr>
+      <tr><td class="k">Creator nhỏ đúng ngách</td><td>1K–7K follower, vài trăm–2K view</td><td>Video ngắn, story, YouTube integration ngắn</td><td>Ít tiền mặt + tài khoản + affiliate</td><td>Bắt buộc proof và tracking rõ</td></tr>
+      <tr><td class="k">Creator có community</td><td>Group Telegram / Discord hoạt động</td><td>Livestream, minigame, webinar, community post</td><td>Tiền mặt trung bình + tài khoản minigame</td><td>Cần agenda và số thành viên active</td></tr>
+      <tr><td class="k">Creator uy tín</td><td>Trader thật, phân tích tốt, comment chất lượng</td><td>YouTube review, livestream phân tích, tutorial</td><td>Có thể trả trên mức chuẩn</td><td>Phải có transcript / talking points rõ</td></tr>
+      <tr><td class="k">Chưa có bằng chứng chuyển đổi</td><td>Chưa từng làm affiliate hay brand deal</td><td>Affiliate trước / test 1 video</td><td>Không trả trước cao</td><td>Đánh giá lại sau campaign đầu</td></tr>
+    </tbody></table></div>
+  <div class="co info"><span class="i">🌐</span><div><b>Gói đa nền tảng:</b> Khi đàm phán, thu thập đủ các kênh của KOL (YouTube, TikTok, Instagram, X, Telegram, Discord, Facebook Group, website, newsletter…) và ưu tiên deal <b>trọn gói nhiều nền tảng</b> thay vì book lẻ một kênh. Tăng độ phủ và tối ưu chi phí.</div></div>
+</section>
+
+<!-- ================= 4.4 FORMS ================= -->
+<section id="kol-forms" data-title="Điền form trên Portal" data-group="5 · Quy trình KOL" data-num="5.4" data-sub="1">
+  <div class="sec-head"><div class="sec-num">5.4</div><h1>Điền form KOL trên Playbook Portal</h1></div>
+  <p class="lead">KOL Approval Form (KOL mới / Renewal) và KOL Cooperation Report. Tài liệu gốc: <a href="https://wemastertrade.sharepoint.com/:u:/s/WeMasterTrade/IQACIqlcl3XPSIaYaYKv-zGOAWw-N0fFcZ1LggDBCF2uvmo?e=EPnVCC" target="_blank" rel="noopener">Playbook Form Guide</a>.</p>
+  <div class="co warn"><span class="i">⚠️</span><div><b>Lưu ý chung khi điền form:</b>
+    <ul style="margin:6px 0 0">
+      <li>Chỉ dùng email @wemastertrade.com.</li>
+      <li>Mỗi KOL một form riêng. Với Cooperation Report: mỗi đợt payout một form.</li>
+      <li>Số (follower, số kênh…) nhập liền, không dấu phẩy hay dấu chấm: viết <code>500000</code>, không viết 500,000.</li>
+      <li>Tiền ghi rõ loại tiền bằng chữ, không dùng ký hiệu $: viết <code>8899 USD</code>.</li>
+      <li>Nhiều file bằng chứng thì gom vào 1 thư mục OneDrive của công ty, dán link và đảm bảo Audit/MKT mở được.</li>
+    </ul></div></div>
+
+  <h2>🟦 KOL Approval Form — KOL mới</h2>
+  <p>Playbook Portal → tab Forms → KOL Submission → chọn Product WMT → tab New KOL / Renewal → Request Type chọn <b>New KOL</b>. Điền thông tin KOL, tối đa 7 kênh (Platform / Link / Follower / Detail), chi tiết hợp tác, chi phí, link bằng chứng, rồi bấm Submit.</p>
+  <div class="viewer"><div class="vt"><span class="vlab">📝 Hình hướng dẫn điền form</span><span class="note">Số đỏ trên form ↔ hướng dẫn bên phải · ảnh thật trên Portal ở bên dưới</span></div><div class="vm"><div class="pmock" data-form="kol-new"></div></div><div class="vs"><div class="vs-h">📷 Ảnh chụp thật trên Playbook Portal</div><figure class="shot"><img src="img/portal-02.jpg" alt="Form New KOL" class="zoom" loading="lazy"><figcaption>Form New KOL: Request Type chọn New KOL (ảnh chỉ chụp được nửa trên form)</figcaption></figure></div></div>
+  <ul>
+    <li><b>Theo dõi trạng thái</b> trong My Submissions (góc phải form), có 2 tab KOL Requests và Cooperation Reports. Nhãn Pending / Approved / Rejected. MKT yêu cầu đàm phán lại giá thì BD đàm phán lại với KOL.</li>
+    <li>Đã nộp thì BD không tự sửa được. Cần sửa thì liên hệ MKT hoặc nộp một Renewal mới.</li>
+  </ul>
+  <figure class="shot"><img src="img/portal-04.jpg" alt="My KOL Submissions" class="zoom" loading="lazy"><figcaption>My Submissions: 2 tab KOL Requests và Cooperation Reports, bấm từng dòng để xem chi tiết</figcaption></figure>
+
+  <h2>🟦 KOL Cooperation Report — mỗi đợt payout</h2>
+  <p>Sau khi KOL đã Approved và đã giao deliverables: Playbook Portal → Cooperation Report.</p>
+  <div class="viewer"><div class="vt"><span class="vlab">📝 Hình hướng dẫn điền form</span><span class="note">Số đỏ trên form ↔ hướng dẫn bên phải · ảnh thật trên Portal ở bên dưới</span></div><div class="vm"><div class="pmock" data-form="kol-coop"></div></div><div class="vs"><div class="vs-h">📷 Ảnh chụp thật trên Playbook Portal</div><figure class="shot"><img src="img/portal-06.jpg" alt="Form Cooperation Report" class="zoom" loading="lazy"><figcaption>Tab Cooperation Report (1) → chọn KOL đã duyệt (2), thông tin KOL tự hiện ở dạng chỉ đọc</figcaption></figure></div></div>
+  
+  <ul>
+    <li>Chờ Marketing duyệt (SLA 3 ngày làm việc). Một portal link hiện trong Workflows trên Microsoft Teams; mở link để tải Cooperation Report (PDF).</li>
+    <li>MKT từ chối thì BD nhận comment, bổ sung bằng chứng rồi nộp lại.</li>
+  </ul>
+
+  <h2>🟦 Gia hạn KOL (Renewal)</h2>
+  <div class="viewer"><div class="vt"><span class="vlab">📝 Hình hướng dẫn điền form</span><span class="note">Số đỏ trên form ↔ hướng dẫn bên phải · ảnh thật trên Portal ở bên dưới</span></div><div class="vm"><div class="pmock" data-form="kol-renew"></div></div><div class="vs"><div class="vs-h">📷 Ảnh chụp thật trên Playbook Portal</div><figure class="shot"><img src="img/portal-03.jpg" alt="Form KOL Renewal" class="zoom" loading="lazy"><figcaption>Request Type: KOL Renewal (1) → Choose KOL to renew (2)</figcaption></figure></div></div>
+  <ul>
+    <li>Playbook Portal → tab Forms → KOL Submission → tab New KOL / Renewal → Request Type chọn <b>KOL Renewal</b>, rồi chọn KOL ở mục Choose KOL to renew (chỉ hiện KOL đã Approved). Các trường tự điền theo dữ liệu cũ; Name và Country bị khóa, chỉ sửa phần thay đổi.</li>
+    <li>Cập nhật chi phí, thời hạn và các thông tin còn lại, rồi Submit. Renewal là hồ sơ mới, đi lại toàn bộ luồng duyệt.</li>
+  </ul>
+  <div class="co info"><span class="i">ℹ️</span><div>Chỉ dùng Renewal khi KOL đã có KOL ID.</div></div>
+</section>
+
+<!-- ================= 4.5 FINANCE ================= -->
+<section id="kol-finance" data-title="Purchase & Payment Request" data-group="5 · Quy trình KOL" data-num="5.5" data-sub="1">
+  <div class="sec-head"><div class="sec-num">5.5</div><h1>Purchase Request và Payment Request</h1></div>
+  <p class="lead">Quy trình nội bộ áp dụng từ 21/07/2026 (SOP-FIN-001 và SOP-FIN-002). Nộp form trên SharePoint, duyệt trên Microsoft Teams.</p>
+  <div class="grid" style="grid-template-columns:repeat(auto-fit,minmax(300px,1fr))">
+    <a class="tile" href="https://wemastertrade.sharepoint.com/sites/WeMasterTrade/_layouts/15/listforms.aspx?cid=NDIzNzEzZTktNjUxNC00ZTMzLTg1MGMtNWQ1MzA4NWY2ZjE5&amp;nav=NGI1ODkwODctNmI3NC00NmI2LWIwOWMtZjhhMTM2YmQ1OTIw" target="_blank" rel="noopener"><div class="ic" style="background:var(--blue-soft)">📦</div><b>Mở form Purchase Request ↗</b><span>SharePoint · nhận PO Number</span></a>
+    <a class="tile" href="https://wemastertrade.sharepoint.com/sites/WeMasterTrade/_layouts/15/listforms.aspx?cid=NDIzNzEzZTktNjUxNC00ZTMzLTg1MGMtNWQ1MzA4NWY2ZjE5&amp;nav=YjY3MTg0MmEtMTk2Mi00ZjJiLThkMDgtYTQ0OWYwNTVhZDJk&amp;preview=true&amp;TeamsCID=721ac373-0009-4a14-8e1a-a1181d0fd13b" target="_blank" rel="noopener"><div class="ic" style="background:var(--teal-soft)">💳</div><b>Mở form Payment Request ↗</b><span>SharePoint · yêu cầu chi tiền</span></a>
+  </div>
+  <div class="co warn"><span class="i">🔗</span><div><b>MKT Approval Link (PDF):</b> ô cuối cùng của form Purchase Request, chỉ hiện khi đã điền hết các ô phía trên. Lấy link ở Portal → KOL Submission → My Submissions → KOL đã Approved → <b>View PDF Report (SharePoint)</b>. Từng bước: <a href="#portal-steps">Portal: từng bước → KOL bước 3</a>.</div></div>
+  <div class="diagram">
+    <svg viewBox="0 0 900 300" font-family="Be Vietnam Pro, sans-serif" font-size="12.5">
+      <defs><marker id="a5" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="7" markerHeight="7" orient="auto"><path d="M0 0 L10 5 L0 10z" fill="#5a3e2b"/></marker></defs>
+      <text x="10" y="22" font-size="14" font-weight="700" fill="#a0672f">📦 Purchase Request (SOP-FIN-001)</text>
+      <g id="prflow"></g>
+      <text x="10" y="172" font-size="14" font-weight="700" fill="#8a6512">💳 Payment Request (SOP-FIN-002)</text>
+      <g id="pyflow"></g>
+    </svg>
+    <div class="cap">Mọi bước duyệt đều qua thẻ (card) trên Microsoft Teams. Một người từ chối thì luồng dừng, người sau không nhận được thẻ.</div>
+  </div>
+  <h2>Khi nào dùng form nào?</h2>
+  <div class="tw"><table>
+    <thead><tr><th></th><th>📦 Purchase Request</th><th>💳 Payment Request</th></tr></thead>
+    <tbody>
+      <tr><td class="k">Dùng khi</td><td>Thanh toán chia nhiều đợt / nhiều mốc thời gian</td><td>Thanh toán 1 lần, hoặc mỗi lần tới hạn một đợt của PO</td></tr>
+      <tr><td class="k">PO Number</td><td>Có, được cấp sau khi duyệt</td><td>Chỉ cần với thanh toán theo PO</td></tr>
+      <tr><td class="k">Luồng duyệt</td><td>Legal → Leader → Internal Accountant</td><td>Internal Accountant → Leader/COO → Chief Accountant</td></tr>
+      <tr><td class="k">Kết quả</td><td>Người nộp nhận PO Number</td><td>Payable Accountant chuyển tiền và tự động báo người nộp</td></tr>
+    </tbody></table></div>
+  <div class="co info"><span class="i">🔗</span><div><b>Riêng với KOL:</b> luôn đi theo thứ tự KOL Approval (lấy KOL ID) → Purchase Request (dùng KOL ID) → Payment Request. Có PO Number rồi vẫn <b>chưa xong</b>: mỗi lần cần chi tiền thật phải nộp một Payment Request riêng, ghi PO Number gốc.</div></div>
+  <h2>Ai duyệt gì?</h2>
+  <div class="tw"><table>
+    <thead><tr><th>Người duyệt</th><th>Kiểm tra gì</th></tr></thead>
+    <tbody>
+      <tr><td class="k">Legal</td><td>Tuân thủ, hợp đồng và điều khoản (Purchase Request)</td></tr>
+      <tr><td class="k">Department Leader</td><td>Số tiền nằm trong budget đã duyệt; <b>địa chỉ ví của KOL đúng</b> (Purchase Request)</td></tr>
+      <tr><td class="k">Internal Accountant</td><td>Duyệt và nhập PO Number (Purchase Request); duyệt đầu tiên, kiểm tra tính hợp lệ (Payment Request)</td></tr>
+      <tr><td class="k">Leader / COO</td><td>Accountant tag người duyệt tương ứng; kiểm tra tính hợp lệ của khoản chi</td></tr>
+      <tr><td class="k">Chief Accountant</td><td>Duyệt kế toán cuối cùng</td></tr>
+      <tr><td class="k">Payable Accountant</td><td>Chuyển tiền và báo người nộp</td></tr>
+    </tbody></table></div>
+  <h2>Bị từ chối hoặc chưa ai duyệt?</h2>
+  <ul>
+    <li>Bị từ chối ở bước nào thì luồng dừng ở đó. Đọc comment trên Teams, sửa và nộp lại. Accountant hoặc Chief Accountant từ chối thì liên hệ trực tiếp để hỏi lý do.</li>
+    <li>Không ai bấm duyệt thì hồ sơ treo ở trạng thái pending. BD tự nhắc trực tiếp người đang giữ thẻ trên Teams.</li>
+    <li>Nộp xong nhớ vào Flow Health trên Playbook Portal bấm <b>Mark as done</b> cho Purchase Request / Payment Request.</li>
+  </ul>
+  <p class="ex">SOP gốc: <a href="https://wemastertrade-my.sharepoint.com/:w:/p/auditor_wmt/IQAr_kSjebn_QIFy4TXsUiwgAYQp54nq5XpclpO62lnFDcE?e=nHVvUa" target="_blank" rel="noopener">SOP-FIN-001 Purchase Request</a> · <a href="https://wemastertrade-my.sharepoint.com/:w:/p/auditor_wmt/IQDstmnfnX-7SpQiNPIXhrs9ARC4YP53P7PhY4Ta6LAYAyQ?e=8TlZAp" target="_blank" rel="noopener">SOP-FIN-002 Payment Request</a>. Góp ý về SOP: Audit Team hoặc Jennie – Thu Tran.</p>
+</section>
+
+<!-- ================= 4.6 PROOF ================= -->
+<section id="kol-proof" data-title="YouTube & lưu bằng chứng" data-group="5 · Quy trình KOL" data-num="5.6" data-sub="1">
+  <div class="sec-head"><div class="sec-num">5.6</div><h1>Quy tắc YouTube và lưu bằng chứng</h1></div>
+  <p class="lead">Thiếu hoặc không đủ bằng chứng thì <b>không thanh toán đợt tiếp theo</b>.</p>
+  <h2>Khi book KOL làm video YouTube</h2>
+  <div class="tw"><table>
+    <thead><tr><th>Hạng mục</th><th>BD yêu cầu gì?</th><th>Vì sao</th><th>Quy tắc check</th></tr></thead>
+    <tbody>
+      <tr><td class="k">Transcript / Script</td><td>KOL gửi transcript, script hoặc talking points <b>trước khi quay/đăng</b></td><td>MKT dễ review, thông tin brand rõ, tốt cho tìm kiếm/AI</td><td>Không có transcript → yêu cầu trước khi duyệt</td></tr>
+      <tr><td class="k">Hashtag</td><td>Brand + ngành + hashtag địa phương</td><td>#WeMasterTrade #PropFirm #ForexTrading #TradingChallenge + hashtag Thái Lan</td><td>Không spam hashtag rác</td></tr>
+      <tr><td class="k">Description</td><td>Có tracking link / mã giảm giá</td><td>Người xem dễ bấm, dễ đo hiệu quả</td><td>Thiếu link/code → proof chưa đủ</td></tr>
+      <tr><td class="k">Pinned comment</td><td>Comment ghim có CTA + link/code</td><td>Nhiều người đọc comment hơn description</td><td>BD check sau khi video lên</td></tr>
+      <tr><td class="k">CTA trong video</td><td>KOL nói rõ người xem cần làm gì</td><td>Đăng ký, dùng mã, tham gia challenge, xem link</td><td>Chỉ có logo mà không có CTA là chưa đủ</td></tr>
+      <tr><td class="k">Backup</td><td>Ngoài link, chụp màn hình hoặc quay màn hình video/bài/story</td><td>Phòng khi KOL xóa hoặc ẩn bài</td><td>Deal lớn bắt buộc có backup</td></tr>
+    </tbody></table></div>
+  <h2>Checklist bằng chứng theo hình thức</h2>
+  <div class="tw"><table>
+    <thead><tr><th>Hình thức</th><th>Bắt buộc lưu</th><th>Nên có</th><th>Gửi xác nhận khi nào?</th></tr></thead>
+    <tbody>
+      <tr><td class="k">YouTube video / review / integration</td><td>Link video · ảnh chụp title/description · ảnh pinned comment · transcript đã duyệt · giờ đăng</td><td>Ảnh view/like/comment sau 24–72h · analytics nếu KOL cung cấp</td><td>Sau khi video lên và đã check đủ link/code/CTA</td></tr>
+      <tr><td class="k">Video ngắn / Reels / TikTok / Shorts</td><td>Link bài · file video hoặc quay màn hình · ảnh caption/hashtag/link/code · ngày đăng</td><td>Ảnh số liệu sau 24–72h</td><td>Sau khi bài lên và đúng brief</td></tr>
+      <tr><td class="k">Story</td><td>Ảnh chụp toàn bộ story · link nếu có · giờ đăng · bằng chứng tag/link/code/CTA</td><td>Quay màn hình để không mất sau 24h</td><td>Ngay khi story lên, lưu trong ngày</td></tr>
+      <tr><td class="k">Livestream / Webinar</td><td>Link live/replay · ảnh chụp lúc live · timestamp nhắc brand · số người xem nếu có</td><td>File ghi hình · chat/comment · tóm tắt nội dung</td><td>Sau buổi live hoặc khi có replay</td></tr>
+      <tr><td class="k">Minigame / tài khoản giveaway</td><td>Bài/story thông báo · ảnh luật chơi · danh sách thắng · bằng chứng bàn giao tài khoản</td><td>Tương tác · ảnh công bố người thắng</td><td>Sau khi minigame kết thúc và đã giao tài khoản</td></tr>
+      <tr><td class="k">Community post / Telegram / Discord / FB group</td><td>Ảnh bài đăng · link · ngày giờ · link/code/CTA · ảnh tương tác</td><td>Feedback tích cực nếu có</td><td>Sau khi bài giữ đủ thời gian cam kết</td></tr>
+    </tbody></table></div>
+  <div class="co bad"><span class="i">📌</span><div><b>Lưu ở đâu, đặt tên thế nào:</b> lưu tập trung vào thư mục <a href="https://wemastertrade.sharepoint.com/sites/WeMasterTrade/Shared%20Documents/Forms/AllItems.aspx?id=%2Fsites%2FWeMasterTrade%2FShared%20Documents%2FWemastertrade%2FBD%20Global&amp;p=true" target="_blank" rel="noopener">BD Global</a> trên SharePoint, không gửi rải rác qua chat. Đặt tên theo <code class="nm">Market_KOLName_Format_Date</code>, ví dụ <code class="nm">Thailand_KOLName_YouTube_2026-12-05</code>.</div></div>
+  <div class="co warn"><span class="i">⏱️</span><div>Story hết sau 24h, livestream có thể không giữ replay: chụp hoặc quay màn hình ngay lúc đang live. Mất bằng chứng thì yêu cầu KOL bổ sung, nếu không được thì giữ lại thanh toán.</div></div>
+</section>
+
+<!-- ================= 4.7 RED FLAGS ================= -->
+<section id="kol-redflags" data-title="Dấu hiệu cần từ chối" data-group="5 · Quy trình KOL" data-num="5.7" data-sub="1">
+  <div class="sec-head"><div class="sec-num">5.7</div><h1>Red flags: khi nào từ chối hoặc đàm phán lại</h1></div>
+  <p class="lead">Gặp một trong các dấu hiệu dưới đây thì dừng lại và xử lý theo hướng dẫn, không cố chốt deal.</p>
+  <div class="flags">
+    <div class="flag"><b>🚩 Giá cao hơn nhiều so với view</b><p>Ví dụ kênh 1K–7K sub, vài trăm view mà báo $300–$500.</p><div class="fx">→ Đàm phán lại theo khung giá hoặc chuyển sang tài khoản/affiliate.</div></div>
+    <div class="flag"><b>🚩 Follower cao nhưng view thấp</b><p>Có thể follower ảo hoặc audience không còn hoạt động.</p><div class="fx">→ Định giá theo view trung bình, không theo follower.</div></div>
+    <div class="flag"><b>🚩 Comment toàn emoji / spam</b><p>Tương tác kém chất lượng.</p><div class="fx">→ Giảm giá hoặc từ chối.</div></div>
+    <div class="flag"><b>🚩 Hứa hẹn lợi nhuận quá mức</b><p>Rủi ro compliance và brand safety.</p><div class="fx">→ Từ chối hoặc yêu cầu sửa nội dung.</div></div>
+    <div class="flag"><b>🚩 Dấu hiệu scam / MLM / sàn mờ ám</b><p>Ảnh hưởng uy tín thương hiệu.</p><div class="fx">→ Từ chối.</div></div>
+    <div class="flag"><b>🚩 Không chịu gửi proof / transcript / link / code</b><p>Không kiểm soát được deliverables.</p><div class="fx">→ Không trả đợt 2 cho đến khi đủ.</div></div>
+    <div class="flag"><b>🚩 Đòi 100% trả trước</b><p>Rủi ro cao, nhất là KOL chưa từng hợp tác với WMT.</p><div class="fx">→ Đề xuất 50/50, trả sau khi đăng, hoặc từ chối.</div></div>
+    <div class="flag"><b>🚩 Vượt budget thị trường</b><p>Mỗi thị trường có budget riêng.</p><div class="fx">→ Xin duyệt riêng hoặc giảm gói.</div></div>
+  </div>
+</section>
+
+<!-- ================= 5 INTERVIEW ================= -->
+<section id="interview" data-title="Phỏng vấn PO & Trader Stories" data-group="Khách hàng & cộng đồng" data-num="6">
+  <div class="sec-head"><div class="sec-num">6</div><h1>Phỏng vấn PO và Trader Stories</h1></div>
+  <p class="lead">Theo dõi phỏng vấn trên <a href="https://teams.microsoft.com/l/channel/19%3AH8YSHFdg1jW11dgc03OEYpw90XlrOhXW-FPC2c70_bk1%40thread.tacv2/tab%3A%3Aa2b3c5f1-56a4-4a74-94f1-53f63c947d06?context=%7B%22channelId%22%3A%2219%3AH8YSHFdg1jW11dgc03OEYpw90XlrOhXW-FPC2c70_bk1%40thread.tacv2%22%7D&amp;tenantId=53cf0fe8-82b8-49ed-b19b-820d44589684" target="_blank" rel="noopener">Page riêng của mình trong WMT - BD Thailand</a>, không dùng file riêng.</p>
+  <div class="co bad"><span class="i">🔒</span><div>Khách hàng phải phỏng vấn <b>trước mọi lần payout</b>, bất kể số tiền. Risk Team chỉ duyệt payout sau khi phỏng vấn xong.</div></div>
+  <div class="diagram">
+    <svg viewBox="0 0 900 150" font-family="Be Vietnam Pro, sans-serif" font-size="12">
+      <g id="ivflow"></g>
+    </svg>
+    <div class="cap">Target: 1 buổi phỏng vấn mỗi tuần · KPI Trader Stories: 2 / tháng (Regional KPI Thái Lan)</div>
+  </div>
+  <h2>Quy định</h2>
+  <ul>
+    <li>Trạng thái "Interview before PO" nghĩa là: liên hệ khách, gửi email và đặt lịch phỏng vấn sớm nhất có thể.</li>
+    <li>Cập nhật mọi buổi phỏng vấn PO và Trader Stories (khách, ngày, loại phỏng vấn, trạng thái, link video) vào bảng phỏng vấn trên <a href="https://teams.microsoft.com/l/channel/19%3AH8YSHFdg1jW11dgc03OEYpw90XlrOhXW-FPC2c70_bk1%40thread.tacv2/tab%3A%3Aa2b3c5f1-56a4-4a74-94f1-53f63c947d06?context=%7B%22channelId%22%3A%2219%3AH8YSHFdg1jW11dgc03OEYpw90XlrOhXW-FPC2c70_bk1%40thread.tacv2%22%7D&amp;tenantId=53cf0fe8-82b8-49ed-b19b-820d44589684" target="_blank" rel="noopener">Page riêng của mình trong WMT - BD Thailand</a>.</li>
+  </ul>
+  <h2>Mời khách phỏng vấn</h2>
+  <ul>
+    <li>Gửi email đầu tiên bằng tiếng Anh (có thể kèm bản tiếng Thái) và hỏi khách muốn phỏng vấn bằng tiếng Anh hay tiếng Thái. Không có phản hồi thì gọi điện hoặc nhắn LINE.</li>
+    <li>Nếu khách ngần ngại: giải thích đây là buổi phỏng vấn marketing bình thường, đổi lại khách nhận mã giảm giá 35%, dùng được 2 lần.</li>
+    <li>Mã giảm giá gửi ngay sau buổi phỏng vấn; phần thưởng tiền mặt (nếu có) trả sau khi video đăng lên kênh YouTube của công ty.</li>
+    <li>Khách có thể chọn không lộ mặt (MKT dùng ảnh của khách thay thế).</li>
+  </ul>
+  <div class="card">
+    <p style="margin-top:0"><b>✉️ Mẫu email</b> · Tiêu đề: <i>WeMasterTrade Invites You to Join Our Trader Stories Interview</i></p>
+    <p style="margin-bottom:0">Các chủ đề: giới thiệu bản thân và kinh nghiệm trading, biết đến WMT qua đâu, vì sao chọn WMT, trải nghiệm dịch vụ WMT, chiến lược và phong cách giao dịch, quản lý vốn và rủi ro, cảm nhận khi tham gia Trader Stories, trải nghiệm payout, lời khuyên cho trader khác. Đề nghị khách trả lời với ngày giờ thuận tiện.</p>
+  </div>
+  <h2>Câu hỏi phỏng vấn</h2>
+  <div class="card"><ol style="margin:0">
+    <li>Giới thiệu bản thân và kinh nghiệm trading.</li>
+    <li>Bạn biết đến WeMasterTrade lần đầu qua đâu? Ai hoặc kênh nào giới thiệu?</li>
+    <li>Điều gì khiến bạn chọn WeMasterTrade?</li>
+    <li>Trải nghiệm chung của bạn với dịch vụ và môi trường giao dịch của chúng tôi thế nào?</li>
+    <li>Chiến lược và phong cách giao dịch của bạn là gì?</li>
+    <li>Bạn quản lý vốn và rủi ro thế nào?</li>
+    <li>Bạn cảm thấy thế nào khi tham gia Trader Stories?</li>
+    <li>Quy trình rút tiền thế nào (tốc độ, sự tiện lợi)?</li>
+    <li>Bạn có lời khuyên gì cho trader khác, nhất là người mới? Những sai lầm nên tránh?</li>
+  </ol></div>
+  <ul>
+    <li>Trong buổi phỏng vấn, xin sự đồng ý của khách để dùng video cho marketing (YouTube và mạng xã hội).</li>
+    <li>Sau buổi phỏng vấn, xin khách một ảnh chân dung rõ nét, đủ sáng để làm ảnh bìa Trader Stories.</li>
+  </ul>
+  <h2>Phỏng vấn trên Microsoft Teams</h2>
+  <div class="steps">
+    <div class="step"><div class="n">1</div><b>Tạo cuộc họp</b><p>Tạo meeting trên Teams, gửi link cho khách.</p></div>
+    <div class="step"><div class="n">2</div><b>Ghi hình</b><p>Khách vào thì bấm Start Record để ghi hình. Khi bật transcript, chọn đúng ngôn ngữ đang nói: English, hoặc <b>Thai (Thailand)</b> nếu phỏng vấn tiếng Thái. Teams có hỗ trợ transcript tiếng Thái.</p></div>
+    <div class="step"><div class="n">3</div><b>Lấy video &amp; transcript</b><p>Bấm Share để lấy link video. Download transcript trong khung chat. Phỏng vấn tiếng Thái: BD rà lại transcript tiếng Thái (tên riêng, thuật ngữ trading hay bị nhận sai), rồi dịch sang tiếng Anh.</p></div>
+    <div class="step"><div class="n">4</div><b>Lưu vào HubSpot</b><p>Lưu link video và file transcript vào một Note trên HubSpot ticket của khách.</p></div>
+  </div>
+</section>
+
+<!-- ================= 6 COMMUNITY ================= -->
+<section id="community" data-title="Community & Social" data-group="Khách hàng & cộng đồng" data-num="7">
+  <div class="sec-head"><div class="sec-num">7</div><h1>Community và đăng bài mạng xã hội</h1></div>
+  <p class="lead">Ai đăng nội dung gì, ở kênh nào.</p>
+  <div class="diagram">
+    <svg viewBox="0 0 900 260" font-family="Be Vietnam Pro, sans-serif" font-size="12.5">
+      <defs><marker id="a6" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="7" markerHeight="7" orient="auto"><path d="M0 0 L10 5 L0 10z" fill="#5a3e2b"/></marker></defs>
+      <!-- sources -->
+      <rect x="20" y="20" width="220" height="56" rx="12" fill="#f8eddd" stroke="#a0672f"/><text x="130" y="44" text-anchor="middle" font-weight="700" fill="#5a3e2b">Thông báo Global</text><text x="130" y="63" text-anchor="middle" fill="#8a7360" font-size="11.5">vd: thông báo bảo trì</text>
+      <rect x="20" y="102" width="220" height="56" rx="12" fill="#fdf3d3" stroke="#c9971c"/><text x="130" y="126" text-anchor="middle" font-weight="700" fill="#5a3e2b">Event riêng Thái Lan</text><text x="130" y="145" text-anchor="middle" fill="#8a7360" font-size="11.5">event local</text>
+      <rect x="20" y="184" width="220" height="56" rx="12" fill="#faf0e3" stroke="#c2853d"/><text x="130" y="208" text-anchor="middle" font-weight="700" fill="#5a3e2b">Event Global</text><text x="130" y="227" text-anchor="middle" fill="#8a7360" font-size="11.5">chương trình toàn cầu</text>
+      <!-- actions -->
+      <path d="M240 48 H318" stroke="#5a3e2b" stroke-width="2" marker-end="url(#a6)"/>
+      <rect x="322" y="26" width="200" height="44" rx="22" fill="#fff" stroke="#a0672f"/><text x="422" y="53" text-anchor="middle" fill="#7a4a1f" font-weight="600">BD dịch sang tiếng Thái</text>
+      <path d="M522 48 H600" stroke="#5a3e2b" stroke-width="2" marker-end="url(#a6)"/>
+      <rect x="604" y="20" width="276" height="56" rx="12" fill="#5a3e2b"/><text x="742" y="44" text-anchor="middle" fill="#fff" font-weight="600">LINE OA + Facebook page</text><text x="742" y="63" text-anchor="middle" fill="#ecd9b4">kênh chính thức Thailand</text>
+      <path d="M240 130 H318" stroke="#5a3e2b" stroke-width="2" marker-end="url(#a6)"/>
+      <rect x="322" y="108" width="200" height="44" rx="22" fill="#fff" stroke="#c9971c"/><text x="422" y="135" text-anchor="middle" fill="#8a6512" font-weight="600">BD tự đăng</text>
+      <path d="M522 130 H600" stroke="#5a3e2b" stroke-width="2" marker-end="url(#a6)"/>
+      <rect x="604" y="102" width="276" height="56" rx="12" fill="#5a3e2b"/><text x="742" y="128" text-anchor="middle" fill="#fff" font-weight="600">Tất cả các nền tảng</text><text x="742" y="147" text-anchor="middle" fill="#ecd9b4" font-size="11.5">LINE OA, Facebook, TikTok, YouTube…</text>
+      <path d="M240 212 H318" stroke="#5a3e2b" stroke-width="2" marker-end="url(#a6)"/>
+      <rect x="322" y="190" width="200" height="44" rx="22" fill="#fff" stroke="#c2853d"/><text x="422" y="217" text-anchor="middle" fill="#8a5520" font-weight="600">MKT đăng</text>
+      <path d="M522 212 H600" stroke="#5a3e2b" stroke-width="2" marker-end="url(#a6)"/>
+      <rect x="604" y="184" width="276" height="56" rx="12" fill="#fbf6ea" stroke="#b9a58c"/><text x="742" y="208" text-anchor="middle" fill="#5a3e2b" font-weight="600">Đăng xong: chụp màn hình,</text><text x="742" y="227" text-anchor="middle" fill="#5a3e2b" font-weight="600">báo vào channel MKT Reports</text>
+    </svg>
+  </div>
+  <h2>Kênh của WMT Thái Lan</h2>
+  <div class="grid">
+    <a class="tile" href="https://page.line.me/wemastertrade/" target="_blank" rel="noopener"><div class="ic" style="background:#e3f7e8">💚</div><b>LINE Official ↗</b><span>page.line.me/wemastertrade · kênh hỗ trợ khách chính</span></a>
+    <a class="tile" href="https://line.me/ti/g2/Pp0-HN_4iv1TjT72YEOp1uRCevaDlv7nt76NWQ?utm_source=invitation&amp;utm_medium=link_copy&amp;utm_campaign=default" target="_blank" rel="noopener"><div class="ic" style="background:#e3f7e8">💬</div><b>LINE OpenChat ↗</b><span>Cộng đồng "WeMasterTrade Thailand" (link mời)</span></a>
+    <a class="tile" href="https://www.facebook.com/wemastertradethailand/" target="_blank" rel="noopener"><div class="ic" style="background:#e8eefc">📘</div><b>Facebook page ↗</b><span>facebook.com/wemastertradethailand</span></a>
+    <a class="tile" href="https://www.youtube.com/@Wemastertrade_Thailand" target="_blank" rel="noopener"><div class="ic" style="background:#fde8e8">▶️</div><b>YouTube ↗</b><span>@Wemastertrade_Thailand</span></a>
+    <a class="tile" href="https://wemastertrade-th.github.io/" target="_blank" rel="noopener"><div class="ic" style="background:var(--amber-soft)">🌐</div><b>Web cập nhật cho khách Thái ↗</b><span>wemastertrade-th.github.io</span></a>
+    <div class="tile"><div class="ic" style="background:var(--blue-soft)">✉️</div><b>Email thị trường</b><span>thailandwmt@wemastertrade.com</span></div>
+  </div>
+  <h2>Báo cáo và yêu cầu marketing</h2>
+  <div class="grid" style="grid-template-columns:repeat(auto-fit,minmax(300px,1fr))">
+    <a class="tile" href="https://teams.cloud.microsoft/l/channel/19%3Aa1c0a64523a1413da94635feb8813d75%40thread.tacv2/WMT%20-%20Marketing%20Campaigns%20and%20Reports?groupId=dc794715-e13f-495b-b064-31cb17f0ae56&amp;tenantId=53cf0fe8-82b8-49ed-b19b-820d44589684" target="_blank" rel="noopener"><div class="ic" style="background:var(--teal-soft)">📸</div><b>WMT - Marketing Campaigns and Reports ↗</b><span>Đăng bài xong: chụp màn hình, báo vào channel này (Teams)</span></a>
+    <a class="tile" href="https://teams.microsoft.com/l/channel/19%3A36AIJdMICGG7eNHjVBJAlQeGtOb5kCzGicE5l0HYiMw1%40thread.tacv2/WMT%20-%20MKT%20Thailand?groupId=d79c2137-6176-4cf2-b896-94f4b42a66c9&amp;tenantId=53cf0fe8-82b8-49ed-b19b-820d44589684&amp;ngc=true&amp;allowXTenantAccess=true" target="_blank" rel="noopener"><div class="ic" style="background:var(--violet-soft)">🎨</div><b>WMT - MKT Thailand ↗</b><span>Yêu cầu dịch, nội dung, hình ảnh cho Thái Lan (Teams channel)</span></a>
+  </div>
+</section>
+
+<!-- ================= 7 EVENTS ================= -->
+<section id="events" data-title="Event hằng tháng" data-group="Khách hàng & cộng đồng" data-num="8">
+  <div class="sec-head"><div class="sec-num">8</div><h1>Event hằng tháng</h1></div>
+  <p class="lead">Nộp kế hoạch event cho MKT xét duyệt qua file Business Event, theo dõi task trên tab Page của channel MKT.</p>
+  <div class="grid" style="grid-template-columns:repeat(auto-fit,minmax(300px,1fr))">
+    <a class="tile" href="https://docs.google.com/spreadsheets/d/1sa0sSEFwJ1vj75K3wx1BUJt39Lu6KpgUnBiaXjJbEOE/edit?gid=1756045115#gid=1756045115" target="_blank" rel="noopener"><div class="ic" style="background:#e6f4ea">📊</div><b>File Business Event ↗</b><span>Nộp event hằng tháng cho MKT xét duyệt (Google Sheets, mỗi tháng một tab)</span></a>
+    <a class="tile" href="https://teams.microsoft.com/l/channel/19%3A36AIJdMICGG7eNHjVBJAlQeGtOb5kCzGicE5l0HYiMw1%40thread.tacv2/tab%3A%3Ad2b3f869-be74-42fd-acee-f14e12c6a576?context=%7B%22channelId%22%3A%2219%3A36AIJdMICGG7eNHjVBJAlQeGtOb5kCzGicE5l0HYiMw1%40thread.tacv2%22%7D&amp;tenantId=53cf0fe8-82b8-49ed-b19b-820d44589684" target="_blank" rel="noopener"><div class="ic" style="background:var(--violet-soft)">✅</div><b>WMT - MKT Thailand → tab Page ↗</b><span>Bảng theo dõi task event, tạo ngay trên Page, không cần file ngoài</span></a>
+  </div>
+  <div class="diagram">
+    <svg viewBox="0 0 900 140" font-family="Be Vietnam Pro, sans-serif" font-size="12">
+      <line x1="50" y1="70" x2="860" y2="70" stroke="#e6d8bd" stroke-width="4" stroke-linecap="round"/>
+      <g id="evline"></g>
+    </svg>
+    <div class="cap">Ví dụ event bắt đầu ngày 25: tạo ticket mã giảm giá ngày 24; bài đăng ngày 28 thì nhắc MKT ngày 27</div>
+  </div>
+  <h2>Bước 1 · Nộp kế hoạch vào file Business Event</h2>
+  <ul>
+    <li>Nộp event của tháng sau trong khoảng <b>ngày 15 đến 23</b> vào <a href="https://docs.google.com/spreadsheets/d/1sa0sSEFwJ1vj75K3wx1BUJt39Lu6KpgUnBiaXjJbEOE/edit?gid=1756045115#gid=1756045115" target="_blank" rel="noopener">file Business Event</a>, đúng tab của tháng đó (ví dụ tab <code>Jan 2027</code>).</li>
+    <li>Mỗi event một dòng, cột Countries ghi <b>THAILAND</b>. Kế hoạch phải có: concept, thời gian, cơ chế (mechanics), kênh quảng bá, KPI dự kiến. Viết rõ điều kiện tham gia (ví dụ: "Mua tổng tài khoản $250 → nhận miễn phí một tài khoản $5K Challenge hoặc $5K Instant Funding").</li>
+    <li>MKT xét duyệt và ghi kết quả ở cột Status.</li>
+  </ul>
+  <div class="tw"><table>
+    <thead><tr><th>Cột</th><th>Ai điền</th><th>Điền gì</th></tr></thead>
+    <tbody>
+      <tr><td class="k">Countries · Date Event · Event Name</td><td>BD</td><td>THAILAND · ngày diễn ra · tên event</td></tr>
+      <tr><td class="k">Commemorative activities</td><td>BD</td><td>Ý nghĩa của dịp lễ/event và mức độ quan trọng tại thị trường: <b>Major / Medium / Minor</b></td></tr>
+      <tr><td class="k">Run Event?</td><td>BD</td><td><b>Yes</b>, hoặc <b>No – add reason in Note</b> (ghi lý do ở cột Note)</td></tr>
+      <tr><td class="k">Note Event Type</td><td>BD</td><td>Hình thức event + chi tiết khuyến mãi (Giveaway, Discount XX% OFF, Livestream…)</td></tr>
+      <tr><td class="k">Campaign Ideas</td><td>BD</td><td>Chỉ gắn <b>link file đề xuất</b> (proposal chi tiết)</td></tr>
+      <tr><td class="k">Start Date · Close Date</td><td>BD</td><td>Ngày bắt đầu và kết thúc campaign</td></tr>
+      <tr><td class="k">Status</td><td>MKT</td><td>Approved · Approved – Planning in Progress · Done Material…</td></tr>
+      <tr><td class="k">Result · Note</td><td>BD</td><td>Kết quả sau event · ghi chú, lý do nếu không chạy</td></tr>
+    </tbody></table></div>
+  <div class="sheet">
+    <div class="sh-bar"><span class="sh-ic">▦</span><b>Business Event</b><span class="sh-tab">Dec 2026</span><span class="ex">Ví dụ minh họa cách điền (thay bằng dòng thật của Thái Lan)</span></div>
+    <div class="sh-scroll"><table>
+      <thead><tr><th>#</th><th>Countries</th><th>Date Event</th><th>Event Name</th><th>Commemorative activities</th><th>Run Event?</th><th>Note Event Type</th><th>Campaign Ideas</th><th>Start</th><th>Close</th><th>Status</th></tr></thead>
+      <tbody><tr><td>8</td><td><b>THAILAND</b></td><td>1/12/2026</td><td>WMT Thailand – Year-End Gift Code</td><td>Event giảm giá lớn cuối năm để tăng doanh số và tri ân khách hàng</td><td><span class="pill p-teal">Yes</span></td><td>Mã giảm giá theo tổng giá trị đơn:<br>30% cho $100–dưới $300<br>34% cho $300–dưới $500<br>40% từ $500</td><td><u style="color:var(--blue)">ĐỀ XUẤT TRIỂN KHAI EVENT WMT THAILAND THÁNG 12/2026</u></td><td>01/12/2026</td><td>31/12/2026</td><td><span class="pill p-amb">MKT điền</span></td></tr></tbody>
+    </table></div>
+  </div>
+  <h2>Ý tưởng event dễ làm</h2>
+  <div class="grid">
+    <div class="tile"><div class="ic" style="background:var(--amber-soft)">🏷️</div><b>Mã giảm giá</b><span>vd Year-End 12/2026: giảm 30–40% theo giá trị đơn</span></div>
+    <div class="tile"><div class="ic" style="background:var(--teal-soft)">🎁</div><b>Tặng tài khoản</b><span>Tài khoản miễn phí</span></div>
+    <div class="tile"><div class="ic" style="background:var(--blue-soft)">👕</div><b>Quà có logo</b><span>Merchandise công ty</span></div>
+    <div class="tile"><div class="ic" style="background:var(--violet-soft)">🎟️</div><b>Bốc thăm e-voucher</b><span>Giữ đơn giản, làm được trong tháng</span></div>
+  </div>
+  <h2>Bước 2 · Sau khi được duyệt: theo dõi task trên tab Page</h2>
+  <p>Không cần làm file riêng. Vào channel <a href="https://teams.microsoft.com/l/channel/19%3A36AIJdMICGG7eNHjVBJAlQeGtOb5kCzGicE5l0HYiMw1%40thread.tacv2/tab%3A%3Ad2b3f869-be74-42fd-acee-f14e12c6a576?context=%7B%22channelId%22%3A%2219%3A36AIJdMICGG7eNHjVBJAlQeGtOb5kCzGicE5l0HYiMw1%40thread.tacv2%22%7D&amp;tenantId=53cf0fe8-82b8-49ed-b19b-820d44589684" target="_blank" rel="noopener">WMT - MKT Thailand</a> trên Teams → tab <b>Page</b> (trang Loop) → tạo bảng task cho event ngay trên đó. MKT và BD cùng xem và cập nhật một chỗ.</p>
+  <figure class="shot"><img src="img/teams-mkt-page.jpg" alt="Tab Page trong channel MKT" class="zoom" loading="lazy"><figcaption>Ảnh minh họa từ channel Thailand. Channel Thailand làm tương tự: Teams → WMT - MKT Thailand → tab Page, gõ / để chèn bảng</figcaption></figure>
+  <div class="sheet">
+    <div class="sh-bar"><span class="sh-ic" style="background:#7b61ff">◎</span><b>Bảng task gợi ý trên Page</b><span class="ex">Một dòng cho mỗi việc</span></div>
+    <div class="sh-scroll"><table>
+      <thead><tr><th>Task</th><th>Owner</th><th>Deadline</th><th>Status</th><th>Đang chờ</th></tr></thead>
+      <tbody>
+        <tr><td>Brief nội dung + hình ảnh cho MKT</td><td>BD</td><td>D-10</td><td><span class="pill p-teal">Done</span></td><td>–</td></tr>
+        <tr><td>Design poster event</td><td>MKT</td><td>D-5</td><td><span class="pill p-amb">In progress</span></td><td>Chờ MKT design</td></tr>
+        <tr><td>Dịch nội dung sang tiếng Thái</td><td>BD</td><td>D-4</td><td><span class="pill p-blue">To do</span></td><td>Chờ bản design</td></tr>
+        <tr><td>HubSpot ticket tạo mã giảm giá</td><td>BD</td><td>D-1</td><td><span class="pill p-blue">To do</span></td><td>–</td></tr>
+        <tr><td>Gửi tài liệu campaign cho AP/KOL</td><td>BD</td><td>D-1</td><td><span class="pill p-blue">To do</span></td><td>Chờ quản lý duyệt</td></tr>
+      </tbody></table></div>
+  </div>
+  <ul>
+    <li><b>CM</b> phụ trách điều phối và chia task; <b>Auditor</b> theo dõi deadline.</li>
+    <li>Tính xem cần bao nhiêu nội dung và hình ảnh, brief MKT sớm. Mọi thứ phải sẵn sàng trước ngày bắt đầu.</li>
+    <li>Mã giảm giá: tạo HubSpot ticket cho Risk Team ngay trước khi event bắt đầu để không bị quên (xem <a href="#hubspot">mục 9</a>).</li>
+    <li>Nhắc MKT một ngày trước mỗi bài đăng đã lên lịch.</li>
+    <li>Xác nhận các AP/KOL được chọn và gửi họ tài liệu campaign trước khi launch.</li>
+    <li>Event xong: điền cột <b>Result</b> trong file Business Event.</li>
+  </ul>
+</section>
+
+<!-- ================= 8 HUBSPOT ================= -->
+<section id="hubspot" data-title="HubSpot ticket" data-group="Khách hàng & cộng đồng" data-num="9">
+  <div class="sec-head"><div class="sec-num">9</div><h1>Tạo HubSpot ticket cho Risk Team</h1></div>
+  <p class="lead">Dùng khi cần Risk Team tạo mã giảm giá, tạo tài khoản tặng, v.v.</p>
+  <div class="co bad"><span class="i">🔤</span><div><b>Quy cách đặt mã giảm giá:</b> chỉ dùng chữ cái tiếng Anh <b>viết hoa</b> (A–Z), có thể kèm số, <b>viết liền</b> không dấu cách. Không dùng chữ có dấu, chữ Thái hay bất kỳ chữ cái nào ngoài bảng chữ Latin cơ bản (như İ, Ş, Ğ, Đ, Ă).
+    <div style="margin-top:8px;display:flex;flex-wrap:wrap;gap:8px"><span class="pill p-teal">✓ 29EKIM</span><span class="pill p-teal">✓ YEAREND30</span><span class="pill p-teal">✓ SONGKRAN25</span><span class="pill p-red">✗ 29EKİM</span><span class="pill p-red">✗ year end 30</span><span class="pill p-red">✗ TẾT30</span><span class="pill p-red">✗ สงกรานต์25</span></div></div></div>
+  <div style="display:grid;grid-template-columns:minmax(0,1fr) minmax(0,1fr);gap:22px;align-items:start" class="hs">
+    <div>
+      <div class="steps" style="grid-template-columns:1fr">
+        <div class="step"><div class="n">1</div><b>Vào Tickets</b><p>CRM → Tickets → Add tickets → Create new.</p></div>
+        <div class="step"><div class="n">2</div><b>Ticket name, Pipeline, Status</b><p>Tên ngắn gọn, rõ ràng. Pipeline = <b>Project Tasks</b>, Ticket status = <b>TO DO</b>.</p></div>
+        <div class="step"><div class="n">3</div><b>Description &amp; Owner</b><p>Ghi đủ chi tiết Risk Team cần. Ticket owner là chính tài khoản đang tạo ticket. Thị trường Thái dùng nick <b>thailandwmt@wemastertrade.com</b> làm ticket owner.</p></div>
+        <div class="step"><div class="n">4</div><b>Category</b><p>Chọn đúng hành động, ví dụ "Create/Activate Discount Code".</p></div>
+        <div class="step"><div class="n">5</div><b>Associate the contact</b><p>Email của khách. Mã áp dụng cho toàn bộ khách thì dùng email @wemastertrade.com của chính BD (email phải đã đăng ký trên website mới hiện ra).</p></div>
+        <div class="step"><div class="n">6</div><b>Create</b><p>Kiểm tra lại mọi thông tin rồi bấm Create.</p></div>
+      </div>
+    </div>
+    <div>
+      <div class="mock">
+        <div class="bar">Create ticket · ví dụ</div>
+        <div class="f"><label>Ticket name</label><div>Please create a [X]% discount code for Thai clients</div></div>
+        <div class="f"><label>Pipeline</label><div>Project Tasks</div></div>
+        <div class="f"><label>Ticket status</label><div>TO DO</div></div>
+        <div class="f"><label>Ticket description</label><div>Mã: [MÃ VIẾT HOA LIỀN, vd YEAREND30]<br>Mức giảm: [X]%<br>Hiệu lực: 00:00 [ngày bắt đầu] – 23:59 [ngày kết thúc]<br>Áp dụng: toàn bộ khách Thái Lan</div></div>
+        <div class="f"><label>Category</label><div>Create/Activate Discount Code</div></div>
+        <div class="f"><label>Ticket owner</label><div>thailandwmt@wemastertrade.com</div></div>
+        <div class="f"><label>Associate contact</label><div>ten.bd@wemastertrade.com</div></div>
+        <span class="btn">Create</span>
+      </div>
+    </div>
+  </div>
+</section>
+
+</div>
+</main>
+</div>
+
+<script type="application/json" id="km-dict">{}</script>
+<script>
+/* ---------- SVG helpers ---------- */
+const NS='http://www.w3.org/2000/svg';
+function el(tag,attrs,parent,text){const e=document.createElementNS(NS,tag);for(const k in attrs)e.setAttribute(k,attrs[k]);if(text!=null)e.textContent=text;parent&&parent.appendChild(e);return e;}
+function multiline(parent,x,y,lines,attrs,lh=16){lines.forEach((t,i)=>el('text',Object.assign({x,y:y+i*lh},attrs),parent,t));}
+
+/* month ticks */
+(function(){const g=document.getElementById('ticks');
+  for(let d=1;d<=31;d++){const x=190+(d-1)*22;
+    const hl=[1,15].includes(d)||(d>=15&&d<=28);
+    el('rect',{x:x+1,y:34,width:20,height:20,rx:4,fill:hl?'#e8f1fb':'#fbf6ea'},g);
+    el('text',{x:x+11,y:48,'font-weight':hl?700:400,fill:hl?'#5a3e2b':'#b9a58c'},g,d);}
+})();
+
+/* AP Elite flow */
+(function(){const g=document.getElementById('apflow');
+  const s=['Tìm AP\ntrên HubSpot','AP Approval\nMKT → BOD','Nhận\nAP ID','Risk\nReview','AP làm\ndeliverables','Cooperation\nReport','Payout','Chu kỳ\ntiếp theo'];
+  const w=98,gap=12;
+  s.forEach((t,i)=>{const x=10+i*(w+gap);
+    el('path',{d:`M${x} 50 h${w-14} l14 32 l-14 32 h-${w-14} ${i?'l14 -32 z':'z'}`,fill:i===6?'#c9971c':(i%2?'#7a5537':'#5a3e2b')},g);
+    const L=t.split('\n');multiline(g,x+w/2+(i?5:-2),78,L,{'text-anchor':'middle',fill:'#fff','font-size':11.5,'font-weight':600},15);});
+  el('text',{x:10,y:140,fill:'#8a7360','font-size':12},g,'Nộp và theo dõi toàn bộ trên Playbook Portal · Rút tối đa $1,000 · sau 30 ngày mới rút 1 lần');
+})();
+
+/* KOL columns */
+(function(){const L=document.getElementById('leftcol'),R=document.getElementById('rightcol');
+  const left=[['1 · KOL giao deliverables theo Contract',null],['2 · Nộp KOL Cooperation Report','Playbook Portal'],['3 · Marketing xác nhận','SLA 3 ngày làm việc'],['4 · Nộp Payment Request','→ Accounting thanh toán']];
+  const right=[['1 · Payment Request ngay sau Contract','→ Accounting trả đợt 1'],['2 · KOL giao deliverables / milestone','→ nộp Cooperation Report'],['3 · Marketing xác nhận','SLA 3 ngày làm việc'],['4 · Nộp Payment Request','→ Accounting trả đợt tiếp theo']];
+  function col(g,x,w,items,color){items.forEach((it,i)=>{const y=515+i*68;
+    el('rect',{x,y,width:w,height:52,rx:10,fill:'#fff',stroke:color,'stroke-width':1.5},g);
+    el('rect',{x,y,width:6,height:52,rx:3,fill:color},g);
+    el('text',{x:x+18,y:y+(it[1]?22:31),'font-weight':700,fill:'#5a3e2b'},g,it[0]);
+    if(it[1])el('text',{x:x+18,y:y+41,fill:'#8a7360','font-size':12},g,it[1]);
+    if(i<items.length-1)el('path',{d:`M${x+w/2} ${y+52} V${y+66}`,stroke:'#5a3e2b','stroke-width':2,'marker-end':'url(#a2)'},g);});}
+  col(L,40,370,left,'#c9971c');col(R,490,340,right,'#c2853d');
+})();
+
+/* finance flows */
+(function(){
+  function flow(gid,y,items,color){const g=document.getElementById(gid);const w=200,gap=26;
+    items.forEach((it,i)=>{const x=10+i*(w+gap);const last=i===items.length-1;
+      el('rect',{x,y,width:w,height:96,rx:12,fill:last?color:'#fff',stroke:color,'stroke-width':1.5},g);
+      el('text',{x:x+14,y:y+24,'font-size':11,'font-weight':700,fill:last?'#fff':color,'letter-spacing':'.06em'},g,it[0]);
+      el('text',{x:x+14,y:y+46,'font-size':14,'font-weight':700,fill:last?'#fff':'#5a3e2b'},g,it[1]);
+      multiline(g,x+14,y+66,it[2],{'font-size':11.5,fill:last?'#fdf3d3':'#8a7360'},15);
+      if(!last)el('path',{d:`M${x+w} ${y+48} h${gap-4}`,stroke:'#5a3e2b','stroke-width':2,'marker-end':'url(#a5)'},g);});}
+  flow('prflow',36,[['BƯỚC 1','⚖️ Legal',['Tuân thủ, hợp đồng','và điều khoản']],['BƯỚC 2','👔 Leader',['Budget + địa chỉ','ví của KOL']],['BƯỚC 3','🧾 Accountant',['Duyệt, nhập','PO Number']],['XONG','✅ PO Number',['Gửi tự động cho','người nộp']]],'#a0672f');
+  flow('pyflow',186,[['BƯỚC 1','🔍 Int. Accountant',['Kiểm tra hợp lệ','và tuân thủ']],['BƯỚC 2','🧑‍💼 Leader / COO',['Kiểm tra khoản chi','(Accountant tag)']],['BƯỚC 3','📊 Chief Accountant',['Duyệt kế toán','cuối cùng']],['XONG','✅ Đã chuyển tiền',['Payable Accountant','báo người nộp']]],'#c9971c');
+})();
+
+/* interview flow */
+(function(){const g=document.getElementById('ivflow');
+  const s=[['📧','Gửi email mời','tiếng Anh; hỏi EN hay Thái'],['📞','Nhắc lại','gọi điện / LINE'],['🗓️','Chốt lịch','trên Microsoft Teams'],['🎥','Phỏng vấn','ghi hình + transcript EN/TH'],['🏷️','Gửi mã 35%','ngay sau buổi phỏng vấn'],['🗂️','Lưu HubSpot','video + transcript']];
+  const w=136,gap=13;
+  s.forEach((t,i)=>{const x=6+i*(w+gap);
+    el('circle',{cx:x+w/2,cy:40,r:28,fill:i===3?'#c9971c':'#f8eddd',stroke:i===3?'#c9971c':'#a0672f'},g);
+    el('text',{x:x+w/2,y:48,'text-anchor':'middle','font-size':22},g,t[0]);
+    el('text',{x:x+w/2,y:96,'text-anchor':'middle','font-weight':700,fill:'#5a3e2b','font-size':13},g,t[1]);
+    el('text',{x:x+w/2,y:116,'text-anchor':'middle',fill:'#8a7360','font-size':11},g,t[2]);
+    if(i<s.length-1)el('path',{d:`M${x+w/2+34} 40 H${x+w+gap+w/2-36}`,stroke:'#b9a58c','stroke-width':2,'stroke-dasharray':'4 3'},g);});
+})();
+
+/* event timeline */
+(function(){const g=document.getElementById('evline');
+  const s=[['Ngày 15–23','Nộp file|Business Event','#c2853d'],['Sau đó','MKT|xét duyệt','#c2853d'],['Khi được duyệt','Brief MKT,|bảng task Page','#a0672f'],['Trước launch','Gửi tài liệu|cho AP/KOL','#a0672f'],['D-1','Ticket tạo|mã giảm giá','#b45309'],['D-1 mỗi bài','Nhắc MKT|đăng bài','#b45309'],['D','🚀 Launch','#c9971c']];
+  const step=800/(s.length-1);
+  s.forEach((t,i)=>{const x=50+i*step;
+    el('circle',{cx:x,cy:70,r:12,fill:t[2],stroke:'#fff','stroke-width':3},g);
+    el('text',{x,y:40,'text-anchor':'middle','font-weight':700,fill:t[2],'font-size':12},g,t[0]);
+    multiline(g,x,102,t[1].split('|'),{'text-anchor':'middle',fill:'#5a3e2b','font-size':11.5,'font-weight':600},15);});
+})();
+
+/* HubSpot AP Elite board */
+function drawBoard(){const g=document.getElementById('hsboard');if(!g)return;g.innerHTML='';const T=t=>{try{return L(t)}catch(e){return t}};
+  const cols=[['Raw Data','CS lọc ticket','o'],['BD Claim','BD xét duyệt, nộp form','b'],['Risk Team Review','Risk kiểm tra','o'],['Need Information','BD bổ sung thông tin','b'],['Result','Risk tạo tài khoản','o'],['Process and Tracking','BD theo dõi AP','o'],['PO Process','BD đính Coop. Report N','b'],['PO Final','Risk trả payout','o']];
+  const w=104,gap=6,y=40;
+  cols.forEach((c,i)=>{const x=10+i*(w+gap);const bd=c[2]==='b';
+    el('rect',{x,y,width:w,height:150,rx:10,fill:bd?'#fdf3d3':'#fff',stroke:bd?'#c9971c':'#e6d8bd','stroke-width':bd?2:1},g);
+    el('rect',{x,y,width:w,height:34,rx:10,fill:bd?'#c9971c':'#fbf6ea'},g);
+    el('rect',{x,y:y+24,width:w,height:10,fill:bd?'#c9971c':'#fbf6ea'},g);
+    const words=c[0].split(' ');const L=c[0].length>14?[words.slice(0,Math.ceil(words.length/2)).join(' '),words.slice(Math.ceil(words.length/2)).join(' ')]:[c[0]];
+    multiline(g,x+w/2,L.length>1?y+15:y+21,L,{'text-anchor':'middle','font-weight':700,'font-size':11,fill:bd?'#fff':'#5a3e2b'},12);
+    for(let k=0;k<2;k++)el('rect',{x:x+10,y:y+46+k*30,width:w-20,height:22,rx:5,fill:bd?'#fff':'#fbf6ea',stroke:'#efe4cc'},g);
+    const t=T(c[1]).split(' ');const half=Math.ceil(t.length/2);
+    multiline(g,x+w/2,y+118,[t.slice(0,half).join(' '),t.slice(half).join(' ')],{'text-anchor':'middle','font-size':10.5,fill:bd?'#8a6512':'#8a7360'},13);
+    if(i<cols.length-1)el('path',{d:`M${x+w} ${y+75} h${gap}`,stroke:'#b9a58c','stroke-width':1.5},g);});
+  // reject lanes under BD Claim
+  const bx=10+1*(w+gap)+w/2;
+  el('path',{d:`M${bx} ${y+150} V${y+178} H${bx+40}`,stroke:'#c0392b','stroke-width':1.5,fill:'none','stroke-dasharray':'4 3','marker-end':'url(#a7)'},g);
+  el('rect',{x:bx+44,y:y+164,width:190,height:28,rx:14,fill:'#fdecea',stroke:'#c0392b'},g);
+  el('text',{x:bx+139,y:y+182,'text-anchor':'middle','font-size':11,fill:'#962d22','font-weight':600},g,'Reject - Gift 5K Package');
+  el('path',{d:`M${bx} ${y+178} V${y+226} H${bx+40}`,stroke:'#c0392b','stroke-width':1.5,fill:'none','stroke-dasharray':'4 3','marker-end':'url(#a7)'},g);
+  el('rect',{x:bx+44,y:y+212,width:190,height:28,rx:14,fill:'#fdecea',stroke:'#c0392b'},g);
+  el('text',{x:bx+139,y:y+230,'text-anchor':'middle','font-size':11,fill:'#962d22','font-weight':600},g,T('Close · email cảm ơn tự động'));
+  // loop PO Final -> Process and Tracking
+  const px=10+5*(w+gap)+w/2, fx=10+7*(w+gap)+w/2;
+  el('path',{d:`M${fx} ${y+150} V${y+200} H${px} V${y+156}`,stroke:'#c2853d','stroke-width':1.5,fill:'none','stroke-dasharray':'5 3','marker-end':'url(#a7)'},g);
+  el('text',{x:(px+fx)/2,y:y+218,'text-anchor':'middle','font-size':11,fill:'#8a5520','font-weight':600},g,T('Trả xong → về Process and Tracking, chờ chu kỳ sau'));
+}
+drawBoard();
+
+
+/* portal form mockups */
+(function(){
+const F=(l,o={})=>Object.assign({l},o);
+const forms={
+'kol-new':{title:'KOL Submission',tabs:['New KOL / Renewal','Cooperation Report'],on:0,secs:[
+ {t:'Request Type',f:[F('Request Type',{r:1,v:'New KOL',sel:1,full:1,hl:1})]},
+ {t:'KOL General Information',f:[F('KOL Name',{r:1,v:'Tên hiển thị trên kênh chính',full:1}),F('Country',{r:1,v:'Thailand',sel:1}),F('Active Platforms (#)',{r:1,v:'2',h:'Tổng số kênh trong deal, tối đa 7'}),
+   F('Collaboration History',{r:1,v:'Clean – no issues',sel:1,full:1,h:'Lịch sử hợp tác với brand khác, không phải WMT'}),
+   F('Collaboration Type',{full:1,chips:['Platform Review','Live Trading','Affiliate-CPA','Mini-game','Free Giveaway','Combined','Organize an Event','Others'],on:[0,3]}),
+   F('Collaboration Detail',{ta:1,full:1,v:'vd: 3 video TikTok 60s về WMT + 1 livestream 2 tiếng'})]},
+ {t:'Channels',sub:'Số khối kênh bên dưới theo "Active Platforms (#)" ở trên',boxes:[
+   {bt:'Channel 1',f:[F('Platform',{r:1,v:'YouTube',sel:1}),F('Followers',{r:1,v:'78000',h:'Số liền, không dấu phẩy'}),F('Link',{r:1,v:'https://youtube.com/@tenkenh',full:1,h:'Link trang kênh, không phải link 1 video'}),F('Detail',{v:'Video review hằng tuần',full:1})]},
+   {bt:'Channel 2',f:[F('Platform',{r:1,v:'TikTok',sel:1}),F('Followers',{r:1,v:'45000'}),F('Link',{r:1,v:'https://www.tiktok.com/@tenkenh',full:1}),F('Detail',{v:'Video ngắn về trading',full:1})]}]},
+ {t:'Deal Information',f:[F('Deal Cost',{r:1,v:'8899 USD',h:'Ghi rõ loại tiền (USD, USDT)'}),F('Term of Payout',{r:1,v:'2',sel:1}),
+   F('Cash Payment Details',{r:1,ta:1,full:1,v:'2 đợt: 50% sau khi chốt brief, 50% sau khi giao đủ'}),
+   F('Additional Perks',{full:1,v:'vd: 5 tài khoản $10,000'}),F('Start Date',{v:'01/12/2026'}),F('End Date',{v:'28/02/2027'})]},
+ {t:'Links & Proof',f:[F('HubSpot Link',{full:1,v:'https://app.hubspot.com/contacts/…'}),F('Link Proof',{r:1,full:1,v:'Link thư mục OneDrive: rate card, media kit, tin nhắn thỏa thuận',h:'Audit / MKT phải mở được link'})]},
+ {t:'Reason (Why Good Fit)',f:[F('Reason',{ta:1,full:1,v:'Audience fit, phong cách nội dung, engagement, kết quả cũ…',h:'MKT đọc kỹ phần này khi chấm điểm'})]}
+],btn:'Submit KOL Request'},
+'kol-renew':{title:'KOL Submission',tabs:['New KOL / Renewal','Cooperation Report'],on:0,secs:[
+ {t:'Request Type',f:[F('Request Type',{r:1,v:'KOL Renewal',sel:1,hl:1}),F('Choose KOL to renew',{r:1,v:'THAILAND_TENKOL_0012 — Tên KOL',sel:1,hl:1,h:'Chỉ hiện KOL đã Approved'})]},
+ {t:'KOL General Information',sub:'Các trường tự điền theo dữ liệu cũ',f:[F('KOL Name',{lock:1,v:'Tên KOL',full:1}),F('Country',{lock:1,v:'Thailand'}),F('Active Platforms (#)',{r:1,v:'2'}),
+   F('Collaboration History',{r:1,v:'Clean – no issues',sel:1,full:1}),F('Collaboration Type',{full:1,chips:['Platform Review','Live Trading','Affiliate-CPA','Mini-game','Free Giveaway','Combined','Organize an Event','Others'],on:[0]}),F('Collaboration Detail',{ta:1,full:1,v:'Cập nhật nội dung hợp tác cho kỳ mới'})]},
+ {t:'Channels',sub:'Kênh tự điền, cập nhật lại follower mới nhất',boxes:[{bt:'Channel 1',f:[F('Platform',{r:1,v:'YouTube',sel:1}),F('Followers',{r:1,v:'82000'}),F('Link',{r:1,v:'https://youtube.com/@tenkenh',full:1})]}]},
+ {t:'Deal Information',sub:'Sửa phần thay đổi: chi phí, số đợt, thời hạn',f:[F('Deal Cost',{r:1,v:'1500 USD',hl:1}),F('Term of Payout',{r:1,v:'2',sel:1,hl:1}),F('Cash Payment Details',{r:1,ta:1,full:1,v:'50% sau khi chốt brief, 50% sau khi giao đủ'}),F('Start Date',{v:'01/03/2027',hl:1}),F('End Date',{v:'31/05/2027',hl:1})]},
+ {t:'Links & Proof',f:[F('HubSpot Link',{full:1,v:'https://app.hubspot.com/contacts/…'}),F('Link Proof',{r:1,full:1,v:'Link bằng chứng thỏa thuận mới'}),F('Reason (Why Good Fit)',{ta:1,full:1,v:'Kết quả kỳ trước + lý do gia hạn'})]}
+],btn:'Submit Renewal'},
+'kol-coop':{title:'KOL Submission',tabs:['New KOL / Renewal','Cooperation Report'],on:1,secs:[
+ {t:'Approved KOL',f:[F('Select KOL',{r:1,v:'THAILAND_TENKOL_0012 — Tên KOL',sel:1,full:1,hl:1,h:'Chỉ KOL đã Approved trong tài khoản của bạn mới hiện ở đây'})]},
+ {t:'Latest KOL Info (Read-only)',kv:[['Last Ranking','A (84-95)'],['Channel 1','YouTube · 78000 followers'],['Channel 2','TikTok · 45000 followers'],['Deal Cost','1200 USD'],['Term of Payout','2'],['Cash Payment Details','50% upfront / 50% on completion'],['Start / End Date','01/12/2026 – 28/02/2027']]},
+ {t:'Payout Report',f:[F('Term of Payout',{r:1,v:'2',sel:1,h:'Đợt mà report này áp dụng'}),F('Deal Cost of this Payout',{r:1,v:'600 USD'}),F('Report Date',{r:1,v:'05/01/2027'}),F('KOL Email',{v:'kol@email.com'}),
+   F('Link Proof',{r:1,full:1,v:'Thư mục BD Global: link bài, ảnh chụp, quay màn hình',h:'Đặt tên Market_KOLName_Format_Date'}),F('Contract PDF Link',{r:1,full:1,v:'Link hợp đồng đã ký'})]},
+ {t:'Channel Performance',sub:'Số liệu thực tế từng kênh trong kỳ',boxes:[{bt:'Channel 1 · YouTube',f:[F('Content delivered',{v:'1 video review, đăng 02/01',full:1}),F('Views',{v:'12500'}),F('Engagement',{v:'6.5%'})]},{bt:'Channel 2 · TikTok',f:[F('Content delivered',{v:'2 video ngắn, đăng 03/01 và 05/01',full:1}),F('Views',{v:'30200'}),F('Engagement',{v:'8%'})]}]},
+ {t:'BD Comment',f:[F('BD Comment',{ta:1,full:1,v:'Trễ hạn, đổi nội dung, nhận xét hiệu quả…'})]}
+],btn:'Submit Cooperation Report'},
+'ap-new':{title:'AP Elite Submission',tabs:['AP Elite Approval','AP Elite Cooperation Report'],on:0,secs:[
+ {t:'Request Type',f:[F('Request Type',{r:1,v:'New AP',sel:1,full:1,hl:1,h:'Renewal thì chọn thêm AP cần gia hạn'})]},
+ {t:'AP General Information',f:[F('AP Name',{r:1,v:'Tên AP'}),F('BD Market',{r:1,v:'Thailand',sel:1}),F('AP Country',{r:1,v:'Thailand',sel:1}),F('AP Email',{v:'contact@ap-domain.com'}),
+   F('HubSpot Link',{r:1,full:1,v:'https://app.hubspot.com/…',h:'⚠ Phải tạo contact/deal HubSpot cho AP trước, rồi dán link ở đây'})]},
+ {t:'Main Channel',f:[F('Platform',{r:1,v:'Telegram',sel:1}),F('Members/Followers',{r:1,v:'8500'}),F('Link',{r:1,full:1,v:'https://t.me/…'})]},
+ {t:'Communities',sub:'Community 1 bắt buộc, tối đa 5',boxes:[{bt:'Community 1 *',f:[F('Platform',{r:1,v:'Telegram',sel:1}),F('Members',{r:1,v:'3200'}),F('Link',{r:1,full:1,v:'https://t.me/…'})]}],add:'+ Thêm Community (2–5)'},
+ {t:'Social Channels',sub:'Không bắt buộc, tối đa 5',boxes:[{bt:'Social Channel 1',f:[F('Platform',{v:'TikTok',sel:1}),F('Followers',{v:'12000'}),F('Link',{full:1,v:'https://www.tiktok.com/@…'})]}],add:'+ Thêm Social Channel (2–5)'},
+ {t:'Package',f:[F('Package Requested',{r:1,v:'— Chọn gói AP Elite —',sel:1,full:1}),F('Additional Notes',{ta:1,full:1,v:'Ghi chú thêm cho MKT / BOD'})]}
+],btn:'Submit AP Elite Request'},
+'fud':{title:'FUD Post Report',tabs:['Submit report here'],on:0,secs:[
+ {t:'Reporter',sub:'Tự điền khi đã đăng nhập Portal',f:[F('Country',{lock:1,v:'Thailand'}),F('BD Name',{lock:1,v:'Tên BD'}),F('Work Email',{lock:1,v:'ten.bd@wemastertrade.com',full:1})]},
+ {t:'Reporting Period',f:[F('Period From',{r:1,v:'01/12/2026',hl:1}),F('Period To',{r:1,v:'15/12/2026',hl:1,h:'Luôn hiện, dù chọn Yes hay No'})]},
+ {t:'FUD Check',f:[F('Any FUD posts found this period?',{r:1,full:1,chips:['Yes','No'],on:[0]})]},
+ {t:'FUD Details',sub:'Chỉ hiện khi chọn Yes · mỗi bài FUD một khối',boxes:[{bt:'FUD Post 1',f:[F('Platform',{r:1,v:'Facebook group',sel:1}),F('Date Found',{r:1,v:'08/12/2026'}),F('Post Link',{r:1,full:1,v:'https://facebook.com/groups/…/posts/…'}),F('Post Content',{r:1,ta:1,full:1,v:'Tóm tắt nội dung cáo buộc: payout bị từ chối, nói WMT lừa đảo…'})]}],add:'+ Thêm bài FUD'}
+],btn:'Submit'},
+'ap-coop':{title:'AP Elite Submission',tabs:['AP Elite Approval','AP Elite Cooperation Report'],on:1,secs:[
+ {t:'Approved AP',f:[F('Select AP',{r:1,v:'THAILAND_TENAP_0005 — Tên AP',sel:1,full:1,hl:1,h:'Chỉ AP đã Approved mới hiện; dùng AP ID nhận ở bước duyệt'})]},
+ {t:'Report',f:[F('Payment Date',{r:1,v:'15/01/2027'}),F('Views',{r:1,v:'25000'}),F('Registrations',{r:1,v:'40'}),F('Purchases',{r:1,v:'6'})]},
+ {t:'Confirmation',checks:['Deliverables completed','Registration Tracking Link complete','Promo code complete'],f:[F('Proof of Task Completion',{r:1,full:1,v:'Link thư mục bằng chứng (bài đăng, ảnh chụp, số liệu)'})]}
+],btn:'Submit Cooperation Report'}
+};
+
+const GUIDES={
+'kol-new':{map:{'Request Type':1,'KOL Name':2,'Country':3,'Active Platforms (#)':4,'Collaboration History':5,'Collaboration Type':6,'Collaboration Detail':7,'Channel 1':8,'Deal Cost':9,'Term of Payout':10,'Additional Perks':11,'Start Date':12,'HubSpot Link':13,'Link Proof':13,'Reason':14},
+ steps:[[1,'Request Type','Chọn New KOL cho KOL hợp tác lần đầu. Gia hạn KOL đã có KOL ID thì chọn KOL Renewal.'],
+  [2,'KOL Name','Tên hiển thị trên kênh chính, không viết tắt khó hiểu.','Somchai Jaidee'],
+  [3,'Country','Thị trường chính của KOL. Hoạt động nhiều nước thì chọn nước chính.','Thailand'],
+  [4,'Active Platforms (#)','Tổng số kênh trong deal (chính + phụ), tối đa 7. Số này quyết định số khối Channel bên dưới.','TikTok + Instagram → 2'],
+  [5,'Collaboration History','Lịch sử với brand khác (không phải WMT): sạch / chưa có / có vấn đề. Có vấn đề thì ghi rõ chuyện gì, khi nào, brand nào.','Clean – no issues'],
+  [6,'Collaboration Type','Tick mọi hình thức có trong deal (Paid Post, Livestream, Mini-game, Event, Ambassador…). Nhiều hình thức kết hợp thì tick thêm Combined.'],
+  [7,'Collaboration Detail','Loại nội dung, số lượng, thời lượng, yêu cầu đặc biệt.','3 video TikTok 60s + 1 livestream 2 tiếng'],
+  [8,'Channel 1–7','Khai đủ theo số kênh đã nhập. Channel 1 là kênh chính (nhiều follower/tương tác nhất). Follower nhập số liền. Link là trang kênh, không phải 1 video; mở thử trước khi nộp.','https://www.tiktok.com/@username · 500000'],
+  [9,'Deal Cost','Tổng tiền mặt, ghi loại tiền bằng chữ, không dùng ký hiệu $.','8899 USD'],
+  [10,'Term of Payout + Cash Payment Details','Số đợt phải khớp lịch thanh toán. Ghi % và mốc của từng đợt.','2 đợt: 50% sau khi chốt brief, 50% sau khi giao đủ'],
+  [11,'Additional Perks','Quà, tài khoản, voucher ngoài tiền mặt. Không có thì để trống.','5 tài khoản $10,000'],
+  [12,'Start / End Date','Thời gian hợp tác dự kiến.'],
+  [13,'HubSpot Link + Link Proof','HubSpot Link: link deal/contact của KOL nếu đã tạo. Link Proof: rate card, media kit, tin nhắn thỏa thuận, ảnh chụp bài cũ. Gom vào 1 thư mục OneDrive, Audit/MKT phải mở được.'],
+  [14,'Reason (Why Good Fit)','MKT chấm điểm dựa vào phần này: audience fit, phong cách nội dung, engagement, kết quả cũ.','80% audience 25–35 tuổi, quan tâm đầu tư…']],
+ errs:['Số có dấu phẩy/chấm (500,000)','Ghi $8899 thay vì 8899 USD','Link 1 video thay vì link trang kênh','Gộp 2 KOL vào 1 form']},
+'kol-renew':{map:{'Request Type':1,'Choose KOL to renew':2,'KOL Name':3,'Channel 1':4,'Deal Cost':5,'Link Proof':6},
+ steps:[[1,'Request Type','Chọn KOL Renewal.'],[2,'Choose KOL to renew','Chỉ hiện KOL đã Approved (đã có KOL ID). Chọn đúng KOL cần gia hạn.'],
+  [3,'Name, Country','Tự khóa theo dữ liệu cũ, không sửa được.'],[4,'Channels','Cập nhật lại follower mới nhất của từng kênh.'],
+  [5,'Deal Information','Sửa chi phí, số đợt, ngày bắt đầu/kết thúc của kỳ mới (các ô viền vàng).'],
+  [6,'Link Proof + Reason','Bằng chứng thỏa thuận mới, và lý do gia hạn dựa trên kết quả kỳ trước.']],
+ errs:['Dùng Renewal cho KOL chưa có KOL ID','Quên cập nhật follower và ngày mới']},
+'kol-coop':{map:{'Select KOL':1,'Latest KOL Info (Read-only)':2,'Term of Payout':3,'Deal Cost of this Payout':4,'Report Date':5,'Link Proof':6,'Contract PDF Link':7,'Channel Performance':8,'BD Comment':9,'KOL Email':9},
+ steps:[[1,'Select KOL','Chọn KOL đã Approved. Mỗi đợt payout nộp 1 report riêng.'],[2,'Latest KOL Info','Chỉ đọc. Kiểm tra lại deal và lịch thanh toán có khớp hợp đồng không.'],
+  [3,'Term of Payout','Đợt mà report này áp dụng (1, 2, 3…), khớp lịch đã duyệt.'],[4,'Deal Cost of this Payout','Chỉ số tiền của đợt này, không ghi tổng deal.','600 USD'],
+  [5,'Report Date','Ngày nộp report.'],[6,'Link Proof','Thư mục BD Global, đặt tên Market_KOLName_Format_Date. Cần lưu gì: xem checklist ở mục 5.6.','Thailand_TenKOL_YouTube_2027-01-05'],
+  [7,'Contract PDF Link','Link hợp đồng đã ký.'],[8,'Số liệu từng kênh','Ghi cái KOL thực sự đã giao: nội dung, ngày đăng, view, engagement.','3 video TikTok ngày 1/7, 5/7, 10/7 · 1.2M view'],
+  [9,'BD Comment + KOL Email','BD Comment: trễ hạn, đổi nội dung, nhận xét hiệu quả để MKT/Audit nắm. KOL Email: email liên hệ của KOL.']],
+ errs:['Ghi tổng deal thay vì số tiền của đợt','Thiếu link/code/CTA trong bằng chứng','Gộp nhiều đợt vào 1 report']},
+'ap-new':{map:{'Request Type':1,'AP Name':2,'HubSpot Link':3,'Main Channel':4,'Communities':5,'Social Channels':6,'Package Requested':7,'Additional Notes':8},
+ steps:[[1,'Request Type','New AP cho AP mới. Renewal thì chọn thêm AP cần gia hạn.'],[2,'AP Name, BD Market, AP Country','BD Market là thị trường BD phụ trách: chọn Thailand. AP Country là quốc gia của AP. AP Email không bắt buộc.'],
+  [3,'HubSpot Link','Phải tạo contact/deal HubSpot cho AP trước, rồi dán link.'],[4,'Main Channel','Kênh chính: Platform, Members/Followers (số liền), Link.'],
+  [5,'Community 1–5','Community 1 bắt buộc. Thêm tối đa 5.'],[6,'Social Channel 1–5','Không bắt buộc, tối đa 5.'],
+  [7,'Package Requested','Gói AP Elite đề xuất, theo AP Elite Approval Standard.'],[8,'Additional Notes','Thông tin thêm cho MKT/BOD.']],
+ errs:['Chưa tạo HubSpot đã nộp form','Dùng số AP tự khai, không check kênh thật']},
+'fud':{map:{'Reporter':1,'Period From':2,'Any FUD posts found this period?':3,'FUD Post 1':4,'Post Link':5,'Post Content':6},
+ steps:[[1,'Country, BD Name, Work Email','Tự điền khi đã đăng nhập. Cũng có thể dùng link nộp trực tiếp được chia sẻ (không cần đăng nhập).'],
+  [2,'Period From / Period To','Chọn đúng kỳ: nộp ngày 1 cho kỳ 15 → cuối tháng trước; nộp ngày 15 cho kỳ 1 → 15 tháng này.','Nộp 15/12: 01/12 → 15/12'],
+  [3,'Any FUD posts found this period?','Chọn No → form nộp luôn. Chọn Yes → hiện các ô chi tiết. Chỉ khi chọn Yes thì MKT mới nhận thẻ trên Teams.'],
+  [4,'Platform, Date Found','Nền tảng và ngày phát hiện. Chỉ báo FUD trên mạng xã hội, không tính review trên Trustpilot, Fxverify, Google Review.'],
+  [5,'Post Link','Link gốc tới bài viết/bình luận. Chụp màn hình lưu lại phòng khi bài bị xóa.'],
+  [6,'Post Content','Tóm tắt nội dung cáo buộc và chủ đề (payment, CS, partner, brand, legal, security).']],
+ errs:['Chọn No nhưng sau đó phát hiện có FUD trong kỳ: BD chịu trách nhiệm hoàn toàn','Báo review trên Trustpilot / Google Review','Chọn sai Period From / To']},
+'ap-coop':{map:{'Select AP':1,'Payment Date':2,'Views':3,'Confirmation':4,'Proof of Task Completion':5},
+ steps:[[1,'Select AP','Chọn AP đã Approved (dùng AP ID nhận ở bước duyệt).'],[2,'Payment Date','Ngày payout của kỳ báo cáo.'],
+  [3,'Views, Registrations, Purchases','Số liệu thực tế của kỳ, nhập số liền.'],[4,'3 ô xác nhận','Chỉ tick khi đã đủ: deliverables, tracking link đăng ký, promo code.'],
+  [5,'Proof of Task Completion','Link thư mục bằng chứng. Duyệt xong BD tự cập nhật Risk Team Review Status và PO Payout Status.']],
+ errs:['Report sai AP hoặc sai số payout N','Tick xác nhận khi chưa đủ deliverables']}
+};
+let GMAP=null,GUSED=null;
+const gN=l=>{if(!GMAP)return'';const n=GMAP[l];if(!n||GUSED.has(l))return'';GUSED.add(l);return `<i class="pm-n" data-n="${n}">${n}</i>`;};
+function field(x){const c=['pm-i'];if(x.v&&!/^—/.test(x.v))c.push('v');if(x.sel)c.push('sel');if(x.lock)c.push('lock');if(x.ta)c.push('ta');if(x.hl)c.push('hl');
+ let inner=x.chips?`<div class="pm-chips">${x.chips.map((t,i)=>`<span class="pm-chip${(x.on||[]).includes(i)?' on':''}">${t}</span>`).join('')}</div>`:`<div class="${c.join(' ')}">${x.v||''}</div>`;
+ return `<div class="pm-f${x.full?' full':''}"><div class="pm-l">${gN(x.l)}${x.l}${x.r?' <span class="r">*</span>':''}</div>${inner}${x.h?`<div class="pm-h">${x.h}</div>`:''}</div>`;}
+const rows=fs=>`<div class="pm-row">${fs.map(field).join('')}</div>`;
+document.querySelectorAll('.pmock').forEach(el=>{const d=forms[el.dataset.form];if(!d)return;const G=GUIDES[el.dataset.form];GMAP=G?G.map:null;GUSED=new Set();
+ let h=`<div class="pm"><div class="pm-wrap"><div class="pm-head"><div class="pm-logo">WMT</div><div><b>${d.title}</b><small>WeMasterTrade — BD Internal Form</small></div></div>
+ <div class="pm-tabs">${d.tabs.map((t,i)=>`<span class="pm-tab${i===d.on?' on':''}">${t}</span>`).join('')}<span class="pm-my">📄 My Submissions</span></div>`;
+ d.secs.forEach(sec=>{h+=`<div class="pm-sec"><span class="t">${gN(sec.t)}${sec.t}</span>${sec.sub?`<div class="sub">${sec.sub}</div>`:''}`;
+  if(sec.kv)h+=`<div class="pm-kv">${sec.kv.map(k=>`<span>${k[0]}</span><b>${k[1]}</b>`).join('')}</div>`;
+  if(sec.checks)h+=sec.checks.map(c=>`<div class="pm-chk"><i>✓</i>${c} <span style="color:#dc2626">*</span></div>`).join('');
+  if(sec.f)h+=rows(sec.f);
+  if(sec.boxes)sec.boxes.forEach(b=>{h+=`<div class="pm-box"><span class="bt">${gN(b.bt)}${b.bt}</span>${rows(b.f)}</div>`;});
+  if(sec.add)h+=`<div class="pm-add">${sec.add}</div>`;
+  h+='</div>';});
+ h+=`<div class="pm-submit">${d.btn}</div></div></div>`;
+ if(G){h=`<div class="pm-grid"><div>${h}</div><aside class="gd"><div class="gd-h">Hướng dẫn điền theo số</div><ol>${G.steps.map(st=>`<li data-n="${st[0]}"><i>${st[0]}</i><div><b>${st[1]}</b><p>${st[2]}</p>${st[3]?`<code>vd: ${st[3]}</code>`:''}</div></li>`).join('')}</ol>${G.errs?`<div class="gd-err"><b>⚠️ Lỗi hay gặp</b><ul>${G.errs.map(e=>`<li>${e}</li>`).join('')}</ul></div>`:''}</aside></div>`;}
+ el.innerHTML=h;GMAP=null;});
+})();
+document.addEventListener('click',e=>{const b=e.target.closest('.viewer .vt button');if(!b)return;const v=b.closest('.viewer');
+ v.querySelectorAll('.vt button').forEach(x=>x.classList.toggle('on',x===b));
+ const m=v.querySelector('.vm'),sh=v.querySelector('.vs');if(m)m.hidden=b.dataset.v!=='m';if(sh)sh.hidden=b.dataset.v!=='s';});
+
+document.addEventListener('click',e=>{const a=e.target.closest('a.filelink[data-pending]');if(a)e.preventDefault();});
+document.addEventListener('mouseover',e=>{const li=e.target.closest('.gd li[data-n], .pm-n');document.querySelectorAll('.pm-glow').forEach(x=>x.classList.remove('pm-glow'));if(!li)return;const v=li.closest('.viewer');if(!v)return;const n=li.dataset.n;v.querySelectorAll(`.pm-n[data-n="${n}"], .gd li[data-n="${n}"]`).forEach(x=>{x.classList.add('pm-glow');const f=x.closest('.pm-f,.pm-box,.pm-sec');if(f&&x.classList.contains('pm-n'))f.classList.add('pm-glow');});});
+/* lightbox */
+const lb=document.createElement('div');lb.id='lb';lb.innerHTML='<img alt=""><span>Bấm để đóng</span>';document.body.appendChild(lb);
+document.addEventListener('click',e=>{const im=e.target.closest('img.zoom');if(im){lb.querySelector('img').src=im.src;lb.classList.add('on');}else if(e.target.closest('#lb'))lb.classList.remove('on');});
+document.addEventListener('keydown',e=>{if(e.key==='Escape')lb.classList.remove('on');});
+
+/* ---------- nav, routing ---------- */
+const sections=[...document.querySelectorAll('section')];
+const nav=document.getElementById('nav');
+
+/* build search index (before snapshotting HTML) */
+const norm=t=>t.toLowerCase().normalize('NFD').replace(/[̀-ͯ]/g,'').replace(/đ/g,'d').replace(/\s+/g,' ').trim();
+let LANG='vi';const KM=(()=>{try{return JSON.parse(document.getElementById('km-dict').textContent)}catch(e){return{}}})();const L=t=>LANG==='km'&&KM[t]?KM[t]:t;
+const IDX=[];let kc=0;
+const TYPES={sec:['📘','Mục'],h:['🔖','Tiêu đề'],step:['👣','Bước'],row:['📋','Bảng'],tile:['🔗','Liên kết'],flag:['🚩','Red flag'],li:['•','Nội dung'],p:['¶','Nội dung'],fig:['📷','Ảnh']};
+function buildIdx(){IDX.length=0;
+sections.forEach(sec=>{
+  const crumb=(sec.dataset.num&&!/[★◆▶]/.test(sec.dataset.num)?sec.dataset.num+' · ':'')+sec.dataset.title;
+  IDX.push({sec:sec.id,k:null,type:'sec',title:sec.dataset.title,body:(sec.querySelector('.lead')||{}).textContent||'',crumb:sec.dataset.group||''});
+  const add=(el,type,title,body)=>{if(!title||title.length<2)return;const k=el.getAttribute('data-k')||('k'+(kc++));el.setAttribute('data-k',k);IDX.push({sec:sec.id,k,type,title:title.trim().replace(/\s+/g,' '),body:(body||'').trim().replace(/\s+/g,' '),crumb});};
+  sec.querySelectorAll('h2,h3').forEach(e=>add(e,'h',e.textContent,''));
+  sec.querySelectorAll('.step').forEach(e=>{const b=e.querySelector(':scope>b');add(e,'step',b?b.textContent:'',(e.querySelector('p')||{}).textContent||'');});
+  sec.querySelectorAll('tbody tr').forEach(e=>{const tds=[...e.children];if(!tds.length||e.closest('.pm'))return;add(e,'row',tds[0].textContent,tds.slice(1).map(x=>x.textContent).join(' · '));});
+  sec.querySelectorAll('.tile').forEach(e=>{const b=e.querySelector(':scope>b');add(e,'tile',b?b.textContent:'',(e.querySelector(':scope>span')||{}).textContent||'');});
+  sec.querySelectorAll('.flag').forEach(e=>{const b=e.querySelector(':scope>b');add(e,'flag',b?b.textContent:'',e.textContent.replace(b?b.textContent:'',''));});
+  sec.querySelectorAll('figure.shot').forEach(e=>add(e,'fig',(e.querySelector('figcaption')||{}).textContent||'',''));
+  sec.querySelectorAll('li, .co > div:not(.i), .card > p, .content p:not(.lead):not(.ex)').forEach(e=>{if(e.closest('.step,.tile,.flag,tbody,.pm,figure,.hero'))return;const t=e.textContent.trim();if(t.length<8)return;add(e,'li',t.length>90?t.slice(0,90)+'…':t,t);});
+});
+IDX.forEach(it=>{it.nt=norm(it.title);it.nb=norm(it.body);it.nc=norm(it.crumb);});
+}
+buildIdx();
+
+let lastGroup='';
+sections.forEach(s=>{
+  s.dataset.html=s.innerHTML;
+  if(s.dataset.group!==lastGroup){lastGroup=s.dataset.group;const d=document.createElement('div');d.className='grp';d.textContent=lastGroup;nav.appendChild(d);}
+  const n=s.querySelectorAll('.todo:not([data-demo])').length;
+  const a=document.createElement('a');a.href='#'+s.id;if(s.dataset.sub)a.className='sub';
+  a.innerHTML=`<span class="num">${s.dataset.num}</span><span>${s.dataset.title}</span>${n?`<span class="badge">${n}</span>`:''}`;
+  nav.appendChild(a);
+});
+const totalTodo=document.querySelectorAll('.todo:not([data-demo])').length;
+document.getElementById('todoCount').textContent=totalTodo?`✏️ ${totalTodo} chỗ đang chờ điền thông tin`:'';
+if(!totalTodo)document.querySelector('.side-foot').style.display='none';
+
+let pendingTarget=null;
+function show(){
+  if(document.body.classList.contains('searching'))return;
+  const id=(location.hash||'').slice(1);
+  const t=sections.find(s=>s.id===id)||sections[0];
+  sections.forEach(s=>s.classList.toggle('show',s===t));
+  nav.querySelectorAll('a').forEach(a=>a.classList.toggle('active',a.getAttribute('href')==='#'+t.id));
+  document.getElementById('crumb').textContent=(t.dataset.group&&t.id!=='home'?t.dataset.group+' › ':'')+t.dataset.title;
+  document.getElementById('side').classList.remove('open');
+  if(pendingTarget){const el=t.querySelector(`[data-k="${pendingTarget}"]`);pendingTarget=null;
+    if(el){const d=el.closest('details');if(d)d.open=true;setTimeout(()=>{const y=el.getBoundingClientRect().top+scrollY-90;window.scrollTo({top:y,behavior:'smooth'});el.classList.remove('flash');void el.offsetWidth;el.classList.add('flash');},30);return;}}
+  window.scrollTo(0,0);
+}
+function go(sec,k){pendingTarget=k;if(location.hash==='#'+sec)show();else location.hash=sec;}
+window.addEventListener('hashchange',()=>{if(document.body.classList.contains('searching'))reset();show();});
+show();
+
+/* ---------- search suggestions ---------- */
+const q=document.getElementById('q');
+const box=document.createElement('div');box.id='sugg';document.body.appendChild(box);
+const escH=t=>t.replace(/[&<>"]/g,m=>({'&':'&amp;','<':'&lt;','>':'&gt;','"':'&quot;'}[m]));
+function mark(text,terms){
+  // highlight terms ignoring Vietnamese accents
+  const n=norm(text);let ranges=[];
+  terms.forEach(t=>{let i=0;while((i=wfind(n,t,i))>-1){ranges.push([i,i+t.length]);i+=t.length;}});
+  if(!ranges.length||n.length!==text.toLowerCase().replace(/\s+/g,' ').length)return escH(text);
+  ranges.sort((a,b)=>a[0]-b[0]);let out='',p=0;
+  ranges.forEach(([a,b])=>{if(a<p)return;out+=escH(text.slice(p,a))+'<mark>'+escH(text.slice(a,b))+'</mark>';p=b;});
+  return out+escH(text.slice(p));
+}
+function snippet(body,terms){
+  if(!body)return'';const n=norm(body);let i=-1;for(const t of terms){i=wfind(n,t);if(i>-1)break;}
+  if(i<0)return body.length>110?body.slice(0,110)+'…':body;
+  const st=Math.max(0,i-40);let sn=body.slice(st,st+120);return (st?'…':'')+sn+(st+120<body.length?'…':'');
+}
+const isB=c=>!c||/[^a-z0-9]/.test(c);
+function wfind(n,t,from=0){let i=from;while((i=n.indexOf(t,i))>-1){if(isB(n[i-1]))return i;i++;}return -1;}
+let results=[],sel=0;
+function search(v){
+  const terms=norm(v).split(' ').filter(Boolean);if(!terms.length)return[];
+  const out=[];
+  IDX.forEach(it=>{let sc=0;
+    for(const t of terms){
+      const inT=wfind(it.nt,t),inB=wfind(it.nb,t),inC=wfind(it.nc,t);
+      if(inT<0&&inB<0&&inC<0)return;
+      if(inT>-1){sc+=10;if(inT===0)sc+=6;}
+      if(inB>-1)sc+=2;if(inC>-1)sc+=1;
+    }
+    sc+={sec:12,h:8,step:6,tile:5,row:5,flag:4,fig:3,li:1,p:1}[it.type]||0;
+    sc-=it.nt.length/80;
+    out.push({it,sc});});
+  out.sort((a,b)=>b.sc-a.sc);
+  const seen=new Set(),res=[];
+  for(const o of out){const key=o.it.sec+'|'+o.it.nt.slice(0,60);if(seen.has(key))continue;seen.add(key);res.push(o.it);if(res.length>=12)break;}
+  return res;
+}
+const POPULAR=['KPI','FUD','AP Elite','Payment Request','Purchase Request','mã giảm giá','Cooperation Report','Trader Stories','giveaway','HubSpot','deadline','Playbook Portal'];
+function place(){const r=q.getBoundingClientRect();const w=Math.min(520,window.innerWidth-16);box.style.left=Math.max(8,Math.min(r.left,window.innerWidth-w-8))+'px';box.style.top=(r.bottom+6)+'px';box.style.width=w+'px';box.style.maxHeight=(window.innerHeight-r.bottom-20)+'px';}
+function render(){
+  const v=q.value.trim();place();
+  if(!v){box.innerHTML=`<div class="sg-h">${L('Tìm nhanh')}</div><div class="sg-chips">${POPULAR.map(p=>`<button data-q="${escH(L(p))}">${escH(L(p))}</button>`).join('')}</div><div class="sg-foot">${L('Gõ từ khóa, không cần dấu · ↑↓ để chọn · Enter để mở')}</div>`;box.classList.add('on');return;}
+  results=search(v);sel=0;const terms=norm(v).split(' ').filter(Boolean);
+  if(!results.length){box.innerHTML=`<div class="sg-empty">${L('Không tìm thấy kết quả cho')} "<b>${escH(v)}</b>"<br><span>${L('Thử từ khóa ngắn hơn hoặc không dấu')}</span></div>`;box.classList.add('on');return;}
+  box.innerHTML=`<div class="sg-h">${results.length} ${L('gợi ý')}</div>`+results.map((it,i)=>{const [ic,lab]=TYPES[it.type];
+    let sn=it.type==='sec'?'':snippet(it.body,terms);if(sn&&(it.type==='li'||it.type==='p')&&it.body.length<=92)sn='';
+    return `<a class="sg-it${i===0?' sel':''}" data-i="${i}"><span class="sg-ic">${ic}</span><span class="sg-tx"><b>${mark(it.title,terms)}</b>${sn?`<small>${mark(sn,terms)}</small>`:''}<em>${it.type==='sec'?L('Mở mục')+' · '+escH(it.crumb):escH(it.crumb)+' · '+L(lab)}</em></span></a>`;}).join('');
+  box.classList.add('on');
+}
+function choose(i){const it=results[i];if(!it)return;box.classList.remove('on');q.blur();go(it.sec,it.k);}
+q.addEventListener('input',render);
+q.addEventListener('focus',render);
+q.addEventListener('keydown',e=>{
+  const items=[...box.querySelectorAll('.sg-it')];
+  if(e.key==='ArrowDown'||e.key==='ArrowUp'){if(!items.length)return;e.preventDefault();sel=(sel+(e.key==='ArrowDown'?1:-1)+items.length)%items.length;items.forEach((x,i)=>x.classList.toggle('sel',i===sel));items[sel].scrollIntoView({block:'nearest'});}
+  else if(e.key==='Enter'){e.preventDefault();choose(sel);}
+  else if(e.key==='Escape'){box.classList.remove('on');q.blur();}
+});
+box.addEventListener('mousedown',e=>{e.preventDefault();const c=e.target.closest('[data-q]');if(c){q.value=c.textContent;render();return;}const a=e.target.closest('.sg-it');if(a)choose(+a.dataset.i);});
+document.addEventListener('mousedown',e=>{if(!box.contains(e.target)&&e.target!==q)box.classList.remove('on');});
+window.addEventListener('resize',()=>{if(box.classList.contains('on'))place();});
+document.querySelector('aside').addEventListener('scroll',()=>{if(box.classList.contains('on'))place();});
+document.addEventListener('keydown',e=>{if((e.key==='/'&&!/input|textarea/i.test(document.activeElement.tagName))||((e.ctrlKey||e.metaKey)&&e.key.toLowerCase()==='k')){e.preventDefault();const side=document.getElementById('side');if(getComputedStyle(side).display==='none')side.classList.add('open');q.focus();}});
+
+/* todo filter (kept for future placeholders) */
+function reset(){sections.forEach(s=>{s.innerHTML=s.dataset.html;s.classList.remove('nomatch')});document.body.classList.remove('searching','only-todo');todoBtn.classList.remove('on');todoBtn.textContent='Chỉ hiện mục cần điền';}
+const todoBtn=document.getElementById('todoBtn');
+todoBtn.addEventListener('click',()=>{
+  const on=!todoBtn.classList.contains('on');reset();
+  if(on){todoBtn.classList.add('on');todoBtn.textContent='Hiện lại toàn bộ';document.body.classList.add('searching','only-todo');
+    sections.forEach(s=>s.classList.toggle('nomatch',!s.querySelector('.todo:not([data-demo])')));document.getElementById('crumb').textContent='Các mục cần điền';window.scrollTo(0,0);}
+  else show();
+});
+document.getElementById('menuBtn').addEventListener('click',()=>document.getElementById('side').classList.toggle('open'));
+const mq=matchMedia('(max-width:900px)');function hsl(){document.querySelectorAll('.hs').forEach(e=>e.style.gridTemplateColumns=mq.matches?'1fr':'minmax(0,1fr) minmax(0,1fr)')}mq.addEventListener('change',hsl);hsl();
+/* ---------- i18n VI ⇄ KM ---------- */
+(function(){
+const VI=/[àáạảãâầấậẩẫăằắặẳẵèéẹẻẽêềếệểễìíịỉĩòóọỏõôồốộổỗơờớợởỡùúụủũưừứựửữỳýỵỷỹđ]/i;
+const INL=new Set(['B','STRONG','I','EM','A','CODE','SPAN','U','MARK','BR','SMALL','SUP','SUB']);
+const SKIP=new Set(['SCRIPT','STYLE','NOSCRIPT','INPUT','TEXTAREA','IMG']);
+const ORIG=[];const MISS=new Set();let busy=false;
+const inlineOnly=el=>[...el.childNodes].every(c=>c.nodeType===3||c.nodeType===8||(c.nodeType===1&&INL.has(c.tagName)&&inlineOnly(c)));
+function ser(el,toks){let o='';el.childNodes.forEach(c=>{if(c.nodeType===3)o+=c.nodeValue;else if(c.nodeType===1){const n=toks.length;toks.push(c);o+=c.tagName==='BR'?`<${n}/>`:`<${n}>${ser(c,toks)}</${n}>`;}});return o;}
+const esc=t=>t.replace(/&/g,'&amp;').replace(/</g,'&lt;').replace(/>/g,'&gt;');
+function build(tr,toks){return tr.split(/(<\/?\d+\/?>)/).map(p=>{let m;
+  if(m=p.match(/^<(\d+)\/>$/))return toks[+m[1]].outerHTML;
+  if(m=p.match(/^<(\d+)>$/)){const c=toks[+m[1]].cloneNode(false),h=c.outerHTML,cl=`</${c.tagName.toLowerCase()}>`;return h.slice(0,h.length-cl.length);}
+  if(m=p.match(/^<\/(\d+)>$/))return `</${toks[+m[1]].tagName.toLowerCase()}>`;
+  return esc(p);}).join('');}
+function unit(el){const toks=[];const key=ser(el,toks).replace(/\s+/g,' ').trim();const vd=/^vd: /.test(key)&&!toks.length&&!KM[key];if(!VI.test(key)&&!KM[key]&&!vd)return;
+  const tr=KM[key]||(vd&&!VI.test(key.slice(4))?'ឧ. '+key.slice(4):null);if(!tr){MISS.add(key);return;}ORIG.push([el,'html',el.innerHTML]);el.innerHTML=build(tr,toks);}
+function txt(node){const raw=node.nodeValue,key=raw.replace(/\s+/g,' ').trim();if(!key||(!VI.test(key)&&!KM[key]))return;const tr=KM[key];if(!tr){MISS.add(key);return;}
+  ORIG.push([node,'text',raw]);node.nodeValue=raw.replace(key.split(' ')[0]===raw.trim().split(/\s+/)[0]?raw.trim():raw.trim(),tr);}
+function walk(el){
+  if(el.nodeType!==1||SKIP.has(el.tagName)||el.hasAttribute('data-noi18n'))return;
+  if(el.namespaceURI==='http://www.w3.org/2000/svg'){el.querySelectorAll('text,tspan').forEach(t=>{if(!t.children.length&&t.firstChild)txt(t.firstChild);});return;}
+  if(inlineOnly(el)){unit(el);return;}
+  [...el.childNodes].forEach(c=>{if(c.nodeType===3)txt(c);else if(c.nodeType===1){if(INL.has(c.tagName)&&inlineOnly(c))unit(c);else walk(c);}});
+}
+function attrs(root){root.querySelectorAll('[placeholder]').forEach(e=>{const v=e.getAttribute('placeholder');if(VI.test(v)){if(KM[v]){ORIG.push([e,'ph',v]);e.setAttribute('placeholder',KM[v]);}else MISS.add(v);}});}
+function sectionsData(){sections.forEach(s=>{['title','group'].forEach(k=>{const v=s.dataset[k];if(v&&VI.test(v)){if(KM[v]){ORIG.push([s,'data-'+k,v]);s.dataset[k]=KM[v];}else MISS.add(v);}});});}
+function toKM(){busy=true;LANG='km';document.documentElement.lang='km';sectionsData();walk(document.querySelector('.layout'));attrs(document);busy=false;}
+function toVI(){busy=true;for(let i=ORIG.length-1;i>=0;i--){const [n,t,v]=ORIG[i];if(t==='html')n.innerHTML=v;else if(t==='text')n.nodeValue=v;else if(t==='ph')n.setAttribute('placeholder',v);else n.dataset[t.slice(5)]=v;}ORIG.length=0;LANG='vi';document.documentElement.lang='vi';busy=false;}
+function after(){drawBoard();sections.forEach(s=>{s.dataset.html=s.innerHTML;});buildIdx();show();const sb=document.getElementById('sugg');if(sb)sb.classList.remove('on');
+  document.querySelectorAll('#lang button').forEach(b=>b.classList.toggle('on',b.dataset.l===LANG));try{localStorage.setItem('pb-lang',LANG)}catch(e){}}
+function setLang(l){if(l===LANG)return;const y=scrollY;if(l==='km')toKM();else toVI();after();window.scrollTo(0,y);}
+document.getElementById('lang').addEventListener('click',e=>{const b=e.target.closest('button[data-l]');if(b)setLang(b.dataset.l);});
+// crumb is rewritten by show(): translate it after the fact
+const crumb=document.getElementById('crumb');
+new MutationObserver(()=>{if(busy||LANG!=='km')return;}).observe(crumb,{childList:true});
+window.__i18n={collect(){walk(document.querySelector('.layout'));attrs(document);sectionsData();const m=[...MISS];MISS.clear();ORIG.length=0;return m;},setLang,miss:()=>[...MISS]};
+let saved='vi';try{saved=localStorage.getItem('pb-lang')||'vi'}catch(e){}
+if(saved==='km'&&Object.keys(KM).length)setLang('km');
+})();
+
+</script>
+</body>
+</html>

@@ -258,6 +258,42 @@ svg text{font-family:"Be Vietnam Pro","Noto Sans TC",sans-serif}
 }
 ol.walk{counter-reset:w;list-style:none;padding:0;margin:14px 0}ol.walk>li{counter-increment:w;position:relative;padding:10px 14px 10px 50px;margin:0 0 8px;background:#fff;border:1px solid var(--line);border-radius:12px;font-size:14.5px}ol.walk>li::before{content:counter(w);position:absolute;left:12px;top:9px;width:26px;height:26px;border-radius:50%;background:var(--teal);color:#fff;display:grid;place-items:center;font-weight:700;font-size:13px}ol.walk>li ul{margin:6px 0 0;padding-left:18px}ol.walk>li ul li{margin:3px 0}#portal-steps details>summary{font-size:15.5px;padding:4px 0}#portal-steps details[open]>summary{margin-bottom:8px}
 .gtag{display:inline-block;margin:30px 0 4px;padding:3px 10px;border:1px solid #e6c46a;border-radius:6px;background:#fff8e1;color:#8a6512;font:700 11.5px/1.4 ui-monospace,monospace;letter-spacing:.12em;text-transform:uppercase}h2.gh{margin:6px 0 4px;font-size:22px;border:0;padding:0}h2.gh::before{display:none}.gsub{color:var(--muted,#8a7360);margin:0 0 14px}.gcard{background:#fff;border:1px solid var(--line);border-radius:16px;padding:20px 22px;margin:0 0 16px}.gcard h3{display:flex;align-items:center;gap:10px;margin:0 0 12px;font-size:16.5px;color:var(--navy)}.gnum{display:inline-grid;place-items:center;min-width:22px;height:22px;padding:0 6px;border-radius:5px;background:#1f1a14;color:#f5c542;font-size:12px;font-weight:800}h3.gsubh{margin-top:22px;padding-top:16px;border-top:1px dashed var(--line)}.gcard ol.walk>li{border:0;background:none;padding:6px 0 6px 40px;margin:0}.gcard ol.walk>li::before{left:0;top:5px;background:#f5c542;color:#1f1a14}ol.sub{margin:8px 0 4px;padding-left:20px;list-style:lower-alpha}ol.sub li{margin:3px 0}.gnote{display:block;color:#8a7360;font-size:13px;margin-top:3px}.gflow{display:flex;flex-wrap:wrap;align-items:center;gap:8px;margin:6px 0 12px}.gflow span{background:#fff;border:1px solid var(--line);border-radius:8px;padding:6px 12px;font-weight:600;font-size:13.5px}.gflow i{color:#b9a58c;font-style:normal}.gbox{display:flex;gap:10px;border-radius:10px;padding:12px 14px;margin:12px 0;font-size:14px;border-left:4px solid}.gbox.note{background:#fffbea;border-color:#e6c46a}.gbox.warn{background:#fdf1ee;border-color:#e8a598}.gshots{display:grid;grid-template-columns:repeat(auto-fit,minmax(260px,1fr));gap:12px;margin-top:10px}.gshots figure{margin:0}
+
+/* deadline calendar */
+#dl{margin:26px 0 8px}
+#dl .dl-days{display:grid;grid-template-columns:1fr 1fr;gap:14px;margin-bottom:16px}
+#dl .dl-day{background:var(--card);border:1px solid var(--line);border-radius:14px;padding:16px 18px}
+#dl .dl-day.today{border:2px solid var(--teal);background:linear-gradient(135deg,var(--teal-soft),var(--card) 70%)}
+#dl .dl-day h3{margin:0 0 10px;font-size:17px;display:flex;align-items:center;gap:10px;flex-wrap:wrap}
+#dl .dl-pill{font-size:11px;font-weight:800;letter-spacing:.08em;text-transform:uppercase;padding:4px 10px;border-radius:999px;background:var(--blue-soft);color:var(--navy)}
+#dl .today .dl-pill{background:var(--teal);color:#fff}
+#dl .dl-none{color:var(--muted);font-size:14px;margin:0}
+#dl .dl-open{color:var(--muted);font-size:13px;margin:8px 0 0}
+#dl .dl-open b{color:var(--ink)}
+#dl .ev{display:block;font-size:12.5px;line-height:1.35;padding:5px 8px;border-radius:6px;margin-top:5px;text-decoration:none;color:var(--ink);border-left:3px solid var(--navy);background:var(--blue-soft)}
+#dl .ev.op{border-left-color:var(--teal);background:var(--teal-soft)}
+#dl .ev b{font-weight:800}
+#dl .dl-day .ev{font-size:14px;padding:8px 10px}
+#dl .dl-cal{background:var(--card);border:1px solid var(--line);border-radius:14px;overflow:hidden}
+#dl .dl-head{display:flex;align-items:center;gap:10px;padding:12px 16px;border-bottom:1px solid var(--line);flex-wrap:wrap}
+#dl .dl-head button{border:1px solid var(--line);background:var(--card);border-radius:8px;padding:5px 11px;cursor:pointer;font:inherit;color:var(--ink)}
+#dl .dl-head button:hover{background:var(--teal-soft)}
+#dl .dl-head .mt{font-weight:800;font-size:17px;min-width:150px;text-align:center}
+#dl .dl-legend{margin-left:auto;display:flex;gap:14px;font-size:12.5px;color:var(--muted);flex-wrap:wrap}
+#dl .dl-legend i{display:inline-block;width:10px;height:10px;border-radius:3px;margin-right:5px;vertical-align:-1px;background:var(--navy)}
+#dl .dl-legend i.op{background:var(--teal)}
+#dl .dl-scroll{overflow-x:auto}
+#dl .dl-grid{display:grid;grid-template-columns:repeat(7,minmax(118px,1fr));min-width:830px}
+#dl .dl-wd{font-size:11.5px;font-weight:800;letter-spacing:.06em;text-transform:uppercase;color:var(--muted);padding:9px 10px;border-bottom:1px solid var(--line)}
+#dl .dl-c{min-height:96px;padding:7px 8px 9px;border-right:1px solid var(--line);border-bottom:1px solid var(--line)}
+#dl .dl-c:nth-child(7n){border-right:0}
+#dl .dl-c.we{background:var(--bg)}
+#dl .dl-c.out{opacity:.4}
+#dl .dl-c.td{outline:2px solid var(--teal);outline-offset:-2px;background:var(--teal-soft)}
+#dl .dl-c .d{font-size:12.5px;font-weight:700;color:var(--muted)}
+#dl .dl-c.td .d{color:var(--ink)}
+#dl .dl-note{font-size:12px;color:var(--muted);padding:8px 16px}
+@media(max-width:760px){#dl .dl-days{grid-template-columns:1fr}}
 </style>
 </head>
 <body>
@@ -290,6 +326,7 @@ ol.walk{counter-reset:w;list-style:none;padding:0;margin:14px 0}ol.walk>li{count
     <div class="formula"><span>Hằng ngày</span><i>→</i><span>Thứ 2: FUD</span><i>→</i><span>10–16: Event plan</span><i>→</i><span>20–28: Test</span><i>→</i><span>25–28: KPI</span></div>
     <div class="meta"><span>Thị trường: <b>Đài Loan</b></span><span>Múi giờ deadline: <b>GMT+7</b> (giờ Đài Loan GMT+8, sớm hơn 1 tiếng)</span><span>Ngôn ngữ: <b>Tiếng Trung phồn thể (繁體中文)</b></span><span>Hỏi về quy trình: <b>Audit Team</b></span><span>Cập nhật: <b>09/12/2026</b></span></div>
   </div>
+  <div id="dl" data-noi18n></div>
   <h2>Đi nhanh tới</h2>
   <div class="grid">
     <a class="tile" href="#portal"><div class="ic" style="background:var(--navy);color:#fff">◆</div><b>Playbook Portal</b><span>Đăng nhập, form, quyền BD Lead</span></a>
@@ -1419,6 +1456,107 @@ ol.walk{counter-reset:w;list-style:none;padding:0;margin:14px 0}ol.walk>li{count
       </div>
     </div>
   </div>
+  <h2 id="ticket-account">Ticket tạo tài khoản cho KOL/AP hoặc tài khoản Giveaway</h2>
+  <div class="gflow"><span>Tickets → Add tickets → Create new</span><i>→</i><span>Ticket name</span><i>→</i><span>Description + Owner</span><i>→</i><span>Category</span><i>→</i><span>Contacts = email người nhận</span><i>→</i><span>Create</span></div>
+  <div style="display:grid;grid-template-columns:repeat(auto-fit,minmax(300px,1fr));gap:18px;margin:4px 0 18px">
+    <div class="mock">
+      <div class="bar">Create ticket · ví dụ tài khoản cho AP</div>
+      <div class="f"><label>Ticket name</label><div>please create an account 51010 25k for AP [Tên AP]</div></div>
+      <div class="f"><label>Pipeline</label><div>Project Tasks</div></div>
+      <div class="f"><label>Ticket status</label><div>TO DO</div></div>
+      <div class="f"><label>Ticket description</label><div>please create an account 51010 25k for AP [Tên AP]<br>PO 1 time<br>with RC rule</div></div>
+      <div class="f"><label>Ticket owner</label><div>taiwanwmt (nick đang tạo ticket)</div></div>
+      <div class="f"><label>Category</label><div>Create/Activate Package</div></div>
+      <div class="f"><label>Contacts · Associate records</label><div>email của AP nhận tài khoản</div></div>
+      <span class="btn">Create</span>
+    </div>
+    <div class="mock">
+      <div class="bar">Create ticket · ví dụ tài khoản Giveaway</div>
+      <div class="f"><label>Ticket name</label><div>please create an account 51010 25k for GA AP [Tên AP]</div></div>
+      <div class="f"><label>Pipeline</label><div>Project Tasks</div></div>
+      <div class="f"><label>Ticket status</label><div>TO DO</div></div>
+      <div class="f"><label>Ticket description</label><div>please create an account 51010 25k for GA AP [Tên AP]<br>PO 1 time<br>with RC rule</div></div>
+      <div class="f"><label>Ticket owner</label><div>taiwanwmt (nick đang tạo ticket)</div></div>
+      <div class="f"><label>Category</label><div>Create/Activate Package</div></div>
+      <div class="f"><label>Contacts · Associate records</label><div>email của người nhận tài khoản Giveaway</div></div>
+      <span class="btn">Create</span>
+    </div>
+  </div>
+
+
+  <div class="gcard">
+    <h3><span class="gnum">1</span>Mở form tạo ticket</h3>
+    <p>Thanh bên trái HubSpot → <b>Tickets</b> → bấm <b>Add tickets</b> (góc phải trên) → <b>Create new</b>. Pipeline để <b>Project Tasks</b>.</p>
+    <figure class="shot"><img src="img/hs-tk-01.jpg" alt="Tickets → Add tickets → Create new" class="zoom" loading="lazy"><figcaption>Tickets → Add tickets → Create new</figcaption></figure>
+  </div>
+
+  <div class="gcard">
+    <h3><span class="gnum">2</span>Ticket name: ngắn gọn</h3>
+    <p>Ghi ngắn gọn loại tài khoản, mức vốn và người nhận. Ví dụ:</p>
+    <ul>
+      <li>Tài khoản cho AP: <code>please create an account 51010 25k for AP ...</code></li>
+      <li>Tài khoản Giveaway: <code>please create an account 51010 25k for GA AP ...</code></li>
+    </ul>
+    <figure class="shot" style="max-width:480px"><img src="img/hs-tk-02.jpg" alt="Ticket name, Pipeline" class="zoom" loading="lazy"><figcaption>Ticket name và Pipeline = Project Tasks</figcaption></figure>
+  </div>
+
+  <div class="gcard">
+    <h3><span class="gnum">3</span>Ticket description và Ticket owner</h3>
+    <p><b>Ticket description:</b> ghi chi tiết mọi thông tin Risk Team cần để tạo đúng tài khoản. Ví dụ:</p>
+    <div class="mock" style="max-width:480px"><div class="f"><label>Ticket description</label><div>please create an account 51010 25k for AP A<br>PO 1 time<br>with RC rule</div></div></div>
+    <p style="margin-top:12px"><b>Ticket owner:</b> chọn chính tài khoản admin đang tạo ticket. Thị trường Đài Loan dùng <b>taiwanwmt</b>.</p>
+    <figure class="shot" style="max-width:440px"><img src="img/hs-tk-03.jpg" alt="Ticket description và Ticket owner" class="zoom" loading="lazy"><figcaption>Ticket description và Ticket owner</figcaption></figure>
+  </div>
+
+  <div class="gcard">
+    <h3><span class="gnum">4</span>Category: chọn theo mục đích ticket</h3>
+    <p>Ticket tạo tài khoản cho KOL/AP hoặc Giveaway thường chọn <b>Create/Activate Package</b>. Mục đích khác thì chọn category tương ứng (ví dụ mã giảm giá chọn Create/Activate Discount Code).</p>
+    <figure class="shot" style="max-width:460px"><img src="img/hs-tk-04.jpg" alt="Category" class="zoom" loading="lazy"><figcaption>Danh sách Category</figcaption></figure>
+  </div>
+
+  <div class="gcard">
+    <h3><span class="gnum">5</span>Contacts: email người nhận tài khoản, rồi bấm Create</h3>
+    <p>Ở <b>Associate Ticket with → Contacts → Associate records</b>, tìm và chọn email của người được hưởng tài khoản đó (KOL/AP, hoặc người nhận Giveaway). Kiểm tra lại toàn bộ rồi bấm <b>Create</b>.</p>
+    <figure class="shot" style="max-width:460px"><img src="img/hs-tk-05.jpg" alt="Associate Ticket with Contacts" class="zoom" loading="lazy"><figcaption>Associate records = email người nhận tài khoản</figcaption></figure>
+  </div>
+</section>
+<!-- ================= 10 CHECK REVENUE KOL/AP ================= -->
+<section id="revenue" data-title="Check doanh thu KOL/AP" data-group="Khách hàng & cộng đồng" data-num="10">
+  <div class="sec-head"><div class="sec-num">10</div><h1>Check doanh thu KOL/AP trên HubSpot</h1></div>
+  <p class="lead">Lọc Deals theo thuộc tính <b>Deal AP</b> bằng email của KOL/AP. Ô <b>Closed won revenue</b> là doanh thu KOL/AP đó mang về.</p>
+  <div class="gflow"><span>CRM → Deals</span><i>→</i><span>All filters</span><i>→</i><span>Advanced filters · Deal AP</span><i>→</i><span>Điền email KOL/AP</span><i>→</i><span>Đọc Closed won revenue</span></div>
+
+  <div class="gcard">
+    <h3><span class="gnum">1</span>Vào Deals</h3>
+    <p>Ở thanh bên trái HubSpot, mở <b>CRM</b> → chọn <b>Deals</b>.</p>
+    <figure class="shot" style="max-width:620px"><img src="img/hs-rev-01.jpg" alt="CRM → Deals" class="zoom" loading="lazy"><figcaption>CRM → Deals</figcaption></figure>
+  </div>
+
+  <div class="gcard">
+    <h3><span class="gnum">2</span>Mở All filters, thêm Advanced filter</h3>
+    <p>Bấm <b>All filters</b> phía trên bảng Deals. Bảng All filters mở bên phải: kéo xuống <b>Advanced filters</b> → bấm <b>+ Add filter</b>.</p>
+    <figure class="shot"><img src="img/hs-rev-02.jpg" alt="All filters và Advanced filters" class="zoom" loading="lazy"><figcaption>All filters → Advanced filters → + Add filter</figcaption></figure>
+  </div>
+
+  <div class="gcard">
+    <h3><span class="gnum">3</span>Chọn thuộc tính Deal AP</h3>
+    <p>Gõ <b>deal ap</b> vào ô tìm kiếm, chọn đúng <b>Deal AP</b>.</p>
+    <div class="gbox warn"><span>⚠️</span><div>Không chọn nhầm <b>Deal AP IT</b> hay <b>Deal AP Old April 17, 2024</b>.</div></div>
+    <figure class="shot" style="max-width:440px"><img src="img/hs-rev-03.jpg" alt="Chọn Deal AP" class="zoom" loading="lazy"><figcaption>Tìm "deal ap" → chọn Deal AP</figcaption></figure>
+  </div>
+
+  <div class="gcard">
+    <h3><span class="gnum">4</span>Điền email của KOL/AP</h3>
+    <p>Giữ điều kiện <b>is equal to any of</b>. Ở ô <b>Add values</b>, điền email của KOL/AP cần check.</p>
+    <figure class="shot" style="max-width:360px"><img src="img/hs-rev-04.jpg" alt="Điền email KOL/AP" class="zoom" loading="lazy"><figcaption>Deal AP · is equal to any of · Add values = email KOL/AP</figcaption></figure>
+  </div>
+
+  <div class="gcard">
+    <h3><span class="gnum">5</span>Đọc doanh thu</h3>
+    <p>Ô <b>Closed won revenue</b> trên thanh số liệu đầu trang chính là doanh thu của KOL/AP đó.</p>
+    <figure class="shot"><img src="img/hs-rev-05.jpg" alt="Closed won revenue" class="zoom" loading="lazy"><figcaption>Closed won revenue = doanh thu của KOL/AP</figcaption></figure>
+    <div class="gbox note"><span>📌</span><div>Check xong, bấm dấu <b>×</b> cạnh <b>All filters</b> để bỏ bộ lọc trước khi check KOL/AP khác.</div></div>
+  </div>
 </section>
 
 </div>
@@ -1661,6 +1799,49 @@ document.addEventListener('click',e=>{const b=e.target.closest('.viewer .vt butt
 
 document.addEventListener('click',e=>{const a=e.target.closest('a.filelink[data-pending]');if(a)e.preventDefault();});
 document.addEventListener('mouseover',e=>{const li=e.target.closest('.gd li[data-n], .pm-n');document.querySelectorAll('.pm-glow').forEach(x=>x.classList.remove('pm-glow'));if(!li)return;const v=li.closest('.viewer');if(!v)return;const n=li.dataset.n;v.querySelectorAll(`.pm-n[data-n="${n}"], .gd li[data-n="${n}"]`).forEach(x=>{x.classList.add('pm-glow');const f=x.closest('.pm-f,.pm-box,.pm-sec');if(f&&x.classList.contains('pm-n'))f.classList.add('pm-glow');});});
+
+/* deadline calendar */
+const DL_CFG={"kpi": "Nộp Monthly KPI Report (trước 17h GMT+7)", "fri": null, "note": "Giờ theo GMT+7. Bấm vào từng việc để mở hướng dẫn."};
+let dlMonth=null;
+function dlNow(){const n=new Date(Date.now()+7*3600e3);return new Date(Date.UTC(n.getUTCFullYear(),n.getUTCMonth(),n.getUTCDate()));}
+function dlEvents(d){const T=t=>{try{return L(t)}catch(e){return t}};const day=d.getUTCDate(),wd=d.getUTCDay(),out=[];
+  if(wd===1)out.push({k:'due',t:'Nộp FUD Report (tuần trước)',h:'#fud'});
+  if(DL_CFG.fri&&wd===5)out.push({k:'due',t:DL_CFG.fri,h:'#social-live'});
+  if(day===10)out.push({k:'op',t:'Kế hoạch Event tháng sau',h:'#events'});
+  if(day===16)out.push({k:'due',t:'Nộp kế hoạch Event tháng sau',h:'#events'});
+  if(day===20)out.push({k:'op',t:'Monthly Test',h:'#timeline'});
+  if(day===25)out.push({k:'op',t:'Monthly KPI Report',h:'#kpi'});
+  if(day===28){out.push({k:'due',t:'Hoàn thành Monthly Test',h:'#timeline'});out.push({k:'due',t:DL_CFG.kpi,h:'#kpi'});}
+  return out.map(e=>({...e,t:T(e.t)}));}
+function dlWindows(d){const day=d.getUTCDate(),w=[];
+  if(day>10&&day<16)w.push(['Kế hoạch Event tháng sau',16]);
+  if(day>20&&day<28)w.push(['Monthly Test',28]);
+  if(day>25&&day<28)w.push(['Monthly KPI Report',28]);return w;}
+function dlEv(e){const T=t=>{try{return L(t)}catch(x){return t}};return `<a class="ev ${e.k==='op'?'op':''}" href="${e.h}"><b>${T(e.k==='op'?'Mở':'Hạn')}</b> ${e.t}</a>`;}
+function dlFmt(d){return String(d.getUTCDate()).padStart(2,'0')+'/'+String(d.getUTCMonth()+1).padStart(2,'0');}
+function drawDL(){const box=document.getElementById('dl');if(!box)return;const T=t=>{try{return L(t)}catch(e){return t}};
+  const WD=['Chủ Nhật','Thứ Hai','Thứ Ba','Thứ Tư','Thứ Năm','Thứ Sáu','Thứ Bảy'];
+  const today=dlNow();if(!dlMonth)dlMonth=new Date(Date.UTC(today.getUTCFullYear(),today.getUTCMonth(),1));
+  const tmr=new Date(today.getTime()+864e5);
+  const card=(d,isT)=>{const ev=dlEvents(d),win=dlWindows(d);
+    return `<div class="dl-day ${isT?'today':''}"><h3><span class="dl-pill">${T(isT?'Hôm nay':'Ngày mai')}</span>${T(WD[d.getUTCDay()])}, ${dlFmt(d)}/${d.getUTCFullYear()}</h3>`+
+    (ev.length?ev.map(dlEv).join(''):`<p class="dl-none">${T(isT?'Hôm nay không có deadline.':'Ngày mai không có deadline.')}</p>`)+
+    (win.length?`<p class="dl-open">${T('Đang trong thời gian nộp:')} `+win.map(w=>`<b>${T(w[0])}</b> (${T('hạn')} ${String(w[1]).padStart(2,'0')}/${String(d.getUTCMonth()+1).padStart(2,'0')})`).join(' · ')+`</p>`:'')+`</div>`;};
+  const y=dlMonth.getUTCFullYear(),m=dlMonth.getUTCMonth();
+  const first=new Date(Date.UTC(y,m,1));const off=(first.getUTCDay()+6)%7;let start=new Date(first.getTime()-off*864e5);
+  const last=new Date(Date.UTC(y,m+1,0));const cells=Math.ceil((off+last.getUTCDate())/7)*7;
+  let g=['T2','T3','T4','T5','T6','T7','CN'].map(w=>`<div class="dl-wd">${T(w)}</div>`).join('');
+  for(let i=0;i<cells;i++){const d=new Date(start.getTime()+i*864e5);const wd=d.getUTCDay();
+    const cls=['dl-c',(wd===0||wd===6)?'we':'',d.getUTCMonth()!==m?'out':'',d.getTime()===today.getTime()?'td':''].join(' ');
+    g+=`<div class="${cls}"><div class="d">${dlFmt(d)}</div>${dlEvents(d).map(dlEv).join('')}</div>`;}
+  box.innerHTML=`<h2>${T('Việc cần làm theo ngày')}</h2><div class="dl-days">${card(today,1)}${card(tmr,0)}</div>
+   <div class="dl-cal"><div class="dl-head"><button data-dl="-1">‹</button><div class="mt">${T('Tháng {m}/{y}').replace('{M}',T('M'+(m+1))).replace('{m}',m+1).replace('{y}',y)}</div><button data-dl="1">›</button><button data-dl="0">${T('Hôm nay')}</button>
+   <div class="dl-legend"><span><i></i>${T('Hạn: phải nộp')}</span><span><i class="op"></i>${T('Mở: bắt đầu thời gian nộp')}</span></div></div>
+   <div class="dl-scroll"><div class="dl-grid">${g}</div></div><div class="dl-note">${T(DL_CFG.note)}</div></div>`;
+  box.querySelectorAll('[data-dl]').forEach(b=>b.onclick=()=>{const v=+b.dataset.dl;dlMonth=v?new Date(Date.UTC(dlMonth.getUTCFullYear(),dlMonth.getUTCMonth()+v,1)):null;drawDL();});
+}
+drawDL();
+
 /* lightbox */
 const lb=document.createElement('div');lb.id='lb';lb.innerHTML='<img alt=""><span>Bấm để đóng</span>';document.body.appendChild(lb);
 document.addEventListener('click',e=>{const im=e.target.closest('img.zoom');if(im){lb.querySelector('img').src=im.src;lb.classList.add('on');}else if(e.target.closest('#lb'))lb.classList.remove('on');});
@@ -1827,7 +2008,7 @@ function attrs(root){root.querySelectorAll('[placeholder]').forEach(e=>{const v=
 function sectionsData(){sections.forEach(s=>{['title','group'].forEach(k=>{const v=s.dataset[k];if(v&&VI.test(v)){if(KM[v]){ORIG.push([s,'data-'+k,v]);s.dataset[k]=KM[v];}else MISS.add(v);}});});}
 function toKM(){busy=true;LANG='km';document.documentElement.lang='km';sectionsData();walk(document.querySelector('.layout'));attrs(document);busy=false;}
 function toVI(){busy=true;for(let i=ORIG.length-1;i>=0;i--){const [n,t,v]=ORIG[i];if(t==='html')n.innerHTML=v;else if(t==='text')n.nodeValue=v;else if(t==='ph')n.setAttribute('placeholder',v);else n.dataset[t.slice(5)]=v;}ORIG.length=0;LANG='vi';document.documentElement.lang='vi';busy=false;}
-function after(){drawBoard();sections.forEach(s=>{s.dataset.html=s.innerHTML;});buildIdx();show();const sb=document.getElementById('sugg');if(sb)sb.classList.remove('on');
+function after(){drawBoard();drawDL();sections.forEach(s=>{s.dataset.html=s.innerHTML;});buildIdx();show();const sb=document.getElementById('sugg');if(sb)sb.classList.remove('on');
   document.querySelectorAll('#lang button').forEach(b=>b.classList.toggle('on',b.dataset.l===LANG));try{localStorage.setItem('pb-lang',LANG)}catch(e){}}
 function setLang(l){if(l===LANG)return;const y=scrollY;if(l==='km')toKM();else toVI();after();window.scrollTo(0,y);}
 document.getElementById('lang').addEventListener('click',e=>{const b=e.target.closest('button[data-l]');if(b)setLang(b.dataset.l);});
